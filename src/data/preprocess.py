@@ -28,7 +28,7 @@ def detect_and_decode(
     Detect encoding of a file and decode its contents.
     
     Args:
-        file_path: Path to the file to decode
+        file_path: Path to the file to decode (str or Path object)
         sample_size: Number of bytes to sample for encoding detection
         confidence_threshold: Minimum confidence required for encoding detection
     
@@ -39,6 +39,10 @@ def detect_and_decode(
         UnicodeDecodeError: If file cannot be decoded
         ValueError: If encoding confidence is too low
     """
+    # Convert to Path object if string
+    if isinstance(file_path, str):
+        file_path = Path(file_path)
+    
     # Read raw bytes
     with open(file_path, "rb") as f:
         raw_data = f.read()

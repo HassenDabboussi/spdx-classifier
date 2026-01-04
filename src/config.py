@@ -265,6 +265,10 @@ def load_target_licenses():
     return licenses
 
 
+# Load target licenses at module import (cached)
+TARGET_LICENSES = load_target_licenses()
+
+
 # =============================================================================
 # Module Initialization
 # =============================================================================
