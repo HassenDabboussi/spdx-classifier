@@ -146,10 +146,10 @@ LOGREG_DEFAULTS = {
     "solver": "lbfgs",  # Use saga for large datasets
     "max_iter": 5000,
     "class_weight": "balanced",
-    "multi_class": "multinomial",
+    # Note: multi_class removed in sklearn 1.7+ (now always multinomial with lbfgs)
+    # Note: n_jobs removed in sklearn 1.8+
     "random_state": RANDOM_SEED,
     "C": 1.0,
-    "n_jobs": -1,
 }
 
 # =============================================================================
