@@ -1,138 +1,50 @@
 {
   "total_samples": 84,
-  "total_errors": 26,
-  "error_rate": 0.30952380952380953,
+  "total_errors": 1,
+  "error_rate": 0.011904761904761904,
   "errors_by_category": {
-    "unknown_prediction": 25,
     "variant_confusion": 1
   },
   "top_confusion_pairs": [
     {
-      "true_label": "GPL-3.0-only",
-      "predicted_label": "UNKNOWN",
-      "count": 4,
-      "examples": [
-        430,
-        141,
-        137,
-        428
-      ]
-    },
-    {
-      "true_label": "GPL-2.0-only",
-      "predicted_label": "UNKNOWN",
-      "count": 4,
-      "examples": [
-        126,
-        402,
-        123,
-        398
-      ]
-    },
-    {
-      "true_label": "LGPL-3.0-only",
-      "predicted_label": "UNKNOWN",
-      "count": 3,
-      "examples": [
-        175,
-        170,
-        177
-      ]
-    },
-    {
-      "true_label": "AGPL-3.0-only",
-      "predicted_label": "UNKNOWN",
-      "count": 3,
-      "examples": [
-        283,
-        12,
-        2
-      ]
-    },
-    {
-      "true_label": "LGPL-2.1-or-later",
-      "predicted_label": "UNKNOWN",
-      "count": 2,
-      "examples": [
-        443,
-        445
-      ]
-    },
-    {
       "true_label": "GPL-3.0-or-later",
-      "predicted_label": "UNKNOWN",
-      "count": 2,
-      "examples": [
-        415,
-        409
-      ]
-    },
-    {
-      "true_label": "LGPL-2.1-only",
-      "predicted_label": "UNKNOWN",
-      "count": 2,
-      "examples": [
-        158,
-        464
-      ]
-    },
-    {
-      "true_label": "AGPL-3.0-or-later",
-      "predicted_label": "UNKNOWN",
-      "count": 2,
-      "examples": [
-        269,
-        271
-      ]
-    },
-    {
-      "true_label": "GPL-2.0-or-later",
-      "predicted_label": "UNKNOWN",
-      "count": 2,
-      "examples": [
-        392,
-        385
-      ]
-    },
-    {
-      "true_label": "LGPL-3.0-only",
-      "predicted_label": "LGPL-3.0-or-later",
+      "predicted_label": "GPL-3.0-only",
       "count": 1,
       "examples": [
-        488
+        409
       ]
     }
   ],
   "error_rate_by_class": {
     "CDDL-1.0": 0.0,
-    "GPL-3.0-only": 1.0,
+    "GPL-3.0-only": 0.0,
     "Unlicense": 0.0,
-    "LGPL-3.0-only": 1.0,
-    "LGPL-2.1-or-later": 1.0,
-    "GPL-3.0-or-later": 1.0,
+    "LGPL-3.0-only": 0.0,
+    "LGPL-2.1-or-later": 0.0,
+    "GPL-3.0-or-later": 0.5,
     "Zlib": 0.0,
     "BSD-3-Clause": 0.0,
     "ISC": 0.0,
     "Artistic-2.0": 0.0,
     "EPL-2.0": 0.0,
-    "AGPL-3.0-only": 1.0,
+    "AGPL-3.0-only": 0.0,
     "BSL-1.0": 0.0,
     "Apache-2.0": 0.0,
-    "GPL-2.0-only": 1.0,
+    "GPL-2.0-only": 0.0,
     "ODbL-1.0": 0.0,
     "OpenSSL": 0.0,
     "MPL-2.0": 0.0,
     "MIT": 0.0,
     "Python-2.0": 0.0,
-    "LGPL-2.1-only": 0.6666666666666666,
+    "LGPL-2.1-only": 0.0,
     "CC0-1.0": 0.0,
     "EUPL-1.2": 0.0,
-    "AGPL-3.0-or-later": 1.0,
-    "LGPL-3.0-or-later": 0.5,
+    "AGPL-3.0-or-later": 0.0,
+    "LGPL-3.0-or-later": 0.0,
     "BSD-2-Clause": 0.0,
-    "GPL-2.0-or-later": 1.0
+    "GPL-2.0-or-later": 0.0
   },
-  "mean_confidence_correct": 0.7235649270352718,
-  "mean_confidence_incorrect": 0.2725338634189286,
-  "misclassified_count": 26
+  "mean_confidence_correct": 0.8250425849391336,
+  "mean_confidence_incorrect": 0.536316463653306,
+  "misclassified_count": 1
 }

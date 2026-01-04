@@ -526,10 +526,12 @@ class TestKeywordMatching:
         assert result.confidence >= 0.70
     
     def test_keyword_match_gpl3(self):
-        """Test keyword matching with GPL-3.0 text fragments."""
+        """Test keyword matching with GPL-3.0-or-later text fragments."""
         matcher = RuleMatcher()
         
-        gpl3_fragment = """
+        # This text contains "or (at your option) any later version" 
+        # which makes it GPL-3.0-or-later, not GPL-3.0-only
+        gpl3_or_later_fragment = """
         This program is free software: you can redistribute it and/or modify
         it under the terms of the GNU General Public License as published by
         the Free Software Foundation, either version 3 of the License, or
@@ -539,7 +541,29 @@ class TestKeywordMatching:
         along with this program.
         """
         
-        result = matcher._keyword_match(normalize_license_text(gpl3_fragment))
+        result = matcher._keyword_match(normalize_license_text(gpl3_or_later_fragment))
+        
+        assert result is not None
+        assert result.spdx_id == "GPL-3.0-or-later"
+        assert result.method == MatchMethod.KEYWORD
+        assert result.confidence >= 0.70
+    
+    def test_keyword_match_gpl3_only(self):
+        """Test keyword matching with GPL-3.0-only text (no 'or later' clause)."""
+        matcher = RuleMatcher()
+        
+        # This text does NOT contain "any later version" clause
+        # which makes it GPL-3.0-only
+        gpl3_only_fragment = """
+        This program is licensed under the GNU General Public License version 3.
+        
+        SPDX-License-Identifier: GPL-3.0-only
+        
+        You should have received a copy of the GNU General Public License
+        along with this program.
+        """
+        
+        result = matcher._keyword_match(normalize_license_text(gpl3_only_fragment))
         
         assert result is not None
         assert result.spdx_id == "GPL-3.0-only"

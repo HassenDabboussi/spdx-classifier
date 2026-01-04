@@ -222,12 +222,12 @@ def train_with_hyperopt(
     
     # Extract TF-IDF and classifier params from best_params
     tfidf_params = {}
-    clf_params = {}
+    classifier_params = {}
     for key, value in search_result.best_params.items():
         if key.startswith('tfidf__'):
             tfidf_params[key.replace('tfidf__', '')] = value
         elif key.startswith('clf__'):
-            clf_params[key.replace('clf__', '')] = value
+            classifier_params[key.replace('clf__', '')] = value
     
     # Train final model on train + val
     logger.info("Training final model on train + validation data...")
@@ -236,7 +236,7 @@ def train_with_hyperopt(
     
     pipeline = LicenseClassifierPipeline(
         tfidf_params=tfidf_params,
-        clf_params=clf_params,
+        classifier_params=classifier_params,
     )
     pipeline.fit(X_combined, y_combined)
     

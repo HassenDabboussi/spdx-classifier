@@ -1,0 +1,1008 @@
+{
+  "model_version": "v1.1.0",
+  "timestamp": "2026-01-04T21:21:52.735806",
+  "metrics": {
+    "accuracy": 0.9761904761904762,
+    "f1_macro": 0.9659024103468548,
+    "f1_weighted": 0.9737339380196521,
+    "f1_micro": 0.9761904761904762,
+    "f1_per_class": {
+      "AGPL-3.0-only": 1.0,
+      "AGPL-3.0-or-later": 1.0,
+      "Apache-2.0": 1.0,
+      "Artistic-2.0": 1.0,
+      "BSD-2-Clause": 1.0,
+      "BSD-3-Clause": 1.0,
+      "BSL-1.0": 1.0,
+      "CC0-1.0": 1.0,
+      "CDDL-1.0": 1.0,
+      "EPL-2.0": 1.0,
+      "EUPL-1.2": 1.0,
+      "GPL-2.0-only": 1.0,
+      "GPL-2.0-or-later": 1.0,
+      "GPL-3.0-only": 0.8571428571428571,
+      "GPL-3.0-or-later": 0.6666666666666666,
+      "ISC": 1.0,
+      "LGPL-2.1-only": 0.8888888888888888,
+      "LGPL-2.1-or-later": 0.6666666666666666,
+      "LGPL-3.0-only": 1.0,
+      "LGPL-3.0-or-later": 1.0,
+      "MIT": 1.0,
+      "MPL-2.0": 1.0,
+      "ODbL-1.0": 1.0,
+      "OpenSSL": 1.0,
+      "Python-2.0": 1.0,
+      "Unlicense": 1.0,
+      "Zlib": 1.0
+    }
+  },
+  "hyperopt": {
+    "best_params": {
+      "tfidf__ngram_range": [
+        1,
+        3
+      ],
+      "tfidf__min_df": 1,
+      "tfidf__max_features": 10000,
+      "tfidf__max_df": 0.9,
+      "clf__class_weight": "balanced",
+      "clf__C": 10.0
+    },
+    "best_score": 0.9353909465020577,
+    "cv_results": [
+      {
+        "rank": 1,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": "balanced",
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.9353909465020577,
+        "std_test_score": 0.009669736501109909,
+        "mean_train_score": 0.9853436298229326,
+        "std_train_score": 0.01675448847268058,
+        "mean_fit_time": 12.138351392745971
+      },
+      {
+        "rank": 2,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": "balanced",
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.9331275720164609,
+        "std_test_score": 0.013316624521725724,
+        "mean_train_score": 0.9810252321712017,
+        "std_train_score": 0.016183198828446193,
+        "mean_fit_time": 21.508791399002074
+      },
+      {
+        "rank": 3,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": "balanced",
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.9283245149911815,
+        "std_test_score": 0.022158189990086403,
+        "mean_train_score": 0.9677959984843021,
+        "std_train_score": 0.01728695416043745,
+        "mean_fit_time": 12.98909273147583
+      },
+      {
+        "rank": 4,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": "balanced",
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.9178894767783656,
+        "std_test_score": 0.025454131679364285,
+        "mean_train_score": 0.966479331906446,
+        "std_train_score": 0.018954723153850352,
+        "mean_fit_time": 13.450756740570068
+      },
+      {
+        "rank": 5,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.9073956496178719,
+        "std_test_score": 0.029548202362256436,
+        "mean_train_score": 0.9656395919362712,
+        "std_train_score": 0.019126451771950853,
+        "mean_fit_time": 20.126233100891113
+      },
+      {
+        "rank": 6,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.8964491475602587,
+        "std_test_score": 0.04063349171176278,
+        "mean_train_score": 0.9519791702480506,
+        "std_train_score": 0.026745276067460334,
+        "mean_fit_time": 12.33025541305542
+      },
+      {
+        "rank": 7,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 5000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.8536037624926515,
+        "std_test_score": 0.04489595193815614,
+        "mean_train_score": 0.905769022225933,
+        "std_train_score": 0.03146066254803713,
+        "mean_fit_time": 1.2810254096984863
+      },
+      {
+        "rank": 8,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": "balanced",
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.8468253968253968,
+        "std_test_score": 0.03975380627790084,
+        "mean_train_score": 0.8998201119973965,
+        "std_train_score": 0.033597705391377256,
+        "mean_fit_time": 10.941238641738892
+      },
+      {
+        "rank": 8,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": "balanced",
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.8468253968253968,
+        "std_test_score": 0.03975380627790084,
+        "mean_train_score": 0.8991112691832905,
+        "std_train_score": 0.03305580443077369,
+        "mean_fit_time": 8.381328773498534
+      },
+      {
+        "rank": 10,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": "balanced",
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.8394238683127572,
+        "std_test_score": 0.05890323517771632,
+        "mean_train_score": 0.89399295457647,
+        "std_train_score": 0.03589520272555494,
+        "mean_fit_time": 4.881538772583008
+      },
+      {
+        "rank": 11,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": "balanced",
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.8283774250440917,
+        "std_test_score": 0.028036803555520604,
+        "mean_train_score": 0.884831483680221,
+        "std_train_score": 0.03210313690570627,
+        "mean_fit_time": 3.8461981296539305
+      },
+      {
+        "rank": 12,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.8145385067607289,
+        "std_test_score": 0.004099853709505333,
+        "mean_train_score": 0.8452450524034963,
+        "std_train_score": 0.009863464372295346,
+        "mean_fit_time": 10.86132526397705
+      },
+      {
+        "rank": 13,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": null,
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.8123339212228101,
+        "std_test_score": 0.009625684434809274,
+        "mean_train_score": 0.8452450524034963,
+        "std_train_score": 0.009863464372295346,
+        "mean_fit_time": 13.190976238250732
+      },
+      {
+        "rank": 13,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.8123339212228101,
+        "std_test_score": 0.009625684434809274,
+        "mean_train_score": 0.8452450524034963,
+        "std_train_score": 0.009863464372295346,
+        "mean_fit_time": 10.394428014755249
+      },
+      {
+        "rank": 15,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.7927865961199294,
+        "std_test_score": 0.020840624738211133,
+        "mean_train_score": 0.8354097398475343,
+        "std_train_score": 0.016480301001493777,
+        "mean_fit_time": 1.3782118320465089
+      },
+      {
+        "rank": 15,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.7927865961199294,
+        "std_test_score": 0.020840624738211133,
+        "mean_train_score": 0.8354097398475343,
+        "std_train_score": 0.016480301001493777,
+        "mean_fit_time": 1.013189172744751
+      },
+      {
+        "rank": 17,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.7874191651969429,
+        "std_test_score": 0.039415869714746664,
+        "mean_train_score": 0.8277721665746018,
+        "std_train_score": 0.023775669555863407,
+        "mean_fit_time": 2.387839412689209
+      },
+      {
+        "rank": 18,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.7829864785420341,
+        "std_test_score": 0.026481555709846706,
+        "mean_train_score": 0.8280808018202755,
+        "std_train_score": 0.019437091716388105,
+        "mean_fit_time": 0.7837803840637207
+      },
+      {
+        "rank": 18,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 5000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.7829864785420341,
+        "std_test_score": 0.026481555709846706,
+        "mean_train_score": 0.8280808018202755,
+        "std_train_score": 0.019437091716388105,
+        "mean_fit_time": 0.7082018852233887
+      },
+      {
+        "rank": 20,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.7742798353909465,
+        "std_test_score": 0.014028772475743358,
+        "mean_train_score": 0.8131050674112583,
+        "std_train_score": 0.018810593919121966,
+        "mean_fit_time": 0.6199114799499512
+      },
+      {
+        "rank": 21,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": null,
+          "clf__C": 10.0
+        },
+        "mean_test_score": 0.773833039388595,
+        "std_test_score": 0.026052475884503233,
+        "mean_train_score": 0.7903025502137583,
+        "std_train_score": 0.020895539117190474,
+        "mean_fit_time": 2.005467939376831
+      },
+      {
+        "rank": 22,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.7719165196942974,
+        "std_test_score": 0.03131543053708108,
+        "mean_train_score": 0.8144539076491565,
+        "std_train_score": 0.021472578362331952,
+        "mean_fit_time": 2.3316851615905763
+      },
+      {
+        "rank": 23,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.7701058201058201,
+        "std_test_score": 0.03613730360910093,
+        "mean_train_score": 0.8176564171056151,
+        "std_train_score": 0.02018829874011606,
+        "mean_fit_time": 5.2130766868591305
+      },
+      {
+        "rank": 24,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.7692768959435626,
+        "std_test_score": 0.017132842354932055,
+        "mean_train_score": 0.7757314463459005,
+        "std_train_score": 0.0039184195213292135,
+        "mean_fit_time": 4.103521728515625
+      },
+      {
+        "rank": 25,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 5000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.7667372134038801,
+        "std_test_score": 0.017446313344694545,
+        "mean_train_score": 0.7762119678185575,
+        "std_train_score": 0.0027275627368098755,
+        "mean_fit_time": 3.3276094436645507
+      },
+      {
+        "rank": 26,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.764620811287478,
+        "std_test_score": 0.016767733322605644,
+        "mean_train_score": 0.7757018356368517,
+        "std_train_score": 0.00394687805527645,
+        "mean_fit_time": 4.61508617401123
+      },
+      {
+        "rank": 27,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": null,
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.7636529314307092,
+        "std_test_score": 0.015145559811629747,
+        "mean_train_score": 0.7682620649265905,
+        "std_train_score": 0.00498817011608881,
+        "mean_fit_time": 7.573630046844483
+      },
+      {
+        "rank": 28,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": null,
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.7629747207524986,
+        "std_test_score": 0.015239061414706816,
+        "mean_train_score": 0.7711076712195335,
+        "std_train_score": 0.006387426672173121,
+        "mean_fit_time": 5.782826471328735
+      },
+      {
+        "rank": 29,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": null,
+          "clf__C": 1.0
+        },
+        "mean_test_score": 0.7611132488910266,
+        "std_test_score": 0.016091514877807373,
+        "mean_train_score": 0.7693435653286527,
+        "std_train_score": 0.005217572027699753,
+        "mean_fit_time": 4.01394362449646
+      },
+      {
+        "rank": 30,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.7607457151901595,
+        "std_test_score": 0.038985917315402345,
+        "mean_train_score": 0.8030137557814274,
+        "std_train_score": 0.026983338283022924,
+        "mean_fit_time": 3.202609395980835
+      },
+      {
+        "rank": 31,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.7600637633970967,
+        "std_test_score": 0.03850282782131513,
+        "mean_train_score": 0.8079957478214066,
+        "std_train_score": 0.02749730724849522,
+        "mean_fit_time": 4.958578586578369
+      },
+      {
+        "rank": 32,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.7579847724292168,
+        "std_test_score": 0.040324358587418334,
+        "mean_train_score": 0.8072562275179676,
+        "std_train_score": 0.021040266567479184,
+        "mean_fit_time": 3.377423572540283
+      },
+      {
+        "rank": 32,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.7579847724292168,
+        "std_test_score": 0.040324358587418334,
+        "mean_train_score": 0.8072562275179676,
+        "std_train_score": 0.021040266567479184,
+        "mean_fit_time": 4.002094793319702
+      },
+      {
+        "rank": 34,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 5000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.7554547098991543,
+        "std_test_score": 0.037938223590831974,
+        "mean_train_score": 0.7993724867222747,
+        "std_train_score": 0.027391885316798335,
+        "mean_fit_time": 0.556673240661621
+      },
+      {
+        "rank": 35,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": "balanced",
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.7419540952874286,
+        "std_test_score": 0.03382930245413281,
+        "mean_train_score": 0.7910794090098936,
+        "std_train_score": 0.014494564626760362,
+        "mean_fit_time": 2.783568859100342
+      },
+      {
+        "rank": 36,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.6702057613168723,
+        "std_test_score": 0.016513600881298926,
+        "mean_train_score": 0.6719230512715753,
+        "std_train_score": 0.019560976409561396,
+        "mean_fit_time": 0.842295789718628
+      },
+      {
+        "rank": 36,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 5000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.6702057613168723,
+        "std_test_score": 0.016513600881298926,
+        "mean_train_score": 0.6719230512715753,
+        "std_train_score": 0.019560976409561396,
+        "mean_fit_time": 0.8329461574554443
+      },
+      {
+        "rank": 36,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.6702057613168723,
+        "std_test_score": 0.016513600881298926,
+        "mean_train_score": 0.6719230512715753,
+        "std_train_score": 0.019560976409561396,
+        "mean_fit_time": 0.6002432346343994
+      },
+      {
+        "rank": 39,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": null,
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.6700293944738389,
+        "std_test_score": 0.016412644462726514,
+        "mean_train_score": 0.6736093577345542,
+        "std_train_score": 0.019075909367824016,
+        "mean_fit_time": 2.233378791809082
+      },
+      {
+        "rank": 40,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 5000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": null,
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.6458318636096414,
+        "std_test_score": 0.030719654821225587,
+        "mean_train_score": 0.6576617051615956,
+        "std_train_score": 0.035096682732090684,
+        "mean_fit_time": 2.3403375148773193
+      },
+      {
+        "rank": 40,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.6458318636096414,
+        "std_test_score": 0.030719654821225587,
+        "mean_train_score": 0.658191481425727,
+        "std_train_score": 0.03558729370332441,
+        "mean_fit_time": 5.577212381362915
+      },
+      {
+        "rank": 40,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 5000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": null,
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.6458318636096414,
+        "std_test_score": 0.030719654821225587,
+        "mean_train_score": 0.6576617051615956,
+        "std_train_score": 0.035096682732090684,
+        "mean_fit_time": 3.6032989978790284
+      },
+      {
+        "rank": 43,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 5000,
+          "tfidf__max_df": 0.95,
+          "clf__class_weight": null,
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.6455320399764843,
+        "std_test_score": 0.0306951446479554,
+        "mean_train_score": 0.6582793869333091,
+        "std_train_score": 0.035442757563356464,
+        "mean_fit_time": 1.5269461631774903
+      },
+      {
+        "rank": 44,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 10000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": null,
+          "clf__C": 0.1
+        },
+        "mean_test_score": 0.6435187446298558,
+        "std_test_score": 0.008061246429759836,
+        "mean_train_score": 0.6525004753485535,
+        "std_train_score": 0.0185612416158847,
+        "mean_fit_time": 0.8698358058929443
+      },
+      {
+        "rank": 45,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": null,
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.46906711891769365,
+        "std_test_score": 0.02372900582112034,
+        "mean_train_score": 0.485135112582594,
+        "std_train_score": 0.024879521579114133,
+        "mean_fit_time": 4.010848665237427
+      },
+      {
+        "rank": 46,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": null,
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.4453221275287661,
+        "std_test_score": 0.026929048076616918,
+        "mean_train_score": 0.46513231111094494,
+        "std_train_score": 0.029460915549138104,
+        "mean_fit_time": 4.834995698928833
+      },
+      {
+        "rank": 46,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 0.9,
+          "clf__class_weight": null,
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.4453221275287661,
+        "std_test_score": 0.026929048076616918,
+        "mean_train_score": 0.46612467537374946,
+        "std_train_score": 0.029165839166273633,
+        "mean_fit_time": 2.8100765705108643
+      },
+      {
+        "rank": 48,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": null,
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.3488970483843888,
+        "std_test_score": 0.04650939129744699,
+        "mean_train_score": 0.370273204655155,
+        "std_train_score": 0.04116608207163933,
+        "mean_fit_time": 10.165407133102416
+      },
+      {
+        "rank": 49,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 15000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": null,
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.2865715103228003,
+        "std_test_score": 0.041698411335018,
+        "mean_train_score": 0.29794757294402363,
+        "std_train_score": 0.03944629146673766,
+        "mean_fit_time": 0.7107949256896973
+      },
+      {
+        "rank": 49,
+        "params": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 20000,
+          "tfidf__max_df": 1.0,
+          "clf__class_weight": null,
+          "clf__C": 0.01
+        },
+        "mean_test_score": 0.2865715103228003,
+        "std_test_score": 0.041698411335018,
+        "mean_train_score": 0.29794757294402363,
+        "std_train_score": 0.03944629146673766,
+        "mean_fit_time": 0.729058837890625
+      }
+    ],
+    "n_iterations": 50,
+    "search_time_seconds": 164.1550509929657,
+    "timestamp": "2026-01-04T21:21:43.547598"
+  }
+}

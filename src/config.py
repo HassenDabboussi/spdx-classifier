@@ -60,7 +60,7 @@ SPLIT_INFO_FILE = DATA_PROCESSED_DIR / "split_info.json"
 # Model Files
 # =============================================================================
 
-MODEL_VERSION = "v1.0.0"
+MODEL_VERSION = "v1.1.0"
 MODEL_DIR = MODELS_DIR / MODEL_VERSION
 
 # Model artifacts
@@ -181,7 +181,7 @@ RULE_THRESHOLD = 0.95  # To be calibrated
 ML_THRESHOLD = 0.70  # To be calibrated
 
 # ML unknown threshold (low confidence → UNKNOWN)
-UNKNOWN_THRESHOLD = 0.50  # To be calibrated
+UNKNOWN_THRESHOLD = 0.25  # Lowered from 0.50 to reduce unknown rate
 
 # Expected Calibration Error target
 ECE_TARGET = 0.05
