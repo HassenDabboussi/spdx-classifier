@@ -11,6 +11,7 @@ Tests cover:
 """
 
 import pytest
+import re
 from pathlib import Path
 
 from src.models.rule_matcher import (
@@ -437,6 +438,178 @@ class TestFuzzyMatching:
             # Should not use fuzzy
             if result:
                 assert result.method != MatchMethod.FUZZY
+
+
+class TestKeywordMatching:
+    """Test keyword pattern matching functionality."""
+    
+    def test_keyword_match_mit(self):
+        """Test keyword matching with MIT license text fragments."""
+        matcher = RuleMatcher()
+        
+        # Partial MIT text with characteristic phrases
+        mit_fragment = """
+        Permission is hereby granted, free of charge, to any person obtaining
+        a copy of this software.
+        
+        The above copyright notice and this permission notice shall be included
+        in all copies or substantial portions of the Software.
+        
+        THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+        """
+        
+        result = matcher._keyword_match(normalize_license_text(mit_fragment))
+        
+        assert result is not None
+        assert result.spdx_id == "MIT"
+        assert result.method == MatchMethod.KEYWORD
+        assert result.confidence >= 0.70
+        assert result.confidence < 0.90  # Less than fuzzy/exact
+    
+    def test_keyword_match_apache(self):
+        """Test keyword matching with Apache-2.0 text fragments."""
+        matcher = RuleMatcher()
+        
+        apache_fragment = """
+        Licensed under the Apache License, Version 2.0 (the "License");
+        you may not use this file except in compliance with the License.
+        You may obtain a copy of the License at
+        
+        http://www.apache.org/licenses/LICENSE-2.0
+        
+        Unless required by applicable law or agreed to in writing, software
+        distributed under the License is distributed on an "AS IS" BASIS.
+        """
+        
+        result = matcher._keyword_match(normalize_license_text(apache_fragment))
+        
+        assert result is not None
+        assert result.spdx_id == "Apache-2.0"
+        assert result.method == MatchMethod.KEYWORD
+        assert result.confidence >= 0.70
+    
+    def test_keyword_match_gpl3(self):
+        """Test keyword matching with GPL-3.0 text fragments."""
+        matcher = RuleMatcher()
+        
+        gpl3_fragment = """
+        This program is free software: you can redistribute it and/or modify
+        it under the terms of the GNU General Public License as published by
+        the Free Software Foundation, either version 3 of the License, or
+        (at your option) any later version.
+        
+        You should have received a copy of the GNU General Public License
+        along with this program.
+        """
+        
+        result = matcher._keyword_match(normalize_license_text(gpl3_fragment))
+        
+        assert result is not None
+        assert result.spdx_id == "GPL-3.0-only"
+        assert result.method == MatchMethod.KEYWORD
+        assert result.confidence >= 0.70
+    
+    def test_keyword_no_match_random_text(self):
+        """Test that random text doesn't match any patterns."""
+        matcher = RuleMatcher()
+        
+        random_text = """
+        This is some random text that doesn't contain any license patterns
+        or characteristic phrases from known licenses.
+        """
+        
+        result = matcher._keyword_match(normalize_license_text(random_text))
+        
+        assert result is None
+    
+    def test_keyword_threshold_configurable(self, tmp_path):
+        """Test that keyword threshold is configurable."""
+        matcher1 = RuleMatcher(keyword_threshold=0.70)
+        matcher2 = RuleMatcher(keyword_threshold=0.85)
+        
+        assert matcher1.keyword_threshold == 0.70
+        assert matcher2.keyword_threshold == 0.85
+    
+    def test_keyword_confidence_mapping(self):
+        """Test confidence score mapping based on pattern match ratio."""
+        matcher = RuleMatcher()
+        
+        # Create a test text that matches some but not all MIT patterns
+        partial_mit = """
+        Permission is hereby granted, free of charge.
+        This is some other text.
+        """
+        
+        result = matcher._keyword_match(normalize_license_text(partial_mit))
+        
+        if result and result.spdx_id == "MIT":
+            # Partial match should have lower confidence than full match
+            assert 0.70 <= result.confidence < 0.89
+    
+    def test_keyword_disabled(self, tmp_path):
+        """Test that keyword matching can be disabled."""
+        matcher = RuleMatcher(keyword_match=False)
+        
+        mit_fragment = "Permission is hereby granted, free of charge"
+        result = matcher._keyword_match(normalize_license_text(mit_fragment))
+        
+        assert result is None
+    
+    def test_keyword_case_insensitive(self):
+        """Test that keyword matching is case-insensitive."""
+        matcher = RuleMatcher()
+        
+        # All lowercase
+        mit_lower = """
+        permission is hereby granted, free of charge, to any person obtaining
+        a copy of this software.
+        """
+        
+        # All uppercase  
+        mit_upper = """
+        PERMISSION IS HEREBY GRANTED, FREE OF CHARGE, TO ANY PERSON OBTAINING
+        A COPY OF THIS SOFTWARE.
+        """
+        
+        result_lower = matcher._keyword_match(normalize_license_text(mit_lower))
+        result_upper = matcher._keyword_match(normalize_license_text(mit_upper))
+        
+        assert result_lower is not None
+        assert result_upper is not None
+        assert result_lower.spdx_id == result_upper.spdx_id == "MIT"
+    
+    def test_keyword_patterns_compiled(self):
+        """Test that patterns are compiled on load."""
+        matcher = RuleMatcher()
+        
+        if matcher.keyword_match_enabled:
+            assert len(matcher.patterns) > 0
+            
+            # Check that patterns are compiled regex objects
+            for spdx_id, patterns in matcher.patterns.items():
+                assert isinstance(patterns, list)
+                for pattern in patterns:
+                    assert isinstance(pattern, re.Pattern)
+    
+    def test_match_orchestration_keyword(self, tmp_path):
+        """Test that keyword matching is used when exact/fuzzy don't match."""
+        matcher = RuleMatcher(
+            exact_match=True,
+            fuzzy_match=True,
+            keyword_match=True
+        )
+        
+        # Use partial MIT text (won't match exact or fuzzy, but will match keyword)
+        partial_mit = """
+        Permission is hereby granted, free of charge.
+        The above copyright notice and this permission notice shall be included.
+        """
+        
+        result = matcher.match(partial_mit)
+        
+        if result:
+            assert result.spdx_id == "MIT"
+            assert result.method == MatchMethod.KEYWORD
 
 
 if __name__ == "__main__":
