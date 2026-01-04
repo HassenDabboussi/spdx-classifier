@@ -30,6 +30,16 @@ MODELS_DIR = PROJECT_ROOT / "models"
 # Report directories
 REPORTS_DIR = PROJECT_ROOT / "reports"
 
+# =============================================================================
+# Model Files
+# =============================================================================
+
+MODEL_VERSION = "v1.1.0"
+MODEL_DIR = MODELS_DIR / MODEL_VERSION
+
+# Version-specific report directory
+MODEL_REPORTS_DIR = REPORTS_DIR / MODEL_VERSION
+
 # Notebook directories
 NOTEBOOKS_DIR = PROJECT_ROOT / "notebooks"
 
@@ -39,9 +49,6 @@ TESTS_DIR = PROJECT_ROOT / "tests"
 # =============================================================================
 # Data Files
 # =============================================================================
-
-# Target license list
-TARGET_SPDX_FILE = DATA_DIR / "top_30_spdx.txt"
 
 # Metadata files
 ALIAS_MAP_FILE = DATA_DIR / "alias_map.json"
@@ -56,12 +63,12 @@ VAL_FILE = DATA_PROCESSED_DIR / "val.csv"
 TEST_FILE = DATA_PROCESSED_DIR / "test.csv"
 SPLIT_INFO_FILE = DATA_PROCESSED_DIR / "split_info.json"
 
-# =============================================================================
-# Model Files
-# =============================================================================
+# Target license list
+TARGET_SPDX_FILE = DATA_DIR / "top_30_spdx.txt"
 
-MODEL_VERSION = "v1.1.0"
-MODEL_DIR = MODELS_DIR / MODEL_VERSION
+# =============================================================================
+# Model Artifacts
+# =============================================================================
 
 # Model artifacts
 ML_PIPELINE_FILE = MODEL_DIR / "pipeline.joblib"

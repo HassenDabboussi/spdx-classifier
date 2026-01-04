@@ -31,6 +31,7 @@ from src.config import (
     TEST_FILE,
     MODELS_DIR,
     REPORTS_DIR,
+    MODEL_REPORTS_DIR,
     MODEL_VERSION,
 )
 from src.models.model_loader import load_model, ModelBundle
@@ -610,10 +611,15 @@ def main() -> int:
     """Main entry point for evaluation CLI."""
     args = parse_args()
     
+    # Determine report directory based on model version
+    model_version = args.model
+    reports_dir = REPORTS_DIR / model_version
+    reports_dir.mkdir(parents=True, exist_ok=True)
+    
     # Set default output file if not specified
     output_file = args.out
     if output_file is None:
-        output_file = REPORTS_DIR / f"evaluation_{args.model}.json"
+        output_file = reports_dir / f"evaluation_{args.model}.json"
     
     try:
         result = run_evaluation(

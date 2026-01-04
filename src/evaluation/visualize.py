@@ -20,7 +20,7 @@ matplotlib.use('Agg')  # Non-interactive backend for saving files
 import seaborn as sns
 from sklearn.metrics import confusion_matrix, precision_recall_curve
 
-from src.config import REPORTS_DIR
+from src.config import REPORTS_DIR, MODEL_VERSION, TEST_FILE
 from src.evaluation.stratified import LICENSE_FAMILIES, get_license_family
 
 # Setup logging
@@ -441,8 +441,13 @@ def main():
     parser = argparse.ArgumentParser(description="Generate evaluation visualizations")
     parser.add_argument('--model', '-m', default=MODEL_VERSION, help="Model version")
     parser.add_argument('--test', '-t', default=str(TEST_FILE), help="Test file path")
-    parser.add_argument('--out', '-o', default=str(REPORTS_DIR), help="Output directory")
+    parser.add_argument('--out', '-o', default=None, help="Output directory")
     args = parser.parse_args()
+    
+    # Determine output directory based on model version
+    output_dir = args.out if args.out else str(REPORTS_DIR / args.model)
+    Path(output_dir).mkdir(parents=True, exist_ok=True)
+    args.out = output_dir
     
     # Load model and data
     model = load_model(args.model)
@@ -462,7 +467,8 @@ def main():
         confidences.append(result.confidence)
     
     # Load per-class metrics from evaluation
-    eval_path = REPORTS_DIR / f"evaluation_{args.model}.json"
+    reports_dir = REPORTS_DIR / args.model
+    eval_path = reports_dir / f"evaluation_{args.model}.json"
     with open(eval_path) as f:
         eval_data = json.load(f)
     per_class_metrics = eval_data['per_class']

@@ -17,7 +17,7 @@ from collections import Counter
 import pandas as pd
 import numpy as np
 
-from src.config import REPORTS_DIR
+from src.config import REPORTS_DIR, MODEL_VERSION
 from src.evaluation.stratified import get_license_family
 
 # Setup logging
@@ -557,8 +557,15 @@ def main():
     parser = argparse.ArgumentParser(description="Run error analysis")
     parser.add_argument('--model', '-m', default=MODEL_VERSION, help="Model version")
     parser.add_argument('--test', '-t', default=str(TEST_FILE), help="Test file path")
-    parser.add_argument('--out', '-o', default=str(REPORTS_DIR), help="Output directory")
+    parser.add_argument('--out', '-o', default=None, help="Output directory")
     args = parser.parse_args()
+    
+    # Determine output directory
+    if args.out:
+        reports_dir = Path(args.out)
+    else:
+        reports_dir = REPORTS_DIR / args.model
+    reports_dir.mkdir(parents=True, exist_ok=True)
     
     # Load model and data
     model = load_model(args.model)
@@ -575,10 +582,10 @@ def main():
         confidences.append(result.confidence)
     
     # Run analysis
-    result = run_error_analysis(test_df, predictions, confidences, args.out)
+    result = run_error_analysis(test_df, predictions, confidences, reports_dir)
     
     # Generate report
-    generate_error_analysis_report(result, Path(args.out) / "error_analysis.md")
+    generate_error_analysis_report(result, reports_dir / "error_analysis.md")
     
     # Print summary
     print_error_summary(result)

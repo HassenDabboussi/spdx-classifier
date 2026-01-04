@@ -477,8 +477,10 @@ def main():
     parser.add_argument('--out', '-o', default=None, help="Output JSON file")
     args = parser.parse_args()
     
-    # Set default output
-    output_file = args.out or REPORTS_DIR / "stratified_analysis.json"
+    # Set default output to versioned directory
+    reports_dir = REPORTS_DIR / args.model
+    reports_dir.mkdir(parents=True, exist_ok=True)
+    output_file = args.out or reports_dir / "stratified_analysis.json"
     
     # Load model and data
     model = load_model(args.model)
