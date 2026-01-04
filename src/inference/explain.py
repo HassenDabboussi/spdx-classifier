@@ -511,6 +511,69 @@ def main():
                 print(f"\nClass {spdx_id} not found in model")
 
 
+def get_top_features(
+    model,
+    text: str,
+    predicted_class: str,
+    top_n: int = 10
+) -> List[Tuple[str, float]]:
+    """
+    Get top features that contributed to a specific prediction.
+    
+    Args:
+        model: Loaded EnsembleClassifier model
+        text: Input text that was classified
+        predicted_class: The predicted SPDX ID
+        top_n: Number of top features to return
+        
+    Returns:
+        List of (feature_name, coefficient) tuples
+    """
+    # Get the ML pipeline from the ensemble
+    # Handle both EnsembleClassifier and direct pipeline
+    if hasattr(model, 'ensemble'):
+        ml_pipeline = model.ensemble.ml_pipeline
+    elif hasattr(model, 'ml_pipeline'):
+        ml_pipeline = model.ml_pipeline
+    else:
+        logger.warning("Model does not have ml_pipeline attribute")
+        return []
+    
+    # Transform the text to get feature vector
+    text_vector = ml_pipeline.vectorizer.transform([text])
+    
+    # Get coefficients for the predicted class
+    label_encoder = ml_pipeline.label_encoder
+    try:
+        class_idx = list(label_encoder.classes_).index(predicted_class)
+    except ValueError:
+        logger.warning(f"Class {predicted_class} not found in model")
+        return []
+    
+    # Get feature names
+    feature_names = ml_pipeline.vectorizer.get_feature_names_out()
+    
+    # Get coefficients for this class
+    coefficients = ml_pipeline.classifier.coef_[class_idx]
+    
+    # Get non-zero features in the input text
+    nonzero_indices = text_vector.nonzero()[1]
+    
+    # Calculate contribution of each feature (coefficient * feature_value)
+    contributions = []
+    for idx in nonzero_indices:
+        feature_name = feature_names[idx]
+        coef = coefficients[idx]
+        value = text_vector[0, idx]
+        contribution = coef * value
+        contributions.append((feature_name, contribution))
+    
+    # Sort by absolute contribution
+    contributions.sort(key=lambda x: abs(x[1]), reverse=True)
+    
+    return contributions[:top_n]
+
+
 if __name__ == '__main__':
     logging.basicConfig(level=logging.INFO)
     main()
