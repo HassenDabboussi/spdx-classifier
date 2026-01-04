@@ -6,4 +6,20 @@ This package contains:
 - Hyperparameter optimization
 """
 
-__all__ = []
+from src.training.hyperopt import (
+    SearchResult,
+    HyperparameterSearcher,
+    get_default_search_space,
+    create_pipeline_for_search,
+    create_cv_splitter,
+    run_hyperparameter_search,
+)
+
+__all__ = [
+    'SearchResult',
+    'HyperparameterSearcher',
+    'get_default_search_space',
+    'create_pipeline_for_search',
+    'create_cv_splitter',
+    'run_hyperparameter_search',
+]
