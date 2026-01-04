@@ -1,0 +1,173 @@
+{
+  "by_length": {
+    "dimension": "length",
+    "strata": [
+      {
+        "stratum_name": "length",
+        "stratum_value": "long",
+        "sample_count": 6,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "unknown_count": 1,
+        "unknown_rate": 0.16666666666666666
+      },
+      {
+        "stratum_name": "length",
+        "stratum_value": "medium",
+        "sample_count": 22,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "unknown_count": 0,
+        "unknown_rate": 0.0
+      },
+      {
+        "stratum_name": "length",
+        "stratum_value": "short",
+        "sample_count": 3,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "unknown_count": 0,
+        "unknown_rate": 0.0
+      },
+      {
+        "stratum_name": "length",
+        "stratum_value": "very_long",
+        "sample_count": 53,
+        "accuracy": 0.9655172413793104,
+        "precision": 0.9655172413793104,
+        "recall": 0.9655172413793104,
+        "f1": 0.9655172413793104,
+        "unknown_count": 24,
+        "unknown_rate": 0.4528301886792453
+      }
+    ],
+    "weak_segments": []
+  },
+  "by_family": {
+    "dimension": "family",
+    "strata": [
+      {
+        "stratum_name": "family",
+        "stratum_value": "other",
+        "sample_count": 17,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "unknown_count": 0,
+        "unknown_rate": 0.0
+      },
+      {
+        "stratum_name": "family",
+        "stratum_value": "permissive",
+        "sample_count": 29,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "unknown_count": 0,
+        "unknown_rate": 0.0
+      },
+      {
+        "stratum_name": "family",
+        "stratum_value": "strong_copyleft",
+        "sample_count": 17,
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "unknown_count": 17,
+        "unknown_rate": 1.0
+      },
+      {
+        "stratum_name": "family",
+        "stratum_value": "weak_copyleft",
+        "sample_count": 21,
+        "accuracy": 0.9230769230769231,
+        "precision": 0.8846153846153846,
+        "recall": 0.9230769230769231,
+        "f1": 0.8974358974358974,
+        "unknown_count": 8,
+        "unknown_rate": 0.38095238095238093
+      }
+    ],
+    "weak_segments": [
+      "strong_copyleft"
+    ]
+  },
+  "by_source": {
+    "dimension": "source",
+    "strata": [
+      {
+        "stratum_name": "source",
+        "stratum_value": "scancode_db",
+        "sample_count": 39,
+        "accuracy": 0.9583333333333334,
+        "precision": 0.9375,
+        "recall": 0.9583333333333334,
+        "f1": 0.9444444444444443,
+        "unknown_count": 15,
+        "unknown_rate": 0.38461538461538464
+      },
+      {
+        "stratum_name": "source",
+        "stratum_value": "spdx_official",
+        "sample_count": 45,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "unknown_count": 10,
+        "unknown_rate": 0.2222222222222222
+      }
+    ],
+    "weak_segments": []
+  },
+  "by_method": {
+    "dimension": "method",
+    "strata": [
+      {
+        "stratum_name": "method",
+        "stratum_value": "ml",
+        "sample_count": 49,
+        "accuracy": 0.9795918367346939,
+        "precision": 0.9693877551020408,
+        "recall": 0.9795918367346939,
+        "f1": 0.9727891156462585,
+        "unknown_count": 0,
+        "unknown_rate": 0.0
+      },
+      {
+        "stratum_name": "method",
+        "stratum_value": "rule_exact",
+        "sample_count": 10,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "unknown_count": 0,
+        "unknown_rate": 0.0
+      },
+      {
+        "stratum_name": "method",
+        "stratum_value": "unknown",
+        "sample_count": 25,
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "unknown_count": 25,
+        "unknown_rate": 1.0
+      }
+    ],
+    "weak_segments": [
+      "unknown"
+    ]
+  }
+}

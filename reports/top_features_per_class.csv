@@ -1,0 +1,1081 @@
+spdx_id,feature,coefficient,rank,type
+AGPL-3.0-only,work,0.8466021678216918,1,positive
+AGPL-3.0-only,covered work,0.7679990934062583,2,positive
+AGPL-3.0-only,affero,0.6887031799260692,3,positive
+AGPL-3.0-only,corresponding source,0.6114652374432563,4,positive
+AGPL-3.0-only,corresponding,0.515254158732619,5,positive
+AGPL-3.0-only,you,0.5020437887169469,6,positive
+AGPL-3.0-only,the corresponding,0.4842087514856,7,positive
+AGPL-3.0-only,network,0.4801238079490645,8,positive
+AGPL-3.0-only,source,0.4731063253173502,9,positive
+AGPL-3.0-only,license,0.46342876859884585,10,positive
+AGPL-3.0-only,server,0.4605121946785139,11,positive
+AGPL-3.0-only,affero general,0.4469437598640987,12,positive
+AGPL-3.0-only,convey,0.43878155031886656,13,positive
+AGPL-3.0-only,covered,0.42809011257340307,14,positive
+AGPL-3.0-only,that,0.4074966888904855,15,positive
+AGPL-3.0-only,the work,0.3907714078017651,16,positive
+AGPL-3.0-only,gnu affero,0.3865039048486061,17,positive
+AGPL-3.0-only,this license,0.3858949781435168,18,positive
+AGPL-3.0-only,product,0.3770482770989636,19,positive
+AGPL-3.0-only,code,0.3185154367620728,20,positive
+AGPL-3.0-only,library,-0.4409668537538443,1,negative
+AGPL-3.0-only,the library,-0.36718181344841294,2,negative
+AGPL-3.0-only,software,-0.2189542930088534,3,negative
+AGPL-3.0-only,the gpl,-0.19198304106279696,4,negative
+AGPL-3.0-only,covered software,-0.1870798576656232,5,negative
+AGPL-3.0-only,show,-0.16494497442852205,6,negative
+AGPL-3.0-only,we,-0.16465544157033038,7,negative
+AGPL-3.0-only,gnu general,-0.1519438151388837,8,negative
+AGPL-3.0-only,gnu gpl,-0.14040503572703625,9,negative
+AGPL-3.0-only,distribute,-0.13571480930947175,10,negative
+AGPL-3.0-only,gpl,-0.13431050813680315,11,negative
+AGPL-3.0-only,derivative,-0.13318696056248447,12,negative
+AGPL-3.0-only,database,-0.12641561364164006,13,negative
+AGPL-3.0-only,this software,-0.12639206435909298,14,negative
+AGPL-3.0-only,lesser,-0.12287096218938375,15,negative
+AGPL-3.0-only,licence,-0.11904124792976296,16,negative
+AGPL-3.0-only,lesser general,-0.1185344309212854,17,negative
+AGPL-3.0-only,the software,-0.11676011235261115,18,negative
+AGPL-3.0-only,package,-0.11257994294635686,19,negative
+AGPL-3.0-only,gnu lesser,-0.10451918176448559,20,negative
+AGPL-3.0-or-later,affero,1.0237884701903097,1,positive
+AGPL-3.0-or-later,work,0.7707816604298311,2,positive
+AGPL-3.0-or-later,affero general,0.7621468094571819,3,positive
+AGPL-3.0-or-later,gnu affero,0.6967363942738999,4,positive
+AGPL-3.0-or-later,covered work,0.6153996139668366,5,positive
+AGPL-3.0-or-later,corresponding source,0.5549803800372715,6,positive
+AGPL-3.0-or-later,license,0.5201315480692257,7,positive
+AGPL-3.0-or-later,corresponding,0.4636091245419559,8,positive
+AGPL-3.0-or-later,server,0.46035632551978656,9,positive
+AGPL-3.0-or-later,network,0.45586831450799703,10,positive
+AGPL-3.0-or-later,source,0.44796649374834957,11,positive
+AGPL-3.0-or-later,the corresponding,0.442005656833964,12,positive
+AGPL-3.0-or-later,you,0.4322776662186011,13,positive
+AGPL-3.0-or-later,public,0.41527684262730485,14,positive
+AGPL-3.0-or-later,the work,0.39621526705153004,15,positive
+AGPL-3.0-or-later,convey,0.38568618023034257,16,positive
+AGPL-3.0-or-later,that,0.3819556171676241,17,positive
+AGPL-3.0-or-later,covered,0.3459690194971368,18,positive
+AGPL-3.0-or-later,product,0.320978873177624,19,positive
+AGPL-3.0-or-later,general public,0.3206194481806389,20,positive
+AGPL-3.0-or-later,library,-0.4717469795732113,1,negative
+AGPL-3.0-or-later,the library,-0.3894671792038041,2,negative
+AGPL-3.0-or-later,the gpl,-0.1865729624275754,3,negative
+AGPL-3.0-or-later,covered software,-0.18438123316553587,4,negative
+AGPL-3.0-or-later,show,-0.16404126423994306,5,negative
+AGPL-3.0-or-later,we,-0.1633812338915888,6,negative
+AGPL-3.0-or-later,gnu general,-0.16249432048008822,7,negative
+AGPL-3.0-or-later,software,-0.14758623208473395,8,negative
+AGPL-3.0-or-later,gnu gpl,-0.14230789576196629,9,negative
+AGPL-3.0-or-later,distribute,-0.13566010495020536,10,negative
+AGPL-3.0-or-later,derivative,-0.13515924473815227,11,negative
+AGPL-3.0-or-later,this software,-0.1305573857948793,12,negative
+AGPL-3.0-or-later,lesser,-0.1302275035640591,13,negative
+AGPL-3.0-or-later,database,-0.12555223501233298,14,negative
+AGPL-3.0-or-later,lesser general,-0.12540506656037034,15,negative
+AGPL-3.0-or-later,gpl,-0.12444872560577232,16,negative
+AGPL-3.0-or-later,licence,-0.11901508417442068,17,negative
+AGPL-3.0-or-later,the software,-0.11610929159437033,18,negative
+AGPL-3.0-or-later,package,-0.11382700118428943,19,negative
+AGPL-3.0-or-later,combined work,-0.11049784081625331,20,negative
+Apache-2.0,shall mean,1.0045418437816733,1,positive
+Apache-2.0,the work,0.9522997437517159,2,positive
+Apache-2.0,mean,0.8833382928692335,3,positive
+Apache-2.0,derivative works,0.8449211110646794,4,positive
+Apache-2.0,derivative,0.7322891518876189,5,positive
+Apache-2.0,copyright owner,0.65451569229046,6,positive
+Apache-2.0,work,0.643655884006401,7,positive
+Apache-2.0,entity,0.6183868535972508,8,positive
+Apache-2.0,contribution,0.6110418525151541,9,positive
+Apache-2.0,mean the,0.6101347824522781,10,positive
+Apache-2.0,object form,0.5800735855820671,11,positive
+Apache-2.0,works,0.5647406228360675,12,positive
+Apache-2.0,licensor,0.5575279225097937,13,positive
+Apache-2.0,owner,0.5063654211705131,14,positive
+Apache-2.0,shall,0.45789526201088643,15,positive
+Apache-2.0,submitted,0.44195413863025956,16,positive
+Apache-2.0,the license,0.3723004776666109,17,positive
+Apache-2.0,within,0.3676553161652523,18,positive
+Apache-2.0,the purposes,0.36608086947136675,19,positive
+Apache-2.0,or object,0.36509726705020507,20,positive
+Apache-2.0,program,-0.4194734549632803,1,negative
+Apache-2.0,software,-0.39664182520009766,2,negative
+Apache-2.0,the program,-0.33966371604946577,3,negative
+Apache-2.0,it,-0.3287220692835206,4,negative
+Apache-2.0,library,-0.28238627292390944,5,negative
+Apache-2.0,covered,-0.23877263811238886,6,negative
+Apache-2.0,public,-0.22749114868446635,7,negative
+Apache-2.0,the library,-0.22521051142968498,8,negative
+Apache-2.0,the software,-0.2108899340094017,9,negative
+Apache-2.0,covered software,-0.20344582045608411,10,negative
+Apache-2.0,licence,-0.1989038036445962,11,negative
+Apache-2.0,rights,-0.19482456383130423,12,negative
+Apache-2.0,general,-0.18771337173797717,13,negative
+Apache-2.0,general public,-0.1874580501845982,14,negative
+Apache-2.0,public license,-0.18212045159309656,15,negative
+Apache-2.0,covered work,-0.17972012859638375,16,negative
+Apache-2.0,gnu,-0.16999770776602022,17,negative
+Apache-2.0,code,-0.16636994194612365,18,negative
+Apache-2.0,this software,-0.16632133256746345,19,negative
+Apache-2.0,database,-0.1598078169600661,20,negative
+Artistic-2.0,package,2.3611008746018483,1,positive
+Artistic-2.0,the package,1.6116387720381349,2,positive
+Artistic-2.0,standard version,1.2261435784150623,3,positive
+Artistic-2.0,the standard,1.087170602246917,4,positive
+Artistic-2.0,standard,0.79876020973544,5,positive
+Artistic-2.0,modified,0.7670191879447845,6,positive
+Artistic-2.0,version,0.6733517704032869,7,positive
+Artistic-2.0,modified version,0.6580539853181613,8,positive
+Artistic-2.0,copyright holder,0.5071392866706663,9,positive
+Artistic-2.0,holder,0.4747664491784921,10,positive
+Artistic-2.0,instructions,0.4017029900333103,11,positive
+Artistic-2.0,artistic,0.3932375954850622,12,positive
+Artistic-2.0,package if,0.3932375954850622,13,positive
+Artistic-2.0,the copyright,0.3321589193729669,14,positive
+Artistic-2.0,package in,0.3147632492146942,15,positive
+Artistic-2.0,original license,0.3147632492146942,16,positive
+Artistic-2.0,fees,0.3075284222951646,17,positive
+Artistic-2.0,compiled form,0.3018386257634485,18,positive
+Artistic-2.0,artistic license,0.2988592279546856,19,positive
+Artistic-2.0,the modified,0.2953040016910182,20,positive
+Artistic-2.0,work,-0.48601804199280596,1,negative
+Artistic-2.0,software,-0.36769172381789844,2,negative
+Artistic-2.0,program,-0.3472072101910039,3,negative
+Artistic-2.0,library,-0.28003812402934847,4,negative
+Artistic-2.0,the program,-0.27717692034900143,5,negative
+Artistic-2.0,the work,-0.23494528086354996,6,negative
+Artistic-2.0,the library,-0.22313742824525779,7,negative
+Artistic-2.0,public,-0.19868364777281142,8,negative
+Artistic-2.0,the software,-0.1959085960762677,9,negative
+Artistic-2.0,covered,-0.18562147601000667,10,negative
+Artistic-2.0,this software,-0.18540702178634116,11,negative
+Artistic-2.0,under,-0.1716519800597427,12,negative
+Artistic-2.0,general public,-0.1689356539611386,13,negative
+Artistic-2.0,public license,-0.16135257331399322,14,negative
+Artistic-2.0,gnu,-0.1560978373239401,15,negative
+Artistic-2.0,an,-0.15365774494316564,16,negative
+Artistic-2.0,code,-0.15135001309934243,17,negative
+Artistic-2.0,rights,-0.15060824796534986,18,negative
+Artistic-2.0,conditions,-0.14941568237955527,19,negative
+Artistic-2.0,general,-0.1436554128190626,20,negative
+BSD-2-Clause,of conditions,0.7334871398998248,1,positive
+BSD-2-Clause,this list,0.7334871398998248,2,positive
+BSD-2-Clause,redistributions,0.7194892608187665,3,positive
+BSD-2-Clause,notice this,0.6575700952865821,4,positive
+BSD-2-Clause,following disclaimer,0.6546519554182089,5,positive
+BSD-2-Clause,conditions and,0.64456917168548,6,positive
+BSD-2-Clause,list of,0.5499755928741329,7,positive
+BSD-2-Clause,list,0.5469329888535404,8,positive
+BSD-2-Clause,above copyright,0.5198706347654262,9,positive
+BSD-2-Clause,binary,0.46441829114902466,10,positive
+BSD-2-Clause,conditions,0.4190332558844709,11,positive
+BSD-2-Clause,forms with,0.4124895668813338,12,positive
+BSD-2-Clause,code must,0.4124895668813338,13,positive
+BSD-2-Clause,permitted provided,0.4124895668813338,14,positive
+BSD-2-Clause,binary forms,0.4124895668813338,15,positive
+BSD-2-Clause,redistribution and,0.4124895668813338,16,positive
+BSD-2-Clause,met redistributions,0.4124895668813338,17,positive
+BSD-2-Clause,and binary,0.4124895668813338,18,positive
+BSD-2-Clause,redistributions of,0.4002383086539101,19,positive
+BSD-2-Clause,retain the,0.4002383086539101,20,positive
+BSD-2-Clause,you,-0.46115227719540525,1,negative
+BSD-2-Clause,license,-0.4575227754088352,2,negative
+BSD-2-Clause,work,-0.3636857067045902,3,negative
+BSD-2-Clause,written permission,-0.33824053602439974,4,negative
+BSD-2-Clause,products derived,-0.32412130557048124,5,negative
+BSD-2-Clause,prior written,-0.32238757401245044,6,negative
+BSD-2-Clause,its contributors,-0.30880701161719637,7,negative
+BSD-2-Clause,without specific,-0.30786955110888703,8,negative
+BSD-2-Clause,contributors may,-0.30043307579844497,9,negative
+BSD-2-Clause,software,-0.29113581423741464,10,negative
+BSD-2-Clause,promote products,-0.27862129698769306,11,negative
+BSD-2-Clause,to endorse,-0.27862129698769306,12,negative
+BSD-2-Clause,endorse,-0.27862129698769306,13,negative
+BSD-2-Clause,endorse or,-0.27862129698769306,14,negative
+BSD-2-Clause,or promote,-0.27862129698769306,15,negative
+BSD-2-Clause,software without,-0.2722288915827598,16,negative
+BSD-2-Clause,of the,-0.2702349811828013,17,negative
+BSD-2-Clause,promote,-0.2685717363768063,18,negative
+BSD-2-Clause,from this,-0.25806974291245566,19,negative
+BSD-2-Clause,program,-0.24924528327621936,20,negative
+BSD-3-Clause,redistributions,0.7183508745850782,1,positive
+BSD-3-Clause,contributors,0.6816343184719242,2,positive
+BSD-3-Clause,without specific,0.663500189027706,3,positive
+BSD-3-Clause,contributors may,0.6409481233034804,4,positive
+BSD-3-Clause,its contributors,0.6244473329405057,5,positive
+BSD-3-Clause,prior written,0.6015132913410643,6,positive
+BSD-3-Clause,products derived,0.5983443594139967,7,positive
+BSD-3-Clause,written permission,0.5831743328409003,8,positive
+BSD-3-Clause,of conditions,0.5801843963715271,9,positive
+BSD-3-Clause,this list,0.5801843963715271,10,positive
+BSD-3-Clause,promote products,0.5406629332123611,11,positive
+BSD-3-Clause,or promote,0.5406629332123611,12,positive
+BSD-3-Clause,endorse or,0.5406629332123611,13,positive
+BSD-3-Clause,endorse,0.5406629332123611,14,positive
+BSD-3-Clause,to endorse,0.5406629332123611,15,positive
+BSD-3-Clause,notice this,0.51951578428927,16,positive
+BSD-3-Clause,following disclaimer,0.5157068417622738,17,positive
+BSD-3-Clause,conditions and,0.5094692590928973,18,positive
+BSD-3-Clause,promote,0.5088251884849796,19,positive
+BSD-3-Clause,above copyright,0.5034410957572775,20,positive
+BSD-3-Clause,license,-0.47560048322377085,1,negative
+BSD-3-Clause,you,-0.4751140460879096,2,negative
+BSD-3-Clause,work,-0.37138202393105413,3,negative
+BSD-3-Clause,openssl,-0.2769980998302053,4,negative
+BSD-3-Clause,program,-0.2549339590651087,5,negative
+BSD-3-Clause,this license,-0.2502774841175395,6,negative
+BSD-3-Clause,the software,-0.23040766457253692,7,negative
+BSD-3-Clause,library,-0.2205276059874603,8,negative
+BSD-3-Clause,it,-0.21278589811875184,9,negative
+BSD-3-Clause,under,-0.2104139103546215,10,negative
+BSD-3-Clause,by,-0.20497350037532397,11,negative
+BSD-3-Clause,that,-0.20443464487895244,12,negative
+BSD-3-Clause,the program,-0.20151816420026294,13,negative
+BSD-3-Clause,the work,-0.17969720094784028,14,negative
+BSD-3-Clause,version,-0.1757381767782185,15,negative
+BSD-3-Clause,the library,-0.1744410552878571,16,negative
+BSD-3-Clause,the openssl,-0.16134491885404179,17,negative
+BSD-3-Clause,terms,-0.15920760565213038,18,negative
+BSD-3-Clause,all,-0.15864951177682818,19,negative
+BSD-3-Clause,public,-0.15357406757333905,20,negative
+BSL-1.0,the software,1.788638274207566,1,positive
+BSL-1.0,software,0.9133236817457353,2,positive
+BSL-1.0,software and,0.7582387036857782,3,positive
+BSL-1.0,works of,0.5715662503925896,4,positive
+BSL-1.0,derivative works,0.5573949990678944,5,positive
+BSL-1.0,execute and,0.5214096007887572,6,positive
+BSL-1.0,accompanying documentation,0.5214096007887572,7,positive
+BSL-1.0,display distribute,0.5214096007887572,8,positive
+BSL-1.0,distribute execute,0.5214096007887572,9,positive
+BSL-1.0,documentation covered,0.5214096007887572,10,positive
+BSL-1.0,and accompanying,0.5214096007887572,11,positive
+BSL-1.0,boost software,0.5214096007887572,12,positive
+BSL-1.0,boost,0.5214096007887572,13,positive
+BSL-1.0,reproduce display,0.5214096007887572,14,positive
+BSL-1.0,version august,0.5214096007887572,15,positive
+BSL-1.0,organization obtaining,0.5214096007887572,16,positive
+BSL-1.0,transmit,0.5214096007887572,17,positive
+BSL-1.0,and transmit,0.5214096007887572,18,positive
+BSL-1.0,transmit the,0.5214096007887572,19,positive
+BSL-1.0,17th,0.5214096007887572,20,positive
+BSL-1.0,you,-0.5151832769424065,1,negative
+BSL-1.0,work,-0.40403234524594833,2,negative
+BSL-1.0,that,-0.3729922167763181,3,negative
+BSL-1.0,this software,-0.2892652623616464,4,negative
+BSL-1.0,program,-0.27183211280724323,5,negative
+BSL-1.0,it,-0.2271231628022128,6,negative
+BSL-1.0,under,-0.2241109557018723,7,negative
+BSL-1.0,the program,-0.2180946255085175,8,negative
+BSL-1.0,library,-0.2168456413590497,9,negative
+BSL-1.0,if,-0.1962309206461992,10,negative
+BSL-1.0,the work,-0.19563430679759347,11,negative
+BSL-1.0,of this,-0.1852356198204065,12,negative
+BSL-1.0,rights,-0.18329263527781184,13,negative
+BSL-1.0,not,-0.17446456269573962,14,negative
+BSL-1.0,public,-0.17353758512704773,15,negative
+BSL-1.0,the library,-0.17288956094891458,16,negative
+BSL-1.0,conditions,-0.16628509544997078,17,negative
+BSL-1.0,terms,-0.16576189138925282,18,negative
+BSL-1.0,on,-0.1618689475150183,19,negative
+BSL-1.0,notice,-0.16090621331931415,20,negative
+CC0-1.0,affirmer,1.5936437544112851,1,positive
+CC0-1.0,and related,1.2415750788172988,2,positive
+CC0-1.0,related rights,1.125601876133734,3,positive
+CC0-1.0,commons,1.0697190382957322,4,positive
+CC0-1.0,creative,1.042686945180658,5,positive
+CC0-1.0,copyright and,0.9647642555062874,6,positive
+CC0-1.0,cc0,0.8658774141000676,7,positive
+CC0-1.0,related,0.8589629170115154,8,positive
+CC0-1.0,creative commons,0.718130799999742,9,positive
+CC0-1.0,rights,0.5415823998899494,10,positive
+CC0-1.0,work,0.41955130345907726,11,positive
+CC0-1.0,this document,0.39456047320252974,12,positive
+CC0-1.0,waiver,0.39108199306393,13,positive
+CC0-1.0,the waiver,0.38707135312086105,14,positive
+CC0-1.0,limitation commercial,0.36649870511946286,15,positive
+CC0-1.0,an owner,0.36192599810234577,16,positive
+CC0-1.0,and scientific,0.36192599810234577,17,positive
+CC0-1.0,of purpose,0.3576819500589464,18,positive
+CC0-1.0,rights copyright,0.35487200088956206,19,positive
+CC0-1.0,the work,0.3535623166604471,20,positive
+CC0-1.0,you,-0.5718648776031975,1,negative
+CC0-1.0,software,-0.41825485083224234,2,negative
+CC0-1.0,license,-0.4049237106465897,3,negative
+CC0-1.0,this license,-0.30809698415155296,4,negative
+CC0-1.0,program,-0.29699406560210556,5,negative
+CC0-1.0,it,-0.24831285827694058,6,negative
+CC0-1.0,that,-0.24655659706143937,7,negative
+CC0-1.0,library,-0.2406402046181977,8,negative
+CC0-1.0,the program,-0.23790731239739024,9,negative
+CC0-1.0,source,-0.23657461293681178,10,negative
+CC0-1.0,of the,-0.2324581540222519,11,negative
+CC0-1.0,if,-0.21788663226807983,12,negative
+CC0-1.0,the software,-0.21611632377626577,13,negative
+CC0-1.0,this software,-0.20358881893679948,14,negative
+CC0-1.0,the library,-0.19228467794527712,15,negative
+CC0-1.0,contributor,-0.18149764520312214,16,negative
+CC0-1.0,your,-0.16701037013530895,17,negative
+CC0-1.0,version,-0.16589292557753832,18,negative
+CC0-1.0,licence,-0.16439549934927708,19,negative
+CC0-1.0,code,-0.16124441006290105,20,negative
+CDDL-1.0,initial developer,1.465419028382808,1,positive
+CDDL-1.0,original software,1.2831821443305813,2,positive
+CDDL-1.0,initial,1.1969459097928603,3,positive
+CDDL-1.0,covered software,1.1332741541032516,4,positive
+CDDL-1.0,developer,1.0803109431367048,5,positive
+CDDL-1.0,the initial,0.8212329715574731,6,positive
+CDDL-1.0,contributor,0.6824105344299765,7,positive
+CDDL-1.0,participant,0.5481664881033687,8,positive
+CDDL-1.0,or portions,0.5460532626777087,9,positive
+CDDL-1.0,modifications,0.5412720166934113,10,positive
+CDDL-1.0,original,0.5132327745484778,11,positive
+CDDL-1.0,software,0.5071366249053941,12,positive
+CDDL-1.0,portions thereof,0.4370142590615611,13,positive
+CDDL-1.0,of modifications,0.427799392058492,14,positive
+CDDL-1.0,developer or,0.4144208890426112,15,positive
+CDDL-1.0,by that,0.3542264644772114,16,positive
+CDDL-1.0,portions,0.35305173681957136,17,positive
+CDDL-1.0,the original,0.3518715203442908,18,positive
+CDDL-1.0,otherwise make,0.35100314421553613,19,positive
+CDDL-1.0,software or,0.35075482291745286,20,positive
+CDDL-1.0,work,-0.40677394525557004,1,negative
+CDDL-1.0,program,-0.3965958494244324,2,negative
+CDDL-1.0,the program,-0.32472463012319325,3,negative
+CDDL-1.0,the work,-0.27797544568647714,4,negative
+CDDL-1.0,library,-0.2653415463073681,5,negative
+CDDL-1.0,public,-0.23814642768691352,6,negative
+CDDL-1.0,it,-0.2312994808073312,7,negative
+CDDL-1.0,the software,-0.21538970429123605,8,negative
+CDDL-1.0,the library,-0.21117145303166196,9,negative
+CDDL-1.0,public license,-0.20676502163484045,10,negative
+CDDL-1.0,general public,-0.19654751170198664,11,negative
+CDDL-1.0,general,-0.1946113061537589,12,negative
+CDDL-1.0,this software,-0.19218131529497012,13,negative
+CDDL-1.0,gnu,-0.17951410781963076,14,negative
+CDDL-1.0,not,-0.171883888916502,15,negative
+CDDL-1.0,conditions,-0.1672599032756751,16,negative
+CDDL-1.0,secondary,-0.16704907692097132,17,negative
+CDDL-1.0,the gnu,-0.16021181144088129,18,negative
+CDDL-1.0,covered work,-0.1550216544926506,19,negative
+CDDL-1.0,contribution,-0.1547867943387953,20,negative
+EPL-2.0,this agreement,1.6611255268517182,1,positive
+EPL-2.0,contributor,1.448783107427858,2,positive
+EPL-2.0,the program,1.4173011027157674,3,positive
+EPL-2.0,program,1.2937200085718907,4,positive
+EPL-2.0,agreement,0.9609898317854785,5,positive
+EPL-2.0,recipient,0.7225321221273567,6,positive
+EPL-2.0,contribution,0.648104666338977,7,positive
+EPL-2.0,commercial contributor,0.6156783348168295,8,positive
+EPL-2.0,the contribution,0.5531540275904464,9,positive
+EPL-2.0,secondary,0.40722592966265186,10,positive
+EPL-2.0,modified works,0.3891736743328459,11,positive
+EPL-2.0,commercial,0.3857195044173385,12,positive
+EPL-2.0,the agreement,0.37421828837418947,13,positive
+EPL-2.0,the commercial,0.3694070008900978,14,positive
+EPL-2.0,secondary license,0.332596857066722,15,positive
+EPL-2.0,such,0.33104502186340357,16,positive
+EPL-2.0,eclipse,0.3204094217994139,17,positive
+EPL-2.0,agreement and,0.3182459106117367,18,positive
+EPL-2.0,set forth,0.2932153882918061,19,positive
+EPL-2.0,forth,0.2932153882918061,20,positive
+EPL-2.0,you,-0.7701916707921679,1,negative
+EPL-2.0,work,-0.46862423997972563,2,negative
+EPL-2.0,software,-0.40712684217949785,3,negative
+EPL-2.0,this license,-0.39510187009806813,4,negative
+EPL-2.0,the work,-0.26598066557954236,5,negative
+EPL-2.0,your,-0.23832778579459332,6,negative
+EPL-2.0,covered software,-0.2305551613230673,7,negative
+EPL-2.0,library,-0.220124871218051,8,negative
+EPL-2.0,the software,-0.20764604338527204,9,negative
+EPL-2.0,covered,-0.1973400866817958,10,negative
+EPL-2.0,this software,-0.1761089940675609,11,negative
+EPL-2.0,the library,-0.17377724545780202,12,negative
+EPL-2.0,free software,-0.15934111402378526,13,negative
+EPL-2.0,license,-0.15910727086212698,14,negative
+EPL-2.0,covered work,-0.1500463157417805,15,negative
+EPL-2.0,general public,-0.14285363537134715,16,negative
+EPL-2.0,database,-0.13996029241569585,17,negative
+EPL-2.0,it,-0.1318177216775334,18,negative
+EPL-2.0,that you,-0.1279755806048293,19,negative
+EPL-2.0,free,-0.1279472746617639,20,negative
+EUPL-1.2,licence,2.6240888163011817,1,positive
+EUPL-1.2,this licence,1.2619101343622303,2,positive
+EUPL-1.2,the licence,1.0662214913070998,3,positive
+EUPL-1.2,the work,1.0552778422419165,4,positive
+EUPL-1.2,work,0.7828036464284835,5,positive
+EUPL-1.2,the licensee,0.7432182262551115,6,positive
+EUPL-1.2,the licensor,0.6530443509127467,7,positive
+EUPL-1.2,licensor,0.6168862312925781,8,positive
+EUPL-1.2,licence the,0.428875466587221,9,positive
+EUPL-1.2,licensee,0.382071887365605,10,positive
+EUPL-1.2,eupl,0.3773036602771148,11,positive
+EUPL-1.2,european,0.36395017126318474,12,positive
+EUPL-1.2,copies thereof,0.35213652344048213,13,positive
+EUPL-1.2,work or,0.34845779733712556,14,positive
+EUPL-1.2,european union,0.3222595919350982,15,positive
+EUPL-1.2,original work,0.2873803519612178,16,positive
+EUPL-1.2,union,0.27891866459606396,17,positive
+EUPL-1.2,his,0.2626465917309506,18,positive
+EUPL-1.2,natural,0.25699977732231216,19,positive
+EUPL-1.2,of the,0.2543484403058282,20,positive
+EUPL-1.2,license,-0.5205739572759247,1,negative
+EUPL-1.2,you,-0.4202482314930067,2,negative
+EUPL-1.2,software,-0.34860060495236406,3,negative
+EUPL-1.2,this license,-0.30371994099820837,4,negative
+EUPL-1.2,that,-0.29143151069425843,5,negative
+EUPL-1.2,program,-0.2801526204229642,6,negative
+EUPL-1.2,library,-0.2539237300491423,7,negative
+EUPL-1.2,the program,-0.2485878078195732,8,negative
+EUPL-1.2,it,-0.22335953971313513,9,negative
+EUPL-1.2,not,-0.22058066603822593,10,negative
+EUPL-1.2,the library,-0.20294410983570424,11,negative
+EUPL-1.2,the software,-0.19367983764197383,12,negative
+EUPL-1.2,with,-0.17554418490526638,13,negative
+EUPL-1.2,this software,-0.17533913792303224,14,negative
+EUPL-1.2,database,-0.15980358156709606,15,negative
+EUPL-1.2,are,-0.14760875839123255,16,negative
+EUPL-1.2,version,-0.14406610339426698,17,negative
+EUPL-1.2,covered,-0.13814324577091244,18,negative
+EUPL-1.2,your,-0.13797985753598907,19,negative
+EUPL-1.2,covered work,-0.1349913704978202,20,negative
+GPL-2.0-only,the program,1.7700604576467756,1,positive
+GPL-2.0-only,program,1.7581966434516543,2,positive
+GPL-2.0-only,you,0.8767366992689853,3,positive
+GPL-2.0-only,it,0.5034780833570764,4,positive
+GPL-2.0-only,program or,0.4885413423522636,5,positive
+GPL-2.0-only,free software,0.40527254276413355,6,positive
+GPL-2.0-only,free,0.35336006655619767,7,positive
+GPL-2.0-only,on,0.33025132648721184,8,positive
+GPL-2.0-only,distribute,0.30840540786506304,9,positive
+GPL-2.0-only,we,0.30748171636903265,10,positive
+GPL-2.0-only,work based,0.28746008755410146,11,positive
+GPL-2.0-only,based on,0.2857600617710549,12,positive
+GPL-2.0-only,show,0.2844837440585485,13,positive
+GPL-2.0-only,program is,0.27264434671290644,14,positive
+GPL-2.0-only,these,0.26806141533025624,15,positive
+GPL-2.0-only,distribution,0.25632742127776226,16,positive
+GPL-2.0-only,if,0.253176104210003,17,positive
+GPL-2.0-only,based,0.2504866435966112,18,positive
+GPL-2.0-only,on the,0.24726554419148078,19,positive
+GPL-2.0-only,that you,0.231145721479943,20,positive
+GPL-2.0-only,library,-0.4757112488100953,1,negative
+GPL-2.0-only,the library,-0.3802920579947778,2,negative
+GPL-2.0-only,the work,-0.3363897998823716,3,negative
+GPL-2.0-only,covered work,-0.3325811713486107,4,negative
+GPL-2.0-only,contributor,-0.29829540631205637,5,negative
+GPL-2.0-only,covered,-0.2006157159996459,6,negative
+GPL-2.0-only,product,-0.1996491959735578,7,negative
+GPL-2.0-only,convey,-0.18634918406732498,8,negative
+GPL-2.0-only,work,-0.17845743283403487,9,negative
+GPL-2.0-only,corresponding source,-0.16140863648743742,10,negative
+GPL-2.0-only,of the,-0.15717924562412652,11,negative
+GPL-2.0-only,this software,-0.15255999227862702,12,negative
+GPL-2.0-only,the corresponding,-0.14421033152632,13,negative
+GPL-2.0-only,conveying,-0.14278658900302335,14,negative
+GPL-2.0-only,this agreement,-0.1353952257189813,15,negative
+GPL-2.0-only,the covered,-0.1337915169586593,16,negative
+GPL-2.0-only,covered software,-0.13167881680001184,17,negative
+GPL-2.0-only,the gnu,-0.12976053687306183,18,negative
+GPL-2.0-only,additional,-0.12373117191953312,19,negative
+GPL-2.0-only,means,-0.1216107756294331,20,negative
+GPL-2.0-or-later,program,1.7782719014569208,1,positive
+GPL-2.0-or-later,the program,1.4552768021364353,2,positive
+GPL-2.0-or-later,you,0.7569182516489389,3,positive
+GPL-2.0-or-later,free software,0.6424709583673976,4,positive
+GPL-2.0-or-later,it,0.5909465811399731,5,positive
+GPL-2.0-or-later,program is,0.49103188333772707,6,positive
+GPL-2.0-or-later,free,0.4582039813920568,7,positive
+GPL-2.0-or-later,program or,0.4285299476520891,8,positive
+GPL-2.0-or-later,general public,0.3967289961929433,9,positive
+GPL-2.0-or-later,public license,0.39296281170971886,10,positive
+GPL-2.0-or-later,the free,0.3818620351992917,11,positive
+GPL-2.0-or-later,software foundation,0.3752801078691767,12,positive
+GPL-2.0-or-later,general,0.36419567109305956,13,positive
+GPL-2.0-or-later,this program,0.36028180803508175,14,positive
+GPL-2.0-or-later,foundation,0.3280409279998378,15,positive
+GPL-2.0-or-later,gnu general,0.30842449839521874,16,positive
+GPL-2.0-or-later,software,0.2969966729242265,17,positive
+GPL-2.0-or-later,if,0.2916924913259762,18,positive
+GPL-2.0-or-later,public,0.2732603106342161,19,positive
+GPL-2.0-or-later,your,0.26538935178481265,20,positive
+GPL-2.0-or-later,library,-0.46085175105260234,1,negative
+GPL-2.0-or-later,the library,-0.3847691402199198,2,negative
+GPL-2.0-or-later,the work,-0.341778541028149,3,negative
+GPL-2.0-or-later,covered work,-0.339414873881833,4,negative
+GPL-2.0-or-later,work,-0.2966601703932671,5,negative
+GPL-2.0-or-later,contributor,-0.28520300828753137,6,negative
+GPL-2.0-or-later,covered,-0.2251751801966323,7,negative
+GPL-2.0-or-later,product,-0.19825192834058142,8,negative
+GPL-2.0-or-later,convey,-0.19709297426086675,9,negative
+GPL-2.0-or-later,corresponding source,-0.18142401842565783,10,negative
+GPL-2.0-or-later,the corresponding,-0.154902680934516,11,negative
+GPL-2.0-or-later,this software,-0.1484823837487093,12,negative
+GPL-2.0-or-later,corresponding,-0.14728358517482845,13,negative
+GPL-2.0-or-later,conveying,-0.14632380807107093,14,negative
+GPL-2.0-or-later,means,-0.13633789081296363,15,negative
+GPL-2.0-or-later,the covered,-0.13499556785239336,16,negative
+GPL-2.0-or-later,covered software,-0.1294398486965407,17,negative
+GPL-2.0-or-later,additional,-0.12503349493152685,18,negative
+GPL-2.0-or-later,this agreement,-0.12394704737122829,19,negative
+GPL-2.0-or-later,user,-0.12013867499622186,20,negative
+GPL-3.0-only,you,0.9446749102519323,1,positive
+GPL-3.0-only,work,0.8805582971505997,2,positive
+GPL-3.0-only,covered work,0.6990316604371845,3,positive
+GPL-3.0-only,that,0.520178299330069,4,positive
+GPL-3.0-only,convey,0.44078191386200805,5,positive
+GPL-3.0-only,corresponding source,0.44042748014506355,6,positive
+GPL-3.0-only,the work,0.4197146677256617,7,positive
+GPL-3.0-only,the gpl,0.4112058281719311,8,positive
+GPL-3.0-only,it,0.39482503630588756,9,positive
+GPL-3.0-only,covered,0.37653832754248,10,positive
+GPL-3.0-only,product,0.36910192530270064,11,positive
+GPL-3.0-only,corresponding,0.3598230103566792,12,positive
+GPL-3.0-only,the corresponding,0.3585763544964539,13,positive
+GPL-3.0-only,object code,0.3260142122366626,14,positive
+GPL-3.0-only,program,0.31671801757201,15,positive
+GPL-3.0-only,conveying,0.29840147543270945,16,positive
+GPL-3.0-only,this license,0.2959455190305273,17,positive
+GPL-3.0-only,object,0.2936806346397433,18,positive
+GPL-3.0-only,your,0.2757358615516697,19,positive
+GPL-3.0-only,license,0.2751866907196852,20,positive
+GPL-3.0-only,library,-0.4186779367440078,1,negative
+GPL-3.0-only,the library,-0.3689874226451122,2,negative
+GPL-3.0-only,affero,-0.31166025114919105,3,negative
+GPL-3.0-only,affero general,-0.20112852945438645,4,negative
+GPL-3.0-only,covered software,-0.18013343487856842,5,negative
+GPL-3.0-only,gnu affero,-0.17349559903068534,6,negative
+GPL-3.0-only,version,-0.17232600695988817,7,negative
+GPL-3.0-only,derivative,-0.14025573394014637,8,negative
+GPL-3.0-only,combined,-0.13677083563525763,9,negative
+GPL-3.0-only,this software,-0.13150388426416382,10,negative
+GPL-3.0-only,application,-0.131312509490248,11,negative
+GPL-3.0-only,database,-0.12781331894628703,12,negative
+GPL-3.0-only,licence,-0.11569764050560673,13,negative
+GPL-3.0-only,combined work,-0.11348240104537151,14,negative
+GPL-3.0-only,modified version,-0.11208854924806455,15,negative
+GPL-3.0-only,the combined,-0.10980635640299517,16,negative
+GPL-3.0-only,the affero,-0.10917614186556523,17,negative
+GPL-3.0-only,software,-0.1043054030377724,18,negative
+GPL-3.0-only,package,-0.10275190147408458,19,negative
+GPL-3.0-only,lesser,-0.09408682586545977,20,negative
+GPL-3.0-or-later,you,0.9292727002732181,1,positive
+GPL-3.0-or-later,work,0.7912402601435653,2,positive
+GPL-3.0-or-later,covered work,0.7627776643989919,3,positive
+GPL-3.0-or-later,program,0.5141282077033744,4,positive
+GPL-3.0-or-later,license,0.5107997659012902,5,positive
+GPL-3.0-or-later,it,0.5103864604713364,6,positive
+GPL-3.0-or-later,that,0.49454316492292405,7,positive
+GPL-3.0-or-later,gnu general,0.43750455871143173,8,positive
+GPL-3.0-or-later,convey,0.37625745001734967,9,positive
+GPL-3.0-or-later,the gpl,0.3688657643995994,10,positive
+GPL-3.0-or-later,covered,0.36251540232066926,11,positive
+GPL-3.0-or-later,the work,0.3587370109143822,12,positive
+GPL-3.0-or-later,corresponding source,0.3314470560296722,13,positive
+GPL-3.0-or-later,your,0.30275102513685714,14,positive
+GPL-3.0-or-later,this license,0.29922937035804387,15,positive
+GPL-3.0-or-later,if,0.2940637792156808,16,positive
+GPL-3.0-or-later,the corresponding,0.2822140403978439,17,positive
+GPL-3.0-or-later,this program,0.26927165145842064,18,positive
+GPL-3.0-or-later,the gnu,0.2646779800431868,19,positive
+GPL-3.0-or-later,corresponding,0.26123503100403084,20,positive
+GPL-3.0-or-later,library,-0.43882636026952543,1,negative
+GPL-3.0-or-later,the library,-0.3820425828768808,2,negative
+GPL-3.0-or-later,affero,-0.2893501742816656,3,negative
+GPL-3.0-or-later,affero general,-0.1827274275886558,4,negative
+GPL-3.0-or-later,covered software,-0.18237584661674666,5,negative
+GPL-3.0-or-later,gnu affero,-0.15607174091540332,6,negative
+GPL-3.0-or-later,combined,-0.1470642743307406,7,negative
+GPL-3.0-or-later,derivative,-0.1386812139185848,8,negative
+GPL-3.0-or-later,application,-0.13809261804846434,9,negative
+GPL-3.0-or-later,this software,-0.1248488866136994,10,negative
+GPL-3.0-or-later,database,-0.12220993464781892,11,negative
+GPL-3.0-or-later,modified version,-0.1202662431118408,12,negative
+GPL-3.0-or-later,the combined,-0.11548683144746975,13,negative
+GPL-3.0-or-later,combined work,-0.11544339083344542,14,negative
+GPL-3.0-or-later,licence,-0.10636374692511469,15,negative
+GPL-3.0-or-later,the affero,-0.10531510719785901,16,negative
+GPL-3.0-or-later,package,-0.09879856322498076,17,negative
+GPL-3.0-or-later,lesser,-0.09769069078356278,18,negative
+GPL-3.0-or-later,the modified,-0.09546029918998383,19,negative
+GPL-3.0-or-later,lesser general,-0.09216796336518158,20,negative
+ISC,isc,1.2735536684169066,1,positive
+ISC,granted provided,0.6968135247590552,2,positive
+ISC,without fee,0.6968135247590552,3,positive
+ISC,fee is,0.6968135247590552,4,positive
+ISC,distribute this,0.6806211828105834,5,positive
+ISC,use copy,0.6757457534128399,6,positive
+ISC,this software,0.6316610812583884,7,positive
+ISC,notice appear,0.5544713299040852,8,positive
+ISC,internet,0.5447316158797684,9,positive
+ISC,action,0.5354080950503761,10,positive
+ISC,or distribute,0.5273518582366367,11,positive
+ISC,including all,0.5060299020730412,12,positive
+ISC,warranties with,0.5060299020730412,13,positive
+ISC,with regard,0.5048234798089277,14,positive
+ISC,appear in,0.4811024716013493,15,positive
+ISC,is hereby,0.48105130651421707,16,positive
+ISC,hereby granted,0.48105130651421707,17,positive
+ISC,all implied,0.4529148968050347,18,positive
+ISC,permission notice,0.44999804562488127,19,positive
+ISC,indirect or,0.4460013867013923,20,positive
+ISC,you,-0.5358873524478691,1,negative
+ISC,of the,-0.45801622907628975,2,negative
+ISC,work,-0.42462294213344864,3,negative
+ISC,license,-0.41392017959624333,4,negative
+ISC,not,-0.3099893895851808,5,negative
+ISC,this license,-0.2925559306969291,6,negative
+ISC,program,-0.27846504187380366,7,negative
+ISC,source,-0.24812216976160062,8,negative
+ISC,it,-0.24296834810220416,9,negative
+ISC,library,-0.24058646433062994,10,negative
+ISC,under,-0.23619726687766734,11,negative
+ISC,to the,-0.22629544678735175,12,negative
+ISC,the program,-0.22353251100767624,13,negative
+ISC,code,-0.21418975550906127,14,negative
+ISC,if,-0.21247203366459208,15,negative
+ISC,the work,-0.20439792635460033,16,negative
+ISC,version,-0.19854088299934952,17,negative
+ISC,the library,-0.19208504249776806,18,negative
+ISC,are,-0.19136990383429034,19,negative
+ISC,public,-0.18899305467581098,20,negative
+LGPL-2.1-only,library,2.404640502168359,1,positive
+LGPL-2.1-only,the library,2.069901336937947,2,positive
+LGPL-2.1-only,library or,0.4939327973025196,3,positive
+LGPL-2.1-only,the ordinary,0.4704568380253995,4,positive
+LGPL-2.1-only,ordinary,0.3682398216946382,5,positive
+LGPL-2.1-only,the lesser,0.35112871644627697,6,positive
+LGPL-2.1-only,we,0.32113837744559376,7,positive
+LGPL-2.1-only,it,0.30352840336506826,8,positive
+LGPL-2.1-only,uses the,0.2993414808078891,9,positive
+LGPL-2.1-only,library and,0.299098652910895,10,positive
+LGPL-2.1-only,you,0.2826351710939219,11,positive
+LGPL-2.1-only,that,0.28251388584622683,12,positive
+LGPL-2.1-only,that uses,0.2818018338990029,13,positive
+LGPL-2.1-only,library the,0.27516711885605977,14,positive
+LGPL-2.1-only,ordinary general,0.25799885808780343,15,positive
+LGPL-2.1-only,uses,0.25624584578484744,16,positive
+LGPL-2.1-only,library to,0.2553504247219911,17,positive
+LGPL-2.1-only,these,0.25133621495055974,18,positive
+LGPL-2.1-only,library in,0.2226413129168901,19,positive
+LGPL-2.1-only,general public,0.22109121289726208,20,positive
+LGPL-2.1-only,the program,-0.39272699419088075,1,negative
+LGPL-2.1-only,program,-0.2289249293100326,2,negative
+LGPL-2.1-only,covered work,-0.20586087046636517,3,negative
+LGPL-2.1-only,corresponding source,-0.205551301406635,4,negative
+LGPL-2.1-only,the gnu,-0.2037899039702889,5,negative
+LGPL-2.1-only,corresponding,-0.1791723813412862,6,negative
+LGPL-2.1-only,combined work,-0.17707018368800637,7,negative
+LGPL-2.1-only,contributor,-0.17127122819016202,8,negative
+LGPL-2.1-only,convey,-0.16089187522990928,9,negative
+LGPL-2.1-only,gnu gpl,-0.157507211996399,10,negative
+LGPL-2.1-only,this software,-0.1437603786150483,11,negative
+LGPL-2.1-only,the software,-0.1418159788167668,12,negative
+LGPL-2.1-only,the corresponding,-0.1399648259063551,13,negative
+LGPL-2.1-only,covered,-0.1393291723205084,14,negative
+LGPL-2.1-only,combined,-0.13672040169817337,15,negative
+LGPL-2.1-only,source,-0.1271473300272664,16,negative
+LGPL-2.1-only,the combined,-0.12185943664828854,17,negative
+LGPL-2.1-only,database,-0.12107912322718804,18,negative
+LGPL-2.1-only,covered software,-0.12102064951708617,19,negative
+LGPL-2.1-only,product,-0.12046249262575877,20,negative
+LGPL-2.1-or-later,library,2.4043520077430123,1,positive
+LGPL-2.1-or-later,the library,1.885364725019763,2,positive
+LGPL-2.1-or-later,the ordinary,0.4143793499946223,3,positive
+LGPL-2.1-or-later,lesser,0.38523084476220004,4,positive
+LGPL-2.1-or-later,library or,0.38336275407075465,5,positive
+LGPL-2.1-or-later,it,0.3747993160485552,6,positive
+LGPL-2.1-or-later,general public,0.3527804053552938,7,positive
+LGPL-2.1-or-later,the lesser,0.3487850391344391,8,positive
+LGPL-2.1-or-later,public license,0.346494767233761,9,positive
+LGPL-2.1-or-later,lesser general,0.32900019738086117,10,positive
+LGPL-2.1-or-later,free,0.32678473987970597,11,positive
+LGPL-2.1-or-later,general,0.3244823146509788,12,positive
+LGPL-2.1-or-later,ordinary,0.32306830668955616,13,positive
+LGPL-2.1-or-later,we,0.3124094445515109,14,positive
+LGPL-2.1-or-later,free software,0.29904392631652504,15,positive
+LGPL-2.1-or-later,you,0.28303161269564386,16,positive
+LGPL-2.1-or-later,library and,0.27975564060979546,17,positive
+LGPL-2.1-or-later,library is,0.2771160642298775,18,positive
+LGPL-2.1-or-later,this library,0.2624061607168598,19,positive
+LGPL-2.1-or-later,library the,0.2600182183200396,20,positive
+LGPL-2.1-or-later,the program,-0.4228286413319431,1,negative
+LGPL-2.1-or-later,program,-0.31705796578158707,2,negative
+LGPL-2.1-or-later,corresponding source,-0.2158000717328457,3,negative
+LGPL-2.1-or-later,covered work,-0.2117692374567822,4,negative
+LGPL-2.1-or-later,combined work,-0.20044847918312045,5,negative
+LGPL-2.1-or-later,corresponding,-0.1971239311440125,6,negative
+LGPL-2.1-or-later,gnu gpl,-0.174839717319553,7,negative
+LGPL-2.1-or-later,contributor,-0.16922892639516196,8,negative
+LGPL-2.1-or-later,convey,-0.16740065093730985,9,negative
+LGPL-2.1-or-later,source,-0.16377145985962963,10,negative
+LGPL-2.1-or-later,covered,-0.15974858347967505,11,negative
+LGPL-2.1-or-later,combined,-0.1554737297414463,12,negative
+LGPL-2.1-or-later,the software,-0.14768035384818512,13,negative
+LGPL-2.1-or-later,the corresponding,-0.14557801986376884,14,negative
+LGPL-2.1-or-later,this software,-0.14522151513586182,15,negative
+LGPL-2.1-or-later,the combined,-0.13293173202043523,16,negative
+LGPL-2.1-or-later,gpl,-0.12849269790734114,17,negative
+LGPL-2.1-or-later,product,-0.12116603798820412,18,negative
+LGPL-2.1-or-later,covered software,-0.12072673551512836,19,negative
+LGPL-2.1-or-later,database,-0.11817288914838393,20,negative
+LGPL-3.0-only,combined,1.0195304884558782,1,positive
+LGPL-3.0-only,combined work,0.9463979366146307,2,positive
+LGPL-3.0-only,the combined,0.7505431127533657,3,positive
+LGPL-3.0-only,the library,0.6920780653798002,4,positive
+LGPL-3.0-only,work,0.6580730509880593,5,positive
+LGPL-3.0-only,gnu gpl,0.6481752287617074,6,positive
+LGPL-3.0-only,the gnu,0.6431646658247913,7,positive
+LGPL-3.0-only,application,0.6403676299494891,8,positive
+LGPL-3.0-only,gnu,0.6399071094639085,9,positive
+LGPL-3.0-only,library,0.6383637143057037,10,positive
+LGPL-3.0-only,of the,0.5641137178746763,11,positive
+LGPL-3.0-only,gpl,0.5267679616854775,12,positive
+LGPL-3.0-only,version,0.48365298773558074,13,positive
+LGPL-3.0-only,corresponding,0.44248839289734876,14,positive
+LGPL-3.0-only,an application,0.4366779578865341,15,positive
+LGPL-3.0-only,linked version,0.388762399144264,16,positive
+LGPL-3.0-only,the linked,0.388762399144264,17,positive
+LGPL-3.0-only,covered work,0.38696318335687446,18,positive
+LGPL-3.0-only,corresponding source,0.371425805207422,19,positive
+LGPL-3.0-only,convey,0.3673046346429505,20,positive
+LGPL-3.0-only,software,-0.3130145743651314,1,negative
+LGPL-3.0-only,this library,-0.21725850707838815,2,negative
+LGPL-3.0-only,covered software,-0.16263960967365437,3,negative
+LGPL-3.0-only,derivative,-0.15652023772968987,4,negative
+LGPL-3.0-only,this software,-0.13920972329941322,5,negative
+LGPL-3.0-only,contributor,-0.13900997498733125,6,negative
+LGPL-3.0-only,database,-0.13259391780460594,7,negative
+LGPL-3.0-only,free,-0.12192989166299495,8,negative
+LGPL-3.0-only,distribution,-0.11999216265803779,9,negative
+LGPL-3.0-only,the software,-0.11823955156609348,10,negative
+LGPL-3.0-only,affero,-0.11809201845140588,11,negative
+LGPL-3.0-only,without,-0.11362386361099368,12,negative
+LGPL-3.0-only,package,-0.11311470896808556,13,negative
+LGPL-3.0-only,licence,-0.11269503951077206,14,negative
+LGPL-3.0-only,the work,-0.11226014929360541,15,negative
+LGPL-3.0-only,distribute,-0.10547604114447408,16,negative
+LGPL-3.0-only,distributed,-0.10539162806140394,17,negative
+LGPL-3.0-only,library or,-0.10327146126365958,18,negative
+LGPL-3.0-only,the license,-0.10107255977771976,19,negative
+LGPL-3.0-only,warranty,-0.10066726763782971,20,negative
+LGPL-3.0-or-later,library,1.1677086894934472,1,positive
+LGPL-3.0-or-later,combined,0.999243753032205,2,positive
+LGPL-3.0-or-later,the gnu,0.9038482000980423,3,positive
+LGPL-3.0-or-later,combined work,0.8732186247013126,4,positive
+LGPL-3.0-or-later,gnu,0.867003003717027,5,positive
+LGPL-3.0-or-later,the library,0.7535197383910205,6,positive
+LGPL-3.0-or-later,the combined,0.7437435802963366,7,positive
+LGPL-3.0-or-later,gnu gpl,0.6988960767900467,8,positive
+LGPL-3.0-or-later,gnu lesser,0.6744253621197094,9,positive
+LGPL-3.0-or-later,version,0.6571882821498284,10,positive
+LGPL-3.0-or-later,lesser general,0.6292701543839957,11,positive
+LGPL-3.0-or-later,application,0.6240007961018856,12,positive
+LGPL-3.0-or-later,lesser,0.6153595779268236,13,positive
+LGPL-3.0-or-later,of the,0.5943374083328425,14,positive
+LGPL-3.0-or-later,gpl,0.47561984068634816,15,positive
+LGPL-3.0-or-later,linked version,0.4365234321585668,16,positive
+LGPL-3.0-or-later,the linked,0.4365234321585668,17,positive
+LGPL-3.0-or-later,public license,0.39884281362113816,18,positive
+LGPL-3.0-or-later,general public,0.3948387370360602,19,positive
+LGPL-3.0-or-later,an application,0.3880951922865661,20,positive
+LGPL-3.0-or-later,program,-0.44854328338687177,1,negative
+LGPL-3.0-or-later,the work,-0.3176717897116994,2,negative
+LGPL-3.0-or-later,the program,-0.3121139343100447,3,negative
+LGPL-3.0-or-later,software,-0.2255180264153172,4,negative
+LGPL-3.0-or-later,you,-0.21414195685540366,5,negative
+LGPL-3.0-or-later,rights,-0.2058410502234213,6,negative
+LGPL-3.0-or-later,all,-0.1896077301315525,7,negative
+LGPL-3.0-or-later,the software,-0.18559625074775665,8,negative
+LGPL-3.0-or-later,we,-0.1800439735119352,9,negative
+LGPL-3.0-or-later,contributor,-0.16702335007819236,10,negative
+LGPL-3.0-or-later,distribute,-0.14455771147180996,11,negative
+LGPL-3.0-or-later,other,-0.14337457485667293,12,negative
+LGPL-3.0-or-later,patent,-0.14113936868044144,13,negative
+LGPL-3.0-or-later,must,-0.13785936256544273,14,negative
+LGPL-3.0-or-later,derivative,-0.13767826537431757,15,negative
+LGPL-3.0-or-later,this software,-0.13649442238401482,16,negative
+LGPL-3.0-or-later,distribution,-0.12922343287254445,17,negative
+LGPL-3.0-or-later,freedom,-0.12829225408444422,18,negative
+LGPL-3.0-or-later,product,-0.12786581370108696,19,negative
+LGPL-3.0-or-later,so,-0.12354201394219408,20,negative
+MIT,the software,1.3836655273561818,1,positive
+MIT,deal in,0.7055787699560947,2,positive
+MIT,person obtaining,0.7055787699560947,3,positive
+MIT,deal,0.7055787699560947,4,positive
+MIT,to deal,0.7055787699560947,5,positive
+MIT,restriction including,0.7055787699560947,6,positive
+MIT,documentation files,0.7055787699560947,7,positive
+MIT,software,0.6922288604729455,8,positive
+MIT,persons to,0.6145670950293348,9,positive
+MIT,without restriction,0.5920923392033146,10,positive
+MIT,limitation the,0.5762970107460114,11,positive
+MIT,files the,0.557083009653448,12,positive
+MIT,associated documentation,0.5208867135972782,13,positive
+MIT,obtaining copy,0.5113347661891229,14,positive
+MIT,granted free,0.5113347661891229,15,positive
+MIT,and associated,0.4987622737477717,16,positive
+MIT,software without,0.4767257520433028,17,positive
+MIT,sublicense and,0.4502675661066082,18,positive
+MIT,furnished,0.44052882256382436,19,positive
+MIT,is furnished,0.44052882256382436,20,positive
+MIT,you,-0.4710874665996831,1,negative
+MIT,license,-0.39965126293330705,2,negative
+MIT,work,-0.3669826291682206,3,negative
+MIT,that,-0.3562967959537576,4,negative
+MIT,by,-0.31133703364596704,5,negative
+MIT,this license,-0.27516412367927134,6,negative
+MIT,program,-0.2502536199027194,7,negative
+MIT,source,-0.22808969885136032,8,negative
+MIT,it,-0.21293860650487595,9,negative
+MIT,under,-0.2111306311697969,10,negative
+MIT,code,-0.2037082115227146,11,negative
+MIT,library,-0.2018310269332918,12,negative
+MIT,the program,-0.20086110383056258,13,negative
+MIT,derivative,-0.19674444086311346,14,negative
+MIT,version,-0.19102121834587774,15,negative
+MIT,if,-0.1824392741502609,16,negative
+MIT,public,-0.18151428615530915,17,negative
+MIT,the work,-0.17532852639669813,18,negative
+MIT,are,-0.17397207027748535,19,negative
+MIT,works,-0.16264954425553757,20,negative
+MPL-2.0,covered software,2.3306389626407897,1,positive
+MPL-2.0,contributor,1.0806843217226976,2,positive
+MPL-2.0,covered,0.7870781147957646,3,positive
+MPL-2.0,code form,0.7024784382095726,4,positive
+MPL-2.0,secondary,0.6778010437483033,5,positive
+MPL-2.0,license,0.67669207838244,6,positive
+MPL-2.0,form,0.5375704781543204,7,positive
+MPL-2.0,the covered,0.528480791877228,8,positive
+MPL-2.0,its contributions,0.5208929926573566,9,positive
+MPL-2.0,with secondary,0.48669935127656955,10,positive
+MPL-2.0,under,0.4684567958115787,11,positive
+MPL-2.0,means,0.45198421690024554,12,positive
+MPL-2.0,secondary licenses,0.4470107065165154,13,positive
+MPL-2.0,contributions,0.4261680464249602,14,positive
+MPL-2.0,such,0.4196880058819744,15,positive
+MPL-2.0,secondary license,0.39805589063584895,16,positive
+MPL-2.0,such contributor,0.3820901901803862,17,positive
+MPL-2.0,larger work,0.37352122509396635,18,positive
+MPL-2.0,licenses,0.3682138136562673,19,positive
+MPL-2.0,this license,0.36145488235082734,20,positive
+MPL-2.0,program,-0.4765359427940412,1,negative
+MPL-2.0,the program,-0.39367280566222285,2,negative
+MPL-2.0,initial developer,-0.3274965336507282,3,negative
+MPL-2.0,work,-0.30231576036859154,4,negative
+MPL-2.0,original software,-0.29424778758389875,5,negative
+MPL-2.0,library,-0.293927189207928,6,negative
+MPL-2.0,developer,-0.253538569404639,7,negative
+MPL-2.0,the library,-0.23321981385332813,8,negative
+MPL-2.0,covered work,-0.19911471803348074,9,negative
+MPL-2.0,the software,-0.19664537802399717,10,negative
+MPL-2.0,it,-0.1937504129789434,11,negative
+MPL-2.0,the work,-0.19208890373313578,12,negative
+MPL-2.0,this software,-0.16166233536212377,13,negative
+MPL-2.0,corresponding source,-0.15876510220246415,14,negative
+MPL-2.0,database,-0.15723855241849086,15,negative
+MPL-2.0,works,-0.15700492379531172,16,negative
+MPL-2.0,corresponding,-0.15587064653553692,17,negative
+MPL-2.0,free software,-0.14645177227773937,18,negative
+MPL-2.0,original,-0.14482083781803567,19,negative
+MPL-2.0,derivative,-0.14450210187955623,20,negative
+ODbL-1.0,database,3.282062302245597,1,positive
+ODbL-1.0,the database,1.5159862254572147,2,positive
+ODbL-1.0,derivative database,0.7321882797260024,3,positive
+ODbL-1.0,database or,0.5457448968632036,4,positive
+ODbL-1.0,contents,0.47500756421716256,5,positive
+ODbL-1.0,rights,0.4437853447970843,6,positive
+ODbL-1.0,this database,0.43520463883512084,7,positive
+ODbL-1.0,the contents,0.4148887075310681,8,positive
+ODbL-1.0,substantial part,0.36708811843892464,9,positive
+ODbL-1.0,databases,0.3352201378846977,10,positive
+ODbL-1.0,derivative,0.29864367312748136,11,positive
+ODbL-1.0,re,0.2846815374608312,12,positive
+ODbL-1.0,licensor,0.2737143446101672,13,positive
+ODbL-1.0,the licensor,0.2645216058622771,14,positive
+ODbL-1.0,database and,0.2641249161072897,15,positive
+ODbL-1.0,substantial,0.250997421768557,16,positive
+ODbL-1.0,extraction,0.24251557279023866,17,positive
+ODbL-1.0,re utilisation,0.2369120896761042,18,positive
+ODbL-1.0,utilisation,0.2369120896761042,19,positive
+ODbL-1.0,or substantial,0.23266212826006416,20,positive
+ODbL-1.0,software,-0.39299170588400556,1,negative
+ODbL-1.0,work,-0.3688947305848661,2,negative
+ODbL-1.0,program,-0.30210600587646047,3,negative
+ODbL-1.0,library,-0.2432874024772681,4,negative
+ODbL-1.0,the program,-0.24238555425340713,5,negative
+ODbL-1.0,the work,-0.23065053499163382,6,negative
+ODbL-1.0,source,-0.22677782132857494,7,negative
+ODbL-1.0,code,-0.20400428699130838,8,negative
+ODbL-1.0,version,-0.1962811891183347,9,negative
+ODbL-1.0,the software,-0.19500868723689177,10,negative
+ODbL-1.0,the library,-0.1941435037475502,11,negative
+ODbL-1.0,that,-0.1865249905295775,12,negative
+ODbL-1.0,contributor,-0.179088989437688,13,negative
+ODbL-1.0,you,-0.17690536711430813,14,negative
+ODbL-1.0,this software,-0.17465392900341906,15,negative
+ODbL-1.0,it,-0.16849550357782184,16,negative
+ODbL-1.0,general public,-0.14434458606065206,17,negative
+ODbL-1.0,public license,-0.1397136870335656,18,negative
+ODbL-1.0,public,-0.13678569810135557,19,negative
+ODbL-1.0,general,-0.13609209097355027,20,negative
+OpenSSL,openssl,1.9617342856062085,1,positive
+OpenSSL,the openssl,1.1442104349793967,2,positive
+OpenSSL,email,1.0391130675479505,3,positive
+OpenSSL,project,0.8533566750271557,4,positive
+OpenSSL,openssl project,0.8533566750271557,5,positive
+OpenSSL,eric,0.812408682264208,6,positive
+OpenSSL,young,0.812408682264208,7,positive
+OpenSSL,eric young,0.812408682264208,8,positive
+OpenSSL,this product,0.7452463500196895,9,positive
+OpenSSL,product includes,0.7452463500196895,10,positive
+OpenSSL,toolkit,0.5952459643304351,11,positive
+OpenSSL,openssl toolkit,0.5131316462486168,12,positive
+OpenSSL,includes software,0.508415356096943,13,positive
+OpenSSL,ssl,0.4940137784744262,14,positive
+OpenSSL,software written,0.47194464652523943,15,positive
+OpenSSL,by eric,0.47194464652523943,16,positive
+OpenSSL,written,0.46760016587170294,17,positive
+OpenSSL,young email,0.463132021646483,18,positive
+OpenSSL,cryptographic,0.44800859030444373,19,positive
+OpenSSL,written by,0.42342286802694024,20,positive
+OpenSSL,you,-0.4197546820185841,1,negative
+OpenSSL,work,-0.3895113926377069,2,negative
+OpenSSL,that,-0.27525825479471355,3,negative
+OpenSSL,this license,-0.25842795049654554,4,negative
+OpenSSL,license,-0.22407675402957378,5,negative
+OpenSSL,the software,-0.2059139661143354,6,negative
+OpenSSL,the program,-0.20426927238898307,7,negative
+OpenSSL,program,-0.1984204213476717,8,negative
+OpenSSL,the work,-0.18827723564765467,9,negative
+OpenSSL,of the,-0.17839368648526335,10,negative
+OpenSSL,it,-0.1771195365264581,11,negative
+OpenSSL,contributor,-0.148593962549509,12,negative
+OpenSSL,under,-0.14809302365170346,13,negative
+OpenSSL,version,-0.14519467930335977,14,negative
+OpenSSL,your,-0.14002598634846541,15,negative
+OpenSSL,copy,-0.13863793210353223,16,negative
+OpenSSL,general public,-0.12462580283134363,17,negative
+OpenSSL,general,-0.12377726365903784,18,negative
+OpenSSL,database,-0.12287211358718375,19,negative
+OpenSSL,public license,-0.12061877784394665,20,negative
+Python-2.0,python,2.1595338498721146,1,positive
+Python-2.0,license agreement,1.0737211681945094,2,positive
+Python-2.0,beopen,0.8711755104453659,3,positive
+Python-2.0,licensee,0.8509909660606604,4,positive
+Python-2.0,psf,0.8324367307186793,5,positive
+Python-2.0,agreement,0.7540948596564059,6,positive
+Python-2.0,cnri,0.5918251984791421,7,positive
+Python-2.0,otherwise using,0.5216046551072546,8,positive
+Python-2.0,derivative version,0.3973090591267678,9,positive
+Python-2.0,to licensee,0.3934135757813411,10,positive
+Python-2.0,derivative,0.3853900124607162,11,positive
+Python-2.0,makes no,0.35000331693662984,12,positive
+Python-2.0,python 6b1,0.3429888065336439,13,positive
+Python-2.0,6b1,0.3429888065336439,14,positive
+Python-2.0,using python,0.3229501255438709,15,positive
+Python-2.0,licensee or,0.3171647662708254,16,positive
+Python-2.0,any derivative,0.3099970630318822,17,positive
+Python-2.0,alone or,0.28700282241542324,18,positive
+Python-2.0,python software,0.27385416513008093,19,positive
+Python-2.0,agrees to,0.27176068990772423,20,positive
+Python-2.0,you,-0.5238211058985459,1,negative
+Python-2.0,program,-0.28820699306288905,2,negative
+Python-2.0,work,-0.2839813169735799,3,negative
+Python-2.0,the program,-0.23400075853668226,4,negative
+Python-2.0,it,-0.23330140837114216,5,negative
+Python-2.0,library,-0.2317719169244325,6,negative
+Python-2.0,of the,-0.230972530083917,7,negative
+Python-2.0,under,-0.22417647719121508,8,negative
+Python-2.0,the work,-0.21249672291870983,9,negative
+Python-2.0,with,-0.19716484969608195,10,negative
+Python-2.0,code,-0.1965417794809787,11,negative
+Python-2.0,the library,-0.185117345771405,12,negative
+Python-2.0,contributor,-0.17968916637963622,13,negative
+Python-2.0,that,-0.1592582735194604,14,negative
+Python-2.0,your,-0.15488195120612328,15,negative
+Python-2.0,database,-0.15206132946924728,16,negative
+Python-2.0,covered,-0.1489336923509885,17,negative
+Python-2.0,public,-0.14819756611853657,18,negative
+Python-2.0,if,-0.14391059612658924,19,negative
+Python-2.0,must,-0.1368720683185965,20,negative
+Unlicense,domain,1.0751350281676781,1,positive
+Unlicense,public domain,1.0751350281676781,2,positive
+Unlicense,this dedication,0.9238374177605794,3,positive
+Unlicense,dedication,0.9238374177605794,4,positive
+Unlicense,the public,0.6702370377988663,5,positive
+Unlicense,as compiled,0.624163412213956,6,positive
+Unlicense,and by,0.624163412213956,7,positive
+Unlicense,use compile,0.624163412213956,8,positive
+Unlicense,anyone is,0.624163412213956,9,positive
+Unlicense,and unencumbered,0.624163412213956,10,positive
+Unlicense,free and,0.5800909705631897,11,positive
+Unlicense,is free,0.5408252199725153,12,positive
+Unlicense,either in,0.5251391114861924,13,positive
+Unlicense,non commercial,0.5226049884769098,14,positive
+Unlicense,commercial and,0.5226049884769098,15,positive
+Unlicense,any means,0.5204882934320524,16,positive
+Unlicense,this software,0.4938062684868498,17,positive
+Unlicense,commercial,0.49039856932871795,18,positive
+Unlicense,means in,0.4887611001850419,19,positive
+Unlicense,form or,0.4672444935796225,20,positive
+Unlicense,you,-0.5192822058967621,1,negative
+Unlicense,license,-0.5032675013421766,2,negative
+Unlicense,work,-0.4094481701372005,3,negative
+Unlicense,of the,-0.29709651254081687,4,negative
+Unlicense,program,-0.27808889564138506,5,negative
+Unlicense,this license,-0.27495467404402274,6,negative
+Unlicense,that,-0.2507274210214551,7,negative
+Unlicense,it,-0.23724204717994277,8,negative
+Unlicense,library,-0.22517351813966752,9,negative
+Unlicense,the program,-0.22305786110011494,10,negative
+Unlicense,if,-0.20022632462149925,11,negative
+Unlicense,the work,-0.19662422365742888,12,negative
+Unlicense,version,-0.18589914701356586,13,negative
+Unlicense,the library,-0.17946734228892144,14,negative
+Unlicense,not,-0.17490478493530504,15,negative
+Unlicense,are,-0.16685273377148435,16,negative
+Unlicense,terms,-0.16445738382581718,17,negative
+Unlicense,on,-0.16267128624588784,18,negative
+Unlicense,with,-0.16019516776339893,19,negative
+Unlicense,contributor,-0.16002875949542086,20,negative
+Zlib,this software,1.2873762797291683,1,positive
+Zlib,must not,1.0096687101413606,2,positive
+Zlib,misrepresented,0.8470907293521219,3,positive
+Zlib,be misrepresented,0.8470907293521219,4,positive
+Zlib,altered,0.7966263227335426,5,positive
+Zlib,held liable,0.7168993415707039,6,positive
+Zlib,be held,0.7168993415707039,7,positive
+Zlib,event will,0.7168993415707039,8,positive
+Zlib,warranty in,0.7168993415707039,9,positive
+Zlib,will the,0.7168993415707039,10,positive
+Zlib,software permission,0.7168993415707039,11,positive
+Zlib,original software,0.6539074587312409,12,positive
+Zlib,authors be,0.6121656843305483,13,positive
+Zlib,use this,0.5996788487293415,14,positive
+Zlib,not be,0.540168341495709,15,positive
+Zlib,the authors,0.532387990143999,16,positive
+Zlib,software,0.5177385987855027,17,positive
+Zlib,permission is,0.48577931186848516,18,positive
+Zlib,to alter,0.46458489306312384,19,positive
+Zlib,any damages,0.4462324290594999,20,positive
+Zlib,of the,-0.4270177510335133,1,negative
+Zlib,license,-0.42223086607988985,2,negative
+Zlib,work,-0.4194847160481974,3,negative
+Zlib,by,-0.3027397242195139,4,negative
+Zlib,this license,-0.29093919178640215,5,negative
+Zlib,program,-0.28918795417297494,6,negative
+Zlib,the software,-0.2883052963993544,7,negative
+Zlib,that,-0.2693815146956726,8,negative
+Zlib,with,-0.25780480213567186,9,negative
+Zlib,under,-0.23717457289535468,10,negative
+Zlib,library,-0.2330740444692172,11,negative
+Zlib,the program,-0.23124966943899244,12,negative
+Zlib,code,-0.20781474249004758,13,negative
+Zlib,the work,-0.19699589651367244,14,negative
+Zlib,version,-0.19389845237606648,15,negative
+Zlib,the library,-0.18560907986183392,16,negative
+Zlib,other,-0.18273307060318622,17,negative
+Zlib,public,-0.1822003867557326,18,negative
+Zlib,are,-0.17623219240446525,19,negative
+Zlib,terms,-0.17458017961494973,20,negative

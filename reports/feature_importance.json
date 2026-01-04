@@ -1,0 +1,5591 @@
+{
+  "AGPL-3.0-only": {
+    "spdx_id": "AGPL-3.0-only",
+    "top_positive": [
+      {
+        "feature": "work",
+        "coefficient": 0.8466021678216918,
+        "rank": 1
+      },
+      {
+        "feature": "covered work",
+        "coefficient": 0.7679990934062583,
+        "rank": 2
+      },
+      {
+        "feature": "affero",
+        "coefficient": 0.6887031799260692,
+        "rank": 3
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": 0.6114652374432563,
+        "rank": 4
+      },
+      {
+        "feature": "corresponding",
+        "coefficient": 0.515254158732619,
+        "rank": 5
+      },
+      {
+        "feature": "you",
+        "coefficient": 0.5020437887169469,
+        "rank": 6
+      },
+      {
+        "feature": "the corresponding",
+        "coefficient": 0.4842087514856,
+        "rank": 7
+      },
+      {
+        "feature": "network",
+        "coefficient": 0.4801238079490645,
+        "rank": 8
+      },
+      {
+        "feature": "source",
+        "coefficient": 0.4731063253173502,
+        "rank": 9
+      },
+      {
+        "feature": "license",
+        "coefficient": 0.46342876859884585,
+        "rank": 10
+      },
+      {
+        "feature": "server",
+        "coefficient": 0.4605121946785139,
+        "rank": 11
+      },
+      {
+        "feature": "affero general",
+        "coefficient": 0.4469437598640987,
+        "rank": 12
+      },
+      {
+        "feature": "convey",
+        "coefficient": 0.43878155031886656,
+        "rank": 13
+      },
+      {
+        "feature": "covered",
+        "coefficient": 0.42809011257340307,
+        "rank": 14
+      },
+      {
+        "feature": "that",
+        "coefficient": 0.4074966888904855,
+        "rank": 15
+      },
+      {
+        "feature": "the work",
+        "coefficient": 0.3907714078017651,
+        "rank": 16
+      },
+      {
+        "feature": "gnu affero",
+        "coefficient": 0.3865039048486061,
+        "rank": 17
+      },
+      {
+        "feature": "this license",
+        "coefficient": 0.3858949781435168,
+        "rank": 18
+      },
+      {
+        "feature": "product",
+        "coefficient": 0.3770482770989636,
+        "rank": 19
+      },
+      {
+        "feature": "code",
+        "coefficient": 0.3185154367620728,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "library",
+        "coefficient": -0.4409668537538443,
+        "rank": 1
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.36718181344841294,
+        "rank": 2
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.2189542930088534,
+        "rank": 3
+      },
+      {
+        "feature": "the gpl",
+        "coefficient": -0.19198304106279696,
+        "rank": 4
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.1870798576656232,
+        "rank": 5
+      },
+      {
+        "feature": "show",
+        "coefficient": -0.16494497442852205,
+        "rank": 6
+      },
+      {
+        "feature": "we",
+        "coefficient": -0.16465544157033038,
+        "rank": 7
+      },
+      {
+        "feature": "gnu general",
+        "coefficient": -0.1519438151388837,
+        "rank": 8
+      },
+      {
+        "feature": "gnu gpl",
+        "coefficient": -0.14040503572703625,
+        "rank": 9
+      },
+      {
+        "feature": "distribute",
+        "coefficient": -0.13571480930947175,
+        "rank": 10
+      },
+      {
+        "feature": "gpl",
+        "coefficient": -0.13431050813680315,
+        "rank": 11
+      },
+      {
+        "feature": "derivative",
+        "coefficient": -0.13318696056248447,
+        "rank": 12
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.12641561364164006,
+        "rank": 13
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.12639206435909298,
+        "rank": 14
+      },
+      {
+        "feature": "lesser",
+        "coefficient": -0.12287096218938375,
+        "rank": 15
+      },
+      {
+        "feature": "licence",
+        "coefficient": -0.11904124792976296,
+        "rank": 16
+      },
+      {
+        "feature": "lesser general",
+        "coefficient": -0.1185344309212854,
+        "rank": 17
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.11676011235261115,
+        "rank": 18
+      },
+      {
+        "feature": "package",
+        "coefficient": -0.11257994294635686,
+        "rank": 19
+      },
+      {
+        "feature": "gnu lesser",
+        "coefficient": -0.10451918176448559,
+        "rank": 20
+      }
+    ]
+  },
+  "AGPL-3.0-or-later": {
+    "spdx_id": "AGPL-3.0-or-later",
+    "top_positive": [
+      {
+        "feature": "affero",
+        "coefficient": 1.0237884701903097,
+        "rank": 1
+      },
+      {
+        "feature": "work",
+        "coefficient": 0.7707816604298311,
+        "rank": 2
+      },
+      {
+        "feature": "affero general",
+        "coefficient": 0.7621468094571819,
+        "rank": 3
+      },
+      {
+        "feature": "gnu affero",
+        "coefficient": 0.6967363942738999,
+        "rank": 4
+      },
+      {
+        "feature": "covered work",
+        "coefficient": 0.6153996139668366,
+        "rank": 5
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": 0.5549803800372715,
+        "rank": 6
+      },
+      {
+        "feature": "license",
+        "coefficient": 0.5201315480692257,
+        "rank": 7
+      },
+      {
+        "feature": "corresponding",
+        "coefficient": 0.4636091245419559,
+        "rank": 8
+      },
+      {
+        "feature": "server",
+        "coefficient": 0.46035632551978656,
+        "rank": 9
+      },
+      {
+        "feature": "network",
+        "coefficient": 0.45586831450799703,
+        "rank": 10
+      },
+      {
+        "feature": "source",
+        "coefficient": 0.44796649374834957,
+        "rank": 11
+      },
+      {
+        "feature": "the corresponding",
+        "coefficient": 0.442005656833964,
+        "rank": 12
+      },
+      {
+        "feature": "you",
+        "coefficient": 0.4322776662186011,
+        "rank": 13
+      },
+      {
+        "feature": "public",
+        "coefficient": 0.41527684262730485,
+        "rank": 14
+      },
+      {
+        "feature": "the work",
+        "coefficient": 0.39621526705153004,
+        "rank": 15
+      },
+      {
+        "feature": "convey",
+        "coefficient": 0.38568618023034257,
+        "rank": 16
+      },
+      {
+        "feature": "that",
+        "coefficient": 0.3819556171676241,
+        "rank": 17
+      },
+      {
+        "feature": "covered",
+        "coefficient": 0.3459690194971368,
+        "rank": 18
+      },
+      {
+        "feature": "product",
+        "coefficient": 0.320978873177624,
+        "rank": 19
+      },
+      {
+        "feature": "general public",
+        "coefficient": 0.3206194481806389,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "library",
+        "coefficient": -0.4717469795732113,
+        "rank": 1
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.3894671792038041,
+        "rank": 2
+      },
+      {
+        "feature": "the gpl",
+        "coefficient": -0.1865729624275754,
+        "rank": 3
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.18438123316553587,
+        "rank": 4
+      },
+      {
+        "feature": "show",
+        "coefficient": -0.16404126423994306,
+        "rank": 5
+      },
+      {
+        "feature": "we",
+        "coefficient": -0.1633812338915888,
+        "rank": 6
+      },
+      {
+        "feature": "gnu general",
+        "coefficient": -0.16249432048008822,
+        "rank": 7
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.14758623208473395,
+        "rank": 8
+      },
+      {
+        "feature": "gnu gpl",
+        "coefficient": -0.14230789576196629,
+        "rank": 9
+      },
+      {
+        "feature": "distribute",
+        "coefficient": -0.13566010495020536,
+        "rank": 10
+      },
+      {
+        "feature": "derivative",
+        "coefficient": -0.13515924473815227,
+        "rank": 11
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.1305573857948793,
+        "rank": 12
+      },
+      {
+        "feature": "lesser",
+        "coefficient": -0.1302275035640591,
+        "rank": 13
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.12555223501233298,
+        "rank": 14
+      },
+      {
+        "feature": "lesser general",
+        "coefficient": -0.12540506656037034,
+        "rank": 15
+      },
+      {
+        "feature": "gpl",
+        "coefficient": -0.12444872560577232,
+        "rank": 16
+      },
+      {
+        "feature": "licence",
+        "coefficient": -0.11901508417442068,
+        "rank": 17
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.11610929159437033,
+        "rank": 18
+      },
+      {
+        "feature": "package",
+        "coefficient": -0.11382700118428943,
+        "rank": 19
+      },
+      {
+        "feature": "combined work",
+        "coefficient": -0.11049784081625331,
+        "rank": 20
+      }
+    ]
+  },
+  "Apache-2.0": {
+    "spdx_id": "Apache-2.0",
+    "top_positive": [
+      {
+        "feature": "shall mean",
+        "coefficient": 1.0045418437816733,
+        "rank": 1
+      },
+      {
+        "feature": "the work",
+        "coefficient": 0.9522997437517159,
+        "rank": 2
+      },
+      {
+        "feature": "mean",
+        "coefficient": 0.8833382928692335,
+        "rank": 3
+      },
+      {
+        "feature": "derivative works",
+        "coefficient": 0.8449211110646794,
+        "rank": 4
+      },
+      {
+        "feature": "derivative",
+        "coefficient": 0.7322891518876189,
+        "rank": 5
+      },
+      {
+        "feature": "copyright owner",
+        "coefficient": 0.65451569229046,
+        "rank": 6
+      },
+      {
+        "feature": "work",
+        "coefficient": 0.643655884006401,
+        "rank": 7
+      },
+      {
+        "feature": "entity",
+        "coefficient": 0.6183868535972508,
+        "rank": 8
+      },
+      {
+        "feature": "contribution",
+        "coefficient": 0.6110418525151541,
+        "rank": 9
+      },
+      {
+        "feature": "mean the",
+        "coefficient": 0.6101347824522781,
+        "rank": 10
+      },
+      {
+        "feature": "object form",
+        "coefficient": 0.5800735855820671,
+        "rank": 11
+      },
+      {
+        "feature": "works",
+        "coefficient": 0.5647406228360675,
+        "rank": 12
+      },
+      {
+        "feature": "licensor",
+        "coefficient": 0.5575279225097937,
+        "rank": 13
+      },
+      {
+        "feature": "owner",
+        "coefficient": 0.5063654211705131,
+        "rank": 14
+      },
+      {
+        "feature": "shall",
+        "coefficient": 0.45789526201088643,
+        "rank": 15
+      },
+      {
+        "feature": "submitted",
+        "coefficient": 0.44195413863025956,
+        "rank": 16
+      },
+      {
+        "feature": "the license",
+        "coefficient": 0.3723004776666109,
+        "rank": 17
+      },
+      {
+        "feature": "within",
+        "coefficient": 0.3676553161652523,
+        "rank": 18
+      },
+      {
+        "feature": "the purposes",
+        "coefficient": 0.36608086947136675,
+        "rank": 19
+      },
+      {
+        "feature": "or object",
+        "coefficient": 0.36509726705020507,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "program",
+        "coefficient": -0.4194734549632803,
+        "rank": 1
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.39664182520009766,
+        "rank": 2
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.33966371604946577,
+        "rank": 3
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.3287220692835206,
+        "rank": 4
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.28238627292390944,
+        "rank": 5
+      },
+      {
+        "feature": "covered",
+        "coefficient": -0.23877263811238886,
+        "rank": 6
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.22749114868446635,
+        "rank": 7
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.22521051142968498,
+        "rank": 8
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.2108899340094017,
+        "rank": 9
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.20344582045608411,
+        "rank": 10
+      },
+      {
+        "feature": "licence",
+        "coefficient": -0.1989038036445962,
+        "rank": 11
+      },
+      {
+        "feature": "rights",
+        "coefficient": -0.19482456383130423,
+        "rank": 12
+      },
+      {
+        "feature": "general",
+        "coefficient": -0.18771337173797717,
+        "rank": 13
+      },
+      {
+        "feature": "general public",
+        "coefficient": -0.1874580501845982,
+        "rank": 14
+      },
+      {
+        "feature": "public license",
+        "coefficient": -0.18212045159309656,
+        "rank": 15
+      },
+      {
+        "feature": "covered work",
+        "coefficient": -0.17972012859638375,
+        "rank": 16
+      },
+      {
+        "feature": "gnu",
+        "coefficient": -0.16999770776602022,
+        "rank": 17
+      },
+      {
+        "feature": "code",
+        "coefficient": -0.16636994194612365,
+        "rank": 18
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.16632133256746345,
+        "rank": 19
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.1598078169600661,
+        "rank": 20
+      }
+    ]
+  },
+  "Artistic-2.0": {
+    "spdx_id": "Artistic-2.0",
+    "top_positive": [
+      {
+        "feature": "package",
+        "coefficient": 2.3611008746018483,
+        "rank": 1
+      },
+      {
+        "feature": "the package",
+        "coefficient": 1.6116387720381349,
+        "rank": 2
+      },
+      {
+        "feature": "standard version",
+        "coefficient": 1.2261435784150623,
+        "rank": 3
+      },
+      {
+        "feature": "the standard",
+        "coefficient": 1.087170602246917,
+        "rank": 4
+      },
+      {
+        "feature": "standard",
+        "coefficient": 0.79876020973544,
+        "rank": 5
+      },
+      {
+        "feature": "modified",
+        "coefficient": 0.7670191879447845,
+        "rank": 6
+      },
+      {
+        "feature": "version",
+        "coefficient": 0.6733517704032869,
+        "rank": 7
+      },
+      {
+        "feature": "modified version",
+        "coefficient": 0.6580539853181613,
+        "rank": 8
+      },
+      {
+        "feature": "copyright holder",
+        "coefficient": 0.5071392866706663,
+        "rank": 9
+      },
+      {
+        "feature": "holder",
+        "coefficient": 0.4747664491784921,
+        "rank": 10
+      },
+      {
+        "feature": "instructions",
+        "coefficient": 0.4017029900333103,
+        "rank": 11
+      },
+      {
+        "feature": "artistic",
+        "coefficient": 0.3932375954850622,
+        "rank": 12
+      },
+      {
+        "feature": "package if",
+        "coefficient": 0.3932375954850622,
+        "rank": 13
+      },
+      {
+        "feature": "the copyright",
+        "coefficient": 0.3321589193729669,
+        "rank": 14
+      },
+      {
+        "feature": "package in",
+        "coefficient": 0.3147632492146942,
+        "rank": 15
+      },
+      {
+        "feature": "original license",
+        "coefficient": 0.3147632492146942,
+        "rank": 16
+      },
+      {
+        "feature": "fees",
+        "coefficient": 0.3075284222951646,
+        "rank": 17
+      },
+      {
+        "feature": "compiled form",
+        "coefficient": 0.3018386257634485,
+        "rank": 18
+      },
+      {
+        "feature": "artistic license",
+        "coefficient": 0.2988592279546856,
+        "rank": 19
+      },
+      {
+        "feature": "the modified",
+        "coefficient": 0.2953040016910182,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "work",
+        "coefficient": -0.48601804199280596,
+        "rank": 1
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.36769172381789844,
+        "rank": 2
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.3472072101910039,
+        "rank": 3
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.28003812402934847,
+        "rank": 4
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.27717692034900143,
+        "rank": 5
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.23494528086354996,
+        "rank": 6
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.22313742824525779,
+        "rank": 7
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.19868364777281142,
+        "rank": 8
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.1959085960762677,
+        "rank": 9
+      },
+      {
+        "feature": "covered",
+        "coefficient": -0.18562147601000667,
+        "rank": 10
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.18540702178634116,
+        "rank": 11
+      },
+      {
+        "feature": "under",
+        "coefficient": -0.1716519800597427,
+        "rank": 12
+      },
+      {
+        "feature": "general public",
+        "coefficient": -0.1689356539611386,
+        "rank": 13
+      },
+      {
+        "feature": "public license",
+        "coefficient": -0.16135257331399322,
+        "rank": 14
+      },
+      {
+        "feature": "gnu",
+        "coefficient": -0.1560978373239401,
+        "rank": 15
+      },
+      {
+        "feature": "an",
+        "coefficient": -0.15365774494316564,
+        "rank": 16
+      },
+      {
+        "feature": "code",
+        "coefficient": -0.15135001309934243,
+        "rank": 17
+      },
+      {
+        "feature": "rights",
+        "coefficient": -0.15060824796534986,
+        "rank": 18
+      },
+      {
+        "feature": "conditions",
+        "coefficient": -0.14941568237955527,
+        "rank": 19
+      },
+      {
+        "feature": "general",
+        "coefficient": -0.1436554128190626,
+        "rank": 20
+      }
+    ]
+  },
+  "BSD-2-Clause": {
+    "spdx_id": "BSD-2-Clause",
+    "top_positive": [
+      {
+        "feature": "of conditions",
+        "coefficient": 0.7334871398998248,
+        "rank": 1
+      },
+      {
+        "feature": "this list",
+        "coefficient": 0.7334871398998248,
+        "rank": 2
+      },
+      {
+        "feature": "redistributions",
+        "coefficient": 0.7194892608187665,
+        "rank": 3
+      },
+      {
+        "feature": "notice this",
+        "coefficient": 0.6575700952865821,
+        "rank": 4
+      },
+      {
+        "feature": "following disclaimer",
+        "coefficient": 0.6546519554182089,
+        "rank": 5
+      },
+      {
+        "feature": "conditions and",
+        "coefficient": 0.64456917168548,
+        "rank": 6
+      },
+      {
+        "feature": "list of",
+        "coefficient": 0.5499755928741329,
+        "rank": 7
+      },
+      {
+        "feature": "list",
+        "coefficient": 0.5469329888535404,
+        "rank": 8
+      },
+      {
+        "feature": "above copyright",
+        "coefficient": 0.5198706347654262,
+        "rank": 9
+      },
+      {
+        "feature": "binary",
+        "coefficient": 0.46441829114902466,
+        "rank": 10
+      },
+      {
+        "feature": "conditions",
+        "coefficient": 0.4190332558844709,
+        "rank": 11
+      },
+      {
+        "feature": "forms with",
+        "coefficient": 0.4124895668813338,
+        "rank": 12
+      },
+      {
+        "feature": "code must",
+        "coefficient": 0.4124895668813338,
+        "rank": 13
+      },
+      {
+        "feature": "permitted provided",
+        "coefficient": 0.4124895668813338,
+        "rank": 14
+      },
+      {
+        "feature": "binary forms",
+        "coefficient": 0.4124895668813338,
+        "rank": 15
+      },
+      {
+        "feature": "redistribution and",
+        "coefficient": 0.4124895668813338,
+        "rank": 16
+      },
+      {
+        "feature": "met redistributions",
+        "coefficient": 0.4124895668813338,
+        "rank": 17
+      },
+      {
+        "feature": "and binary",
+        "coefficient": 0.4124895668813338,
+        "rank": 18
+      },
+      {
+        "feature": "redistributions of",
+        "coefficient": 0.4002383086539101,
+        "rank": 19
+      },
+      {
+        "feature": "retain the",
+        "coefficient": 0.4002383086539101,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "you",
+        "coefficient": -0.46115227719540525,
+        "rank": 1
+      },
+      {
+        "feature": "license",
+        "coefficient": -0.4575227754088352,
+        "rank": 2
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.3636857067045902,
+        "rank": 3
+      },
+      {
+        "feature": "written permission",
+        "coefficient": -0.33824053602439974,
+        "rank": 4
+      },
+      {
+        "feature": "products derived",
+        "coefficient": -0.32412130557048124,
+        "rank": 5
+      },
+      {
+        "feature": "prior written",
+        "coefficient": -0.32238757401245044,
+        "rank": 6
+      },
+      {
+        "feature": "its contributors",
+        "coefficient": -0.30880701161719637,
+        "rank": 7
+      },
+      {
+        "feature": "without specific",
+        "coefficient": -0.30786955110888703,
+        "rank": 8
+      },
+      {
+        "feature": "contributors may",
+        "coefficient": -0.30043307579844497,
+        "rank": 9
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.29113581423741464,
+        "rank": 10
+      },
+      {
+        "feature": "promote products",
+        "coefficient": -0.27862129698769306,
+        "rank": 11
+      },
+      {
+        "feature": "to endorse",
+        "coefficient": -0.27862129698769306,
+        "rank": 12
+      },
+      {
+        "feature": "endorse",
+        "coefficient": -0.27862129698769306,
+        "rank": 13
+      },
+      {
+        "feature": "endorse or",
+        "coefficient": -0.27862129698769306,
+        "rank": 14
+      },
+      {
+        "feature": "or promote",
+        "coefficient": -0.27862129698769306,
+        "rank": 15
+      },
+      {
+        "feature": "software without",
+        "coefficient": -0.2722288915827598,
+        "rank": 16
+      },
+      {
+        "feature": "of the",
+        "coefficient": -0.2702349811828013,
+        "rank": 17
+      },
+      {
+        "feature": "promote",
+        "coefficient": -0.2685717363768063,
+        "rank": 18
+      },
+      {
+        "feature": "from this",
+        "coefficient": -0.25806974291245566,
+        "rank": 19
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.24924528327621936,
+        "rank": 20
+      }
+    ]
+  },
+  "BSD-3-Clause": {
+    "spdx_id": "BSD-3-Clause",
+    "top_positive": [
+      {
+        "feature": "redistributions",
+        "coefficient": 0.7183508745850782,
+        "rank": 1
+      },
+      {
+        "feature": "contributors",
+        "coefficient": 0.6816343184719242,
+        "rank": 2
+      },
+      {
+        "feature": "without specific",
+        "coefficient": 0.663500189027706,
+        "rank": 3
+      },
+      {
+        "feature": "contributors may",
+        "coefficient": 0.6409481233034804,
+        "rank": 4
+      },
+      {
+        "feature": "its contributors",
+        "coefficient": 0.6244473329405057,
+        "rank": 5
+      },
+      {
+        "feature": "prior written",
+        "coefficient": 0.6015132913410643,
+        "rank": 6
+      },
+      {
+        "feature": "products derived",
+        "coefficient": 0.5983443594139967,
+        "rank": 7
+      },
+      {
+        "feature": "written permission",
+        "coefficient": 0.5831743328409003,
+        "rank": 8
+      },
+      {
+        "feature": "of conditions",
+        "coefficient": 0.5801843963715271,
+        "rank": 9
+      },
+      {
+        "feature": "this list",
+        "coefficient": 0.5801843963715271,
+        "rank": 10
+      },
+      {
+        "feature": "promote products",
+        "coefficient": 0.5406629332123611,
+        "rank": 11
+      },
+      {
+        "feature": "or promote",
+        "coefficient": 0.5406629332123611,
+        "rank": 12
+      },
+      {
+        "feature": "endorse or",
+        "coefficient": 0.5406629332123611,
+        "rank": 13
+      },
+      {
+        "feature": "endorse",
+        "coefficient": 0.5406629332123611,
+        "rank": 14
+      },
+      {
+        "feature": "to endorse",
+        "coefficient": 0.5406629332123611,
+        "rank": 15
+      },
+      {
+        "feature": "notice this",
+        "coefficient": 0.51951578428927,
+        "rank": 16
+      },
+      {
+        "feature": "following disclaimer",
+        "coefficient": 0.5157068417622738,
+        "rank": 17
+      },
+      {
+        "feature": "conditions and",
+        "coefficient": 0.5094692590928973,
+        "rank": 18
+      },
+      {
+        "feature": "promote",
+        "coefficient": 0.5088251884849796,
+        "rank": 19
+      },
+      {
+        "feature": "above copyright",
+        "coefficient": 0.5034410957572775,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "license",
+        "coefficient": -0.47560048322377085,
+        "rank": 1
+      },
+      {
+        "feature": "you",
+        "coefficient": -0.4751140460879096,
+        "rank": 2
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.37138202393105413,
+        "rank": 3
+      },
+      {
+        "feature": "openssl",
+        "coefficient": -0.2769980998302053,
+        "rank": 4
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.2549339590651087,
+        "rank": 5
+      },
+      {
+        "feature": "this license",
+        "coefficient": -0.2502774841175395,
+        "rank": 6
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.23040766457253692,
+        "rank": 7
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.2205276059874603,
+        "rank": 8
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.21278589811875184,
+        "rank": 9
+      },
+      {
+        "feature": "under",
+        "coefficient": -0.2104139103546215,
+        "rank": 10
+      },
+      {
+        "feature": "by",
+        "coefficient": -0.20497350037532397,
+        "rank": 11
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.20443464487895244,
+        "rank": 12
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.20151816420026294,
+        "rank": 13
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.17969720094784028,
+        "rank": 14
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.1757381767782185,
+        "rank": 15
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.1744410552878571,
+        "rank": 16
+      },
+      {
+        "feature": "the openssl",
+        "coefficient": -0.16134491885404179,
+        "rank": 17
+      },
+      {
+        "feature": "terms",
+        "coefficient": -0.15920760565213038,
+        "rank": 18
+      },
+      {
+        "feature": "all",
+        "coefficient": -0.15864951177682818,
+        "rank": 19
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.15357406757333905,
+        "rank": 20
+      }
+    ]
+  },
+  "BSL-1.0": {
+    "spdx_id": "BSL-1.0",
+    "top_positive": [
+      {
+        "feature": "the software",
+        "coefficient": 1.788638274207566,
+        "rank": 1
+      },
+      {
+        "feature": "software",
+        "coefficient": 0.9133236817457353,
+        "rank": 2
+      },
+      {
+        "feature": "software and",
+        "coefficient": 0.7582387036857782,
+        "rank": 3
+      },
+      {
+        "feature": "works of",
+        "coefficient": 0.5715662503925896,
+        "rank": 4
+      },
+      {
+        "feature": "derivative works",
+        "coefficient": 0.5573949990678944,
+        "rank": 5
+      },
+      {
+        "feature": "execute and",
+        "coefficient": 0.5214096007887572,
+        "rank": 6
+      },
+      {
+        "feature": "accompanying documentation",
+        "coefficient": 0.5214096007887572,
+        "rank": 7
+      },
+      {
+        "feature": "display distribute",
+        "coefficient": 0.5214096007887572,
+        "rank": 8
+      },
+      {
+        "feature": "distribute execute",
+        "coefficient": 0.5214096007887572,
+        "rank": 9
+      },
+      {
+        "feature": "documentation covered",
+        "coefficient": 0.5214096007887572,
+        "rank": 10
+      },
+      {
+        "feature": "and accompanying",
+        "coefficient": 0.5214096007887572,
+        "rank": 11
+      },
+      {
+        "feature": "boost software",
+        "coefficient": 0.5214096007887572,
+        "rank": 12
+      },
+      {
+        "feature": "boost",
+        "coefficient": 0.5214096007887572,
+        "rank": 13
+      },
+      {
+        "feature": "reproduce display",
+        "coefficient": 0.5214096007887572,
+        "rank": 14
+      },
+      {
+        "feature": "version august",
+        "coefficient": 0.5214096007887572,
+        "rank": 15
+      },
+      {
+        "feature": "organization obtaining",
+        "coefficient": 0.5214096007887572,
+        "rank": 16
+      },
+      {
+        "feature": "transmit",
+        "coefficient": 0.5214096007887572,
+        "rank": 17
+      },
+      {
+        "feature": "and transmit",
+        "coefficient": 0.5214096007887572,
+        "rank": 18
+      },
+      {
+        "feature": "transmit the",
+        "coefficient": 0.5214096007887572,
+        "rank": 19
+      },
+      {
+        "feature": "17th",
+        "coefficient": 0.5214096007887572,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "you",
+        "coefficient": -0.5151832769424065,
+        "rank": 1
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.40403234524594833,
+        "rank": 2
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.3729922167763181,
+        "rank": 3
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.2892652623616464,
+        "rank": 4
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.27183211280724323,
+        "rank": 5
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.2271231628022128,
+        "rank": 6
+      },
+      {
+        "feature": "under",
+        "coefficient": -0.2241109557018723,
+        "rank": 7
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.2180946255085175,
+        "rank": 8
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.2168456413590497,
+        "rank": 9
+      },
+      {
+        "feature": "if",
+        "coefficient": -0.1962309206461992,
+        "rank": 10
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.19563430679759347,
+        "rank": 11
+      },
+      {
+        "feature": "of this",
+        "coefficient": -0.1852356198204065,
+        "rank": 12
+      },
+      {
+        "feature": "rights",
+        "coefficient": -0.18329263527781184,
+        "rank": 13
+      },
+      {
+        "feature": "not",
+        "coefficient": -0.17446456269573962,
+        "rank": 14
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.17353758512704773,
+        "rank": 15
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.17288956094891458,
+        "rank": 16
+      },
+      {
+        "feature": "conditions",
+        "coefficient": -0.16628509544997078,
+        "rank": 17
+      },
+      {
+        "feature": "terms",
+        "coefficient": -0.16576189138925282,
+        "rank": 18
+      },
+      {
+        "feature": "on",
+        "coefficient": -0.1618689475150183,
+        "rank": 19
+      },
+      {
+        "feature": "notice",
+        "coefficient": -0.16090621331931415,
+        "rank": 20
+      }
+    ]
+  },
+  "CC0-1.0": {
+    "spdx_id": "CC0-1.0",
+    "top_positive": [
+      {
+        "feature": "affirmer",
+        "coefficient": 1.5936437544112851,
+        "rank": 1
+      },
+      {
+        "feature": "and related",
+        "coefficient": 1.2415750788172988,
+        "rank": 2
+      },
+      {
+        "feature": "related rights",
+        "coefficient": 1.125601876133734,
+        "rank": 3
+      },
+      {
+        "feature": "commons",
+        "coefficient": 1.0697190382957322,
+        "rank": 4
+      },
+      {
+        "feature": "creative",
+        "coefficient": 1.042686945180658,
+        "rank": 5
+      },
+      {
+        "feature": "copyright and",
+        "coefficient": 0.9647642555062874,
+        "rank": 6
+      },
+      {
+        "feature": "cc0",
+        "coefficient": 0.8658774141000676,
+        "rank": 7
+      },
+      {
+        "feature": "related",
+        "coefficient": 0.8589629170115154,
+        "rank": 8
+      },
+      {
+        "feature": "creative commons",
+        "coefficient": 0.718130799999742,
+        "rank": 9
+      },
+      {
+        "feature": "rights",
+        "coefficient": 0.5415823998899494,
+        "rank": 10
+      },
+      {
+        "feature": "work",
+        "coefficient": 0.41955130345907726,
+        "rank": 11
+      },
+      {
+        "feature": "this document",
+        "coefficient": 0.39456047320252974,
+        "rank": 12
+      },
+      {
+        "feature": "waiver",
+        "coefficient": 0.39108199306393,
+        "rank": 13
+      },
+      {
+        "feature": "the waiver",
+        "coefficient": 0.38707135312086105,
+        "rank": 14
+      },
+      {
+        "feature": "limitation commercial",
+        "coefficient": 0.36649870511946286,
+        "rank": 15
+      },
+      {
+        "feature": "an owner",
+        "coefficient": 0.36192599810234577,
+        "rank": 16
+      },
+      {
+        "feature": "and scientific",
+        "coefficient": 0.36192599810234577,
+        "rank": 17
+      },
+      {
+        "feature": "of purpose",
+        "coefficient": 0.3576819500589464,
+        "rank": 18
+      },
+      {
+        "feature": "rights copyright",
+        "coefficient": 0.35487200088956206,
+        "rank": 19
+      },
+      {
+        "feature": "the work",
+        "coefficient": 0.3535623166604471,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "you",
+        "coefficient": -0.5718648776031975,
+        "rank": 1
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.41825485083224234,
+        "rank": 2
+      },
+      {
+        "feature": "license",
+        "coefficient": -0.4049237106465897,
+        "rank": 3
+      },
+      {
+        "feature": "this license",
+        "coefficient": -0.30809698415155296,
+        "rank": 4
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.29699406560210556,
+        "rank": 5
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.24831285827694058,
+        "rank": 6
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.24655659706143937,
+        "rank": 7
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.2406402046181977,
+        "rank": 8
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.23790731239739024,
+        "rank": 9
+      },
+      {
+        "feature": "source",
+        "coefficient": -0.23657461293681178,
+        "rank": 10
+      },
+      {
+        "feature": "of the",
+        "coefficient": -0.2324581540222519,
+        "rank": 11
+      },
+      {
+        "feature": "if",
+        "coefficient": -0.21788663226807983,
+        "rank": 12
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.21611632377626577,
+        "rank": 13
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.20358881893679948,
+        "rank": 14
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.19228467794527712,
+        "rank": 15
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.18149764520312214,
+        "rank": 16
+      },
+      {
+        "feature": "your",
+        "coefficient": -0.16701037013530895,
+        "rank": 17
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.16589292557753832,
+        "rank": 18
+      },
+      {
+        "feature": "licence",
+        "coefficient": -0.16439549934927708,
+        "rank": 19
+      },
+      {
+        "feature": "code",
+        "coefficient": -0.16124441006290105,
+        "rank": 20
+      }
+    ]
+  },
+  "CDDL-1.0": {
+    "spdx_id": "CDDL-1.0",
+    "top_positive": [
+      {
+        "feature": "initial developer",
+        "coefficient": 1.465419028382808,
+        "rank": 1
+      },
+      {
+        "feature": "original software",
+        "coefficient": 1.2831821443305813,
+        "rank": 2
+      },
+      {
+        "feature": "initial",
+        "coefficient": 1.1969459097928603,
+        "rank": 3
+      },
+      {
+        "feature": "covered software",
+        "coefficient": 1.1332741541032516,
+        "rank": 4
+      },
+      {
+        "feature": "developer",
+        "coefficient": 1.0803109431367048,
+        "rank": 5
+      },
+      {
+        "feature": "the initial",
+        "coefficient": 0.8212329715574731,
+        "rank": 6
+      },
+      {
+        "feature": "contributor",
+        "coefficient": 0.6824105344299765,
+        "rank": 7
+      },
+      {
+        "feature": "participant",
+        "coefficient": 0.5481664881033687,
+        "rank": 8
+      },
+      {
+        "feature": "or portions",
+        "coefficient": 0.5460532626777087,
+        "rank": 9
+      },
+      {
+        "feature": "modifications",
+        "coefficient": 0.5412720166934113,
+        "rank": 10
+      },
+      {
+        "feature": "original",
+        "coefficient": 0.5132327745484778,
+        "rank": 11
+      },
+      {
+        "feature": "software",
+        "coefficient": 0.5071366249053941,
+        "rank": 12
+      },
+      {
+        "feature": "portions thereof",
+        "coefficient": 0.4370142590615611,
+        "rank": 13
+      },
+      {
+        "feature": "of modifications",
+        "coefficient": 0.427799392058492,
+        "rank": 14
+      },
+      {
+        "feature": "developer or",
+        "coefficient": 0.4144208890426112,
+        "rank": 15
+      },
+      {
+        "feature": "by that",
+        "coefficient": 0.3542264644772114,
+        "rank": 16
+      },
+      {
+        "feature": "portions",
+        "coefficient": 0.35305173681957136,
+        "rank": 17
+      },
+      {
+        "feature": "the original",
+        "coefficient": 0.3518715203442908,
+        "rank": 18
+      },
+      {
+        "feature": "otherwise make",
+        "coefficient": 0.35100314421553613,
+        "rank": 19
+      },
+      {
+        "feature": "software or",
+        "coefficient": 0.35075482291745286,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "work",
+        "coefficient": -0.40677394525557004,
+        "rank": 1
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.3965958494244324,
+        "rank": 2
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.32472463012319325,
+        "rank": 3
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.27797544568647714,
+        "rank": 4
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.2653415463073681,
+        "rank": 5
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.23814642768691352,
+        "rank": 6
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.2312994808073312,
+        "rank": 7
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.21538970429123605,
+        "rank": 8
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.21117145303166196,
+        "rank": 9
+      },
+      {
+        "feature": "public license",
+        "coefficient": -0.20676502163484045,
+        "rank": 10
+      },
+      {
+        "feature": "general public",
+        "coefficient": -0.19654751170198664,
+        "rank": 11
+      },
+      {
+        "feature": "general",
+        "coefficient": -0.1946113061537589,
+        "rank": 12
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.19218131529497012,
+        "rank": 13
+      },
+      {
+        "feature": "gnu",
+        "coefficient": -0.17951410781963076,
+        "rank": 14
+      },
+      {
+        "feature": "not",
+        "coefficient": -0.171883888916502,
+        "rank": 15
+      },
+      {
+        "feature": "conditions",
+        "coefficient": -0.1672599032756751,
+        "rank": 16
+      },
+      {
+        "feature": "secondary",
+        "coefficient": -0.16704907692097132,
+        "rank": 17
+      },
+      {
+        "feature": "the gnu",
+        "coefficient": -0.16021181144088129,
+        "rank": 18
+      },
+      {
+        "feature": "covered work",
+        "coefficient": -0.1550216544926506,
+        "rank": 19
+      },
+      {
+        "feature": "contribution",
+        "coefficient": -0.1547867943387953,
+        "rank": 20
+      }
+    ]
+  },
+  "EPL-2.0": {
+    "spdx_id": "EPL-2.0",
+    "top_positive": [
+      {
+        "feature": "this agreement",
+        "coefficient": 1.6611255268517182,
+        "rank": 1
+      },
+      {
+        "feature": "contributor",
+        "coefficient": 1.448783107427858,
+        "rank": 2
+      },
+      {
+        "feature": "the program",
+        "coefficient": 1.4173011027157674,
+        "rank": 3
+      },
+      {
+        "feature": "program",
+        "coefficient": 1.2937200085718907,
+        "rank": 4
+      },
+      {
+        "feature": "agreement",
+        "coefficient": 0.9609898317854785,
+        "rank": 5
+      },
+      {
+        "feature": "recipient",
+        "coefficient": 0.7225321221273567,
+        "rank": 6
+      },
+      {
+        "feature": "contribution",
+        "coefficient": 0.648104666338977,
+        "rank": 7
+      },
+      {
+        "feature": "commercial contributor",
+        "coefficient": 0.6156783348168295,
+        "rank": 8
+      },
+      {
+        "feature": "the contribution",
+        "coefficient": 0.5531540275904464,
+        "rank": 9
+      },
+      {
+        "feature": "secondary",
+        "coefficient": 0.40722592966265186,
+        "rank": 10
+      },
+      {
+        "feature": "modified works",
+        "coefficient": 0.3891736743328459,
+        "rank": 11
+      },
+      {
+        "feature": "commercial",
+        "coefficient": 0.3857195044173385,
+        "rank": 12
+      },
+      {
+        "feature": "the agreement",
+        "coefficient": 0.37421828837418947,
+        "rank": 13
+      },
+      {
+        "feature": "the commercial",
+        "coefficient": 0.3694070008900978,
+        "rank": 14
+      },
+      {
+        "feature": "secondary license",
+        "coefficient": 0.332596857066722,
+        "rank": 15
+      },
+      {
+        "feature": "such",
+        "coefficient": 0.33104502186340357,
+        "rank": 16
+      },
+      {
+        "feature": "eclipse",
+        "coefficient": 0.3204094217994139,
+        "rank": 17
+      },
+      {
+        "feature": "agreement and",
+        "coefficient": 0.3182459106117367,
+        "rank": 18
+      },
+      {
+        "feature": "set forth",
+        "coefficient": 0.2932153882918061,
+        "rank": 19
+      },
+      {
+        "feature": "forth",
+        "coefficient": 0.2932153882918061,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "you",
+        "coefficient": -0.7701916707921679,
+        "rank": 1
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.46862423997972563,
+        "rank": 2
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.40712684217949785,
+        "rank": 3
+      },
+      {
+        "feature": "this license",
+        "coefficient": -0.39510187009806813,
+        "rank": 4
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.26598066557954236,
+        "rank": 5
+      },
+      {
+        "feature": "your",
+        "coefficient": -0.23832778579459332,
+        "rank": 6
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.2305551613230673,
+        "rank": 7
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.220124871218051,
+        "rank": 8
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.20764604338527204,
+        "rank": 9
+      },
+      {
+        "feature": "covered",
+        "coefficient": -0.1973400866817958,
+        "rank": 10
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.1761089940675609,
+        "rank": 11
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.17377724545780202,
+        "rank": 12
+      },
+      {
+        "feature": "free software",
+        "coefficient": -0.15934111402378526,
+        "rank": 13
+      },
+      {
+        "feature": "license",
+        "coefficient": -0.15910727086212698,
+        "rank": 14
+      },
+      {
+        "feature": "covered work",
+        "coefficient": -0.1500463157417805,
+        "rank": 15
+      },
+      {
+        "feature": "general public",
+        "coefficient": -0.14285363537134715,
+        "rank": 16
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.13996029241569585,
+        "rank": 17
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.1318177216775334,
+        "rank": 18
+      },
+      {
+        "feature": "that you",
+        "coefficient": -0.1279755806048293,
+        "rank": 19
+      },
+      {
+        "feature": "free",
+        "coefficient": -0.1279472746617639,
+        "rank": 20
+      }
+    ]
+  },
+  "EUPL-1.2": {
+    "spdx_id": "EUPL-1.2",
+    "top_positive": [
+      {
+        "feature": "licence",
+        "coefficient": 2.6240888163011817,
+        "rank": 1
+      },
+      {
+        "feature": "this licence",
+        "coefficient": 1.2619101343622303,
+        "rank": 2
+      },
+      {
+        "feature": "the licence",
+        "coefficient": 1.0662214913070998,
+        "rank": 3
+      },
+      {
+        "feature": "the work",
+        "coefficient": 1.0552778422419165,
+        "rank": 4
+      },
+      {
+        "feature": "work",
+        "coefficient": 0.7828036464284835,
+        "rank": 5
+      },
+      {
+        "feature": "the licensee",
+        "coefficient": 0.7432182262551115,
+        "rank": 6
+      },
+      {
+        "feature": "the licensor",
+        "coefficient": 0.6530443509127467,
+        "rank": 7
+      },
+      {
+        "feature": "licensor",
+        "coefficient": 0.6168862312925781,
+        "rank": 8
+      },
+      {
+        "feature": "licence the",
+        "coefficient": 0.428875466587221,
+        "rank": 9
+      },
+      {
+        "feature": "licensee",
+        "coefficient": 0.382071887365605,
+        "rank": 10
+      },
+      {
+        "feature": "eupl",
+        "coefficient": 0.3773036602771148,
+        "rank": 11
+      },
+      {
+        "feature": "european",
+        "coefficient": 0.36395017126318474,
+        "rank": 12
+      },
+      {
+        "feature": "copies thereof",
+        "coefficient": 0.35213652344048213,
+        "rank": 13
+      },
+      {
+        "feature": "work or",
+        "coefficient": 0.34845779733712556,
+        "rank": 14
+      },
+      {
+        "feature": "european union",
+        "coefficient": 0.3222595919350982,
+        "rank": 15
+      },
+      {
+        "feature": "original work",
+        "coefficient": 0.2873803519612178,
+        "rank": 16
+      },
+      {
+        "feature": "union",
+        "coefficient": 0.27891866459606396,
+        "rank": 17
+      },
+      {
+        "feature": "his",
+        "coefficient": 0.2626465917309506,
+        "rank": 18
+      },
+      {
+        "feature": "natural",
+        "coefficient": 0.25699977732231216,
+        "rank": 19
+      },
+      {
+        "feature": "of the",
+        "coefficient": 0.2543484403058282,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "license",
+        "coefficient": -0.5205739572759247,
+        "rank": 1
+      },
+      {
+        "feature": "you",
+        "coefficient": -0.4202482314930067,
+        "rank": 2
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.34860060495236406,
+        "rank": 3
+      },
+      {
+        "feature": "this license",
+        "coefficient": -0.30371994099820837,
+        "rank": 4
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.29143151069425843,
+        "rank": 5
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.2801526204229642,
+        "rank": 6
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.2539237300491423,
+        "rank": 7
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.2485878078195732,
+        "rank": 8
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.22335953971313513,
+        "rank": 9
+      },
+      {
+        "feature": "not",
+        "coefficient": -0.22058066603822593,
+        "rank": 10
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.20294410983570424,
+        "rank": 11
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.19367983764197383,
+        "rank": 12
+      },
+      {
+        "feature": "with",
+        "coefficient": -0.17554418490526638,
+        "rank": 13
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.17533913792303224,
+        "rank": 14
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.15980358156709606,
+        "rank": 15
+      },
+      {
+        "feature": "are",
+        "coefficient": -0.14760875839123255,
+        "rank": 16
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.14406610339426698,
+        "rank": 17
+      },
+      {
+        "feature": "covered",
+        "coefficient": -0.13814324577091244,
+        "rank": 18
+      },
+      {
+        "feature": "your",
+        "coefficient": -0.13797985753598907,
+        "rank": 19
+      },
+      {
+        "feature": "covered work",
+        "coefficient": -0.1349913704978202,
+        "rank": 20
+      }
+    ]
+  },
+  "GPL-2.0-only": {
+    "spdx_id": "GPL-2.0-only",
+    "top_positive": [
+      {
+        "feature": "the program",
+        "coefficient": 1.7700604576467756,
+        "rank": 1
+      },
+      {
+        "feature": "program",
+        "coefficient": 1.7581966434516543,
+        "rank": 2
+      },
+      {
+        "feature": "you",
+        "coefficient": 0.8767366992689853,
+        "rank": 3
+      },
+      {
+        "feature": "it",
+        "coefficient": 0.5034780833570764,
+        "rank": 4
+      },
+      {
+        "feature": "program or",
+        "coefficient": 0.4885413423522636,
+        "rank": 5
+      },
+      {
+        "feature": "free software",
+        "coefficient": 0.40527254276413355,
+        "rank": 6
+      },
+      {
+        "feature": "free",
+        "coefficient": 0.35336006655619767,
+        "rank": 7
+      },
+      {
+        "feature": "on",
+        "coefficient": 0.33025132648721184,
+        "rank": 8
+      },
+      {
+        "feature": "distribute",
+        "coefficient": 0.30840540786506304,
+        "rank": 9
+      },
+      {
+        "feature": "we",
+        "coefficient": 0.30748171636903265,
+        "rank": 10
+      },
+      {
+        "feature": "work based",
+        "coefficient": 0.28746008755410146,
+        "rank": 11
+      },
+      {
+        "feature": "based on",
+        "coefficient": 0.2857600617710549,
+        "rank": 12
+      },
+      {
+        "feature": "show",
+        "coefficient": 0.2844837440585485,
+        "rank": 13
+      },
+      {
+        "feature": "program is",
+        "coefficient": 0.27264434671290644,
+        "rank": 14
+      },
+      {
+        "feature": "these",
+        "coefficient": 0.26806141533025624,
+        "rank": 15
+      },
+      {
+        "feature": "distribution",
+        "coefficient": 0.25632742127776226,
+        "rank": 16
+      },
+      {
+        "feature": "if",
+        "coefficient": 0.253176104210003,
+        "rank": 17
+      },
+      {
+        "feature": "based",
+        "coefficient": 0.2504866435966112,
+        "rank": 18
+      },
+      {
+        "feature": "on the",
+        "coefficient": 0.24726554419148078,
+        "rank": 19
+      },
+      {
+        "feature": "that you",
+        "coefficient": 0.231145721479943,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "library",
+        "coefficient": -0.4757112488100953,
+        "rank": 1
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.3802920579947778,
+        "rank": 2
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.3363897998823716,
+        "rank": 3
+      },
+      {
+        "feature": "covered work",
+        "coefficient": -0.3325811713486107,
+        "rank": 4
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.29829540631205637,
+        "rank": 5
+      },
+      {
+        "feature": "covered",
+        "coefficient": -0.2006157159996459,
+        "rank": 6
+      },
+      {
+        "feature": "product",
+        "coefficient": -0.1996491959735578,
+        "rank": 7
+      },
+      {
+        "feature": "convey",
+        "coefficient": -0.18634918406732498,
+        "rank": 8
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.17845743283403487,
+        "rank": 9
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": -0.16140863648743742,
+        "rank": 10
+      },
+      {
+        "feature": "of the",
+        "coefficient": -0.15717924562412652,
+        "rank": 11
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.15255999227862702,
+        "rank": 12
+      },
+      {
+        "feature": "the corresponding",
+        "coefficient": -0.14421033152632,
+        "rank": 13
+      },
+      {
+        "feature": "conveying",
+        "coefficient": -0.14278658900302335,
+        "rank": 14
+      },
+      {
+        "feature": "this agreement",
+        "coefficient": -0.1353952257189813,
+        "rank": 15
+      },
+      {
+        "feature": "the covered",
+        "coefficient": -0.1337915169586593,
+        "rank": 16
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.13167881680001184,
+        "rank": 17
+      },
+      {
+        "feature": "the gnu",
+        "coefficient": -0.12976053687306183,
+        "rank": 18
+      },
+      {
+        "feature": "additional",
+        "coefficient": -0.12373117191953312,
+        "rank": 19
+      },
+      {
+        "feature": "means",
+        "coefficient": -0.1216107756294331,
+        "rank": 20
+      }
+    ]
+  },
+  "GPL-2.0-or-later": {
+    "spdx_id": "GPL-2.0-or-later",
+    "top_positive": [
+      {
+        "feature": "program",
+        "coefficient": 1.7782719014569208,
+        "rank": 1
+      },
+      {
+        "feature": "the program",
+        "coefficient": 1.4552768021364353,
+        "rank": 2
+      },
+      {
+        "feature": "you",
+        "coefficient": 0.7569182516489389,
+        "rank": 3
+      },
+      {
+        "feature": "free software",
+        "coefficient": 0.6424709583673976,
+        "rank": 4
+      },
+      {
+        "feature": "it",
+        "coefficient": 0.5909465811399731,
+        "rank": 5
+      },
+      {
+        "feature": "program is",
+        "coefficient": 0.49103188333772707,
+        "rank": 6
+      },
+      {
+        "feature": "free",
+        "coefficient": 0.4582039813920568,
+        "rank": 7
+      },
+      {
+        "feature": "program or",
+        "coefficient": 0.4285299476520891,
+        "rank": 8
+      },
+      {
+        "feature": "general public",
+        "coefficient": 0.3967289961929433,
+        "rank": 9
+      },
+      {
+        "feature": "public license",
+        "coefficient": 0.39296281170971886,
+        "rank": 10
+      },
+      {
+        "feature": "the free",
+        "coefficient": 0.3818620351992917,
+        "rank": 11
+      },
+      {
+        "feature": "software foundation",
+        "coefficient": 0.3752801078691767,
+        "rank": 12
+      },
+      {
+        "feature": "general",
+        "coefficient": 0.36419567109305956,
+        "rank": 13
+      },
+      {
+        "feature": "this program",
+        "coefficient": 0.36028180803508175,
+        "rank": 14
+      },
+      {
+        "feature": "foundation",
+        "coefficient": 0.3280409279998378,
+        "rank": 15
+      },
+      {
+        "feature": "gnu general",
+        "coefficient": 0.30842449839521874,
+        "rank": 16
+      },
+      {
+        "feature": "software",
+        "coefficient": 0.2969966729242265,
+        "rank": 17
+      },
+      {
+        "feature": "if",
+        "coefficient": 0.2916924913259762,
+        "rank": 18
+      },
+      {
+        "feature": "public",
+        "coefficient": 0.2732603106342161,
+        "rank": 19
+      },
+      {
+        "feature": "your",
+        "coefficient": 0.26538935178481265,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "library",
+        "coefficient": -0.46085175105260234,
+        "rank": 1
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.3847691402199198,
+        "rank": 2
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.341778541028149,
+        "rank": 3
+      },
+      {
+        "feature": "covered work",
+        "coefficient": -0.339414873881833,
+        "rank": 4
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.2966601703932671,
+        "rank": 5
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.28520300828753137,
+        "rank": 6
+      },
+      {
+        "feature": "covered",
+        "coefficient": -0.2251751801966323,
+        "rank": 7
+      },
+      {
+        "feature": "product",
+        "coefficient": -0.19825192834058142,
+        "rank": 8
+      },
+      {
+        "feature": "convey",
+        "coefficient": -0.19709297426086675,
+        "rank": 9
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": -0.18142401842565783,
+        "rank": 10
+      },
+      {
+        "feature": "the corresponding",
+        "coefficient": -0.154902680934516,
+        "rank": 11
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.1484823837487093,
+        "rank": 12
+      },
+      {
+        "feature": "corresponding",
+        "coefficient": -0.14728358517482845,
+        "rank": 13
+      },
+      {
+        "feature": "conveying",
+        "coefficient": -0.14632380807107093,
+        "rank": 14
+      },
+      {
+        "feature": "means",
+        "coefficient": -0.13633789081296363,
+        "rank": 15
+      },
+      {
+        "feature": "the covered",
+        "coefficient": -0.13499556785239336,
+        "rank": 16
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.1294398486965407,
+        "rank": 17
+      },
+      {
+        "feature": "additional",
+        "coefficient": -0.12503349493152685,
+        "rank": 18
+      },
+      {
+        "feature": "this agreement",
+        "coefficient": -0.12394704737122829,
+        "rank": 19
+      },
+      {
+        "feature": "user",
+        "coefficient": -0.12013867499622186,
+        "rank": 20
+      }
+    ]
+  },
+  "GPL-3.0-only": {
+    "spdx_id": "GPL-3.0-only",
+    "top_positive": [
+      {
+        "feature": "you",
+        "coefficient": 0.9446749102519323,
+        "rank": 1
+      },
+      {
+        "feature": "work",
+        "coefficient": 0.8805582971505997,
+        "rank": 2
+      },
+      {
+        "feature": "covered work",
+        "coefficient": 0.6990316604371845,
+        "rank": 3
+      },
+      {
+        "feature": "that",
+        "coefficient": 0.520178299330069,
+        "rank": 4
+      },
+      {
+        "feature": "convey",
+        "coefficient": 0.44078191386200805,
+        "rank": 5
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": 0.44042748014506355,
+        "rank": 6
+      },
+      {
+        "feature": "the work",
+        "coefficient": 0.4197146677256617,
+        "rank": 7
+      },
+      {
+        "feature": "the gpl",
+        "coefficient": 0.4112058281719311,
+        "rank": 8
+      },
+      {
+        "feature": "it",
+        "coefficient": 0.39482503630588756,
+        "rank": 9
+      },
+      {
+        "feature": "covered",
+        "coefficient": 0.37653832754248,
+        "rank": 10
+      },
+      {
+        "feature": "product",
+        "coefficient": 0.36910192530270064,
+        "rank": 11
+      },
+      {
+        "feature": "corresponding",
+        "coefficient": 0.3598230103566792,
+        "rank": 12
+      },
+      {
+        "feature": "the corresponding",
+        "coefficient": 0.3585763544964539,
+        "rank": 13
+      },
+      {
+        "feature": "object code",
+        "coefficient": 0.3260142122366626,
+        "rank": 14
+      },
+      {
+        "feature": "program",
+        "coefficient": 0.31671801757201,
+        "rank": 15
+      },
+      {
+        "feature": "conveying",
+        "coefficient": 0.29840147543270945,
+        "rank": 16
+      },
+      {
+        "feature": "this license",
+        "coefficient": 0.2959455190305273,
+        "rank": 17
+      },
+      {
+        "feature": "object",
+        "coefficient": 0.2936806346397433,
+        "rank": 18
+      },
+      {
+        "feature": "your",
+        "coefficient": 0.2757358615516697,
+        "rank": 19
+      },
+      {
+        "feature": "license",
+        "coefficient": 0.2751866907196852,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "library",
+        "coefficient": -0.4186779367440078,
+        "rank": 1
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.3689874226451122,
+        "rank": 2
+      },
+      {
+        "feature": "affero",
+        "coefficient": -0.31166025114919105,
+        "rank": 3
+      },
+      {
+        "feature": "affero general",
+        "coefficient": -0.20112852945438645,
+        "rank": 4
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.18013343487856842,
+        "rank": 5
+      },
+      {
+        "feature": "gnu affero",
+        "coefficient": -0.17349559903068534,
+        "rank": 6
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.17232600695988817,
+        "rank": 7
+      },
+      {
+        "feature": "derivative",
+        "coefficient": -0.14025573394014637,
+        "rank": 8
+      },
+      {
+        "feature": "combined",
+        "coefficient": -0.13677083563525763,
+        "rank": 9
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.13150388426416382,
+        "rank": 10
+      },
+      {
+        "feature": "application",
+        "coefficient": -0.131312509490248,
+        "rank": 11
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.12781331894628703,
+        "rank": 12
+      },
+      {
+        "feature": "licence",
+        "coefficient": -0.11569764050560673,
+        "rank": 13
+      },
+      {
+        "feature": "combined work",
+        "coefficient": -0.11348240104537151,
+        "rank": 14
+      },
+      {
+        "feature": "modified version",
+        "coefficient": -0.11208854924806455,
+        "rank": 15
+      },
+      {
+        "feature": "the combined",
+        "coefficient": -0.10980635640299517,
+        "rank": 16
+      },
+      {
+        "feature": "the affero",
+        "coefficient": -0.10917614186556523,
+        "rank": 17
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.1043054030377724,
+        "rank": 18
+      },
+      {
+        "feature": "package",
+        "coefficient": -0.10275190147408458,
+        "rank": 19
+      },
+      {
+        "feature": "lesser",
+        "coefficient": -0.09408682586545977,
+        "rank": 20
+      }
+    ]
+  },
+  "GPL-3.0-or-later": {
+    "spdx_id": "GPL-3.0-or-later",
+    "top_positive": [
+      {
+        "feature": "you",
+        "coefficient": 0.9292727002732181,
+        "rank": 1
+      },
+      {
+        "feature": "work",
+        "coefficient": 0.7912402601435653,
+        "rank": 2
+      },
+      {
+        "feature": "covered work",
+        "coefficient": 0.7627776643989919,
+        "rank": 3
+      },
+      {
+        "feature": "program",
+        "coefficient": 0.5141282077033744,
+        "rank": 4
+      },
+      {
+        "feature": "license",
+        "coefficient": 0.5107997659012902,
+        "rank": 5
+      },
+      {
+        "feature": "it",
+        "coefficient": 0.5103864604713364,
+        "rank": 6
+      },
+      {
+        "feature": "that",
+        "coefficient": 0.49454316492292405,
+        "rank": 7
+      },
+      {
+        "feature": "gnu general",
+        "coefficient": 0.43750455871143173,
+        "rank": 8
+      },
+      {
+        "feature": "convey",
+        "coefficient": 0.37625745001734967,
+        "rank": 9
+      },
+      {
+        "feature": "the gpl",
+        "coefficient": 0.3688657643995994,
+        "rank": 10
+      },
+      {
+        "feature": "covered",
+        "coefficient": 0.36251540232066926,
+        "rank": 11
+      },
+      {
+        "feature": "the work",
+        "coefficient": 0.3587370109143822,
+        "rank": 12
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": 0.3314470560296722,
+        "rank": 13
+      },
+      {
+        "feature": "your",
+        "coefficient": 0.30275102513685714,
+        "rank": 14
+      },
+      {
+        "feature": "this license",
+        "coefficient": 0.29922937035804387,
+        "rank": 15
+      },
+      {
+        "feature": "if",
+        "coefficient": 0.2940637792156808,
+        "rank": 16
+      },
+      {
+        "feature": "the corresponding",
+        "coefficient": 0.2822140403978439,
+        "rank": 17
+      },
+      {
+        "feature": "this program",
+        "coefficient": 0.26927165145842064,
+        "rank": 18
+      },
+      {
+        "feature": "the gnu",
+        "coefficient": 0.2646779800431868,
+        "rank": 19
+      },
+      {
+        "feature": "corresponding",
+        "coefficient": 0.26123503100403084,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "library",
+        "coefficient": -0.43882636026952543,
+        "rank": 1
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.3820425828768808,
+        "rank": 2
+      },
+      {
+        "feature": "affero",
+        "coefficient": -0.2893501742816656,
+        "rank": 3
+      },
+      {
+        "feature": "affero general",
+        "coefficient": -0.1827274275886558,
+        "rank": 4
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.18237584661674666,
+        "rank": 5
+      },
+      {
+        "feature": "gnu affero",
+        "coefficient": -0.15607174091540332,
+        "rank": 6
+      },
+      {
+        "feature": "combined",
+        "coefficient": -0.1470642743307406,
+        "rank": 7
+      },
+      {
+        "feature": "derivative",
+        "coefficient": -0.1386812139185848,
+        "rank": 8
+      },
+      {
+        "feature": "application",
+        "coefficient": -0.13809261804846434,
+        "rank": 9
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.1248488866136994,
+        "rank": 10
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.12220993464781892,
+        "rank": 11
+      },
+      {
+        "feature": "modified version",
+        "coefficient": -0.1202662431118408,
+        "rank": 12
+      },
+      {
+        "feature": "the combined",
+        "coefficient": -0.11548683144746975,
+        "rank": 13
+      },
+      {
+        "feature": "combined work",
+        "coefficient": -0.11544339083344542,
+        "rank": 14
+      },
+      {
+        "feature": "licence",
+        "coefficient": -0.10636374692511469,
+        "rank": 15
+      },
+      {
+        "feature": "the affero",
+        "coefficient": -0.10531510719785901,
+        "rank": 16
+      },
+      {
+        "feature": "package",
+        "coefficient": -0.09879856322498076,
+        "rank": 17
+      },
+      {
+        "feature": "lesser",
+        "coefficient": -0.09769069078356278,
+        "rank": 18
+      },
+      {
+        "feature": "the modified",
+        "coefficient": -0.09546029918998383,
+        "rank": 19
+      },
+      {
+        "feature": "lesser general",
+        "coefficient": -0.09216796336518158,
+        "rank": 20
+      }
+    ]
+  },
+  "ISC": {
+    "spdx_id": "ISC",
+    "top_positive": [
+      {
+        "feature": "isc",
+        "coefficient": 1.2735536684169066,
+        "rank": 1
+      },
+      {
+        "feature": "granted provided",
+        "coefficient": 0.6968135247590552,
+        "rank": 2
+      },
+      {
+        "feature": "without fee",
+        "coefficient": 0.6968135247590552,
+        "rank": 3
+      },
+      {
+        "feature": "fee is",
+        "coefficient": 0.6968135247590552,
+        "rank": 4
+      },
+      {
+        "feature": "distribute this",
+        "coefficient": 0.6806211828105834,
+        "rank": 5
+      },
+      {
+        "feature": "use copy",
+        "coefficient": 0.6757457534128399,
+        "rank": 6
+      },
+      {
+        "feature": "this software",
+        "coefficient": 0.6316610812583884,
+        "rank": 7
+      },
+      {
+        "feature": "notice appear",
+        "coefficient": 0.5544713299040852,
+        "rank": 8
+      },
+      {
+        "feature": "internet",
+        "coefficient": 0.5447316158797684,
+        "rank": 9
+      },
+      {
+        "feature": "action",
+        "coefficient": 0.5354080950503761,
+        "rank": 10
+      },
+      {
+        "feature": "or distribute",
+        "coefficient": 0.5273518582366367,
+        "rank": 11
+      },
+      {
+        "feature": "including all",
+        "coefficient": 0.5060299020730412,
+        "rank": 12
+      },
+      {
+        "feature": "warranties with",
+        "coefficient": 0.5060299020730412,
+        "rank": 13
+      },
+      {
+        "feature": "with regard",
+        "coefficient": 0.5048234798089277,
+        "rank": 14
+      },
+      {
+        "feature": "appear in",
+        "coefficient": 0.4811024716013493,
+        "rank": 15
+      },
+      {
+        "feature": "is hereby",
+        "coefficient": 0.48105130651421707,
+        "rank": 16
+      },
+      {
+        "feature": "hereby granted",
+        "coefficient": 0.48105130651421707,
+        "rank": 17
+      },
+      {
+        "feature": "all implied",
+        "coefficient": 0.4529148968050347,
+        "rank": 18
+      },
+      {
+        "feature": "permission notice",
+        "coefficient": 0.44999804562488127,
+        "rank": 19
+      },
+      {
+        "feature": "indirect or",
+        "coefficient": 0.4460013867013923,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "you",
+        "coefficient": -0.5358873524478691,
+        "rank": 1
+      },
+      {
+        "feature": "of the",
+        "coefficient": -0.45801622907628975,
+        "rank": 2
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.42462294213344864,
+        "rank": 3
+      },
+      {
+        "feature": "license",
+        "coefficient": -0.41392017959624333,
+        "rank": 4
+      },
+      {
+        "feature": "not",
+        "coefficient": -0.3099893895851808,
+        "rank": 5
+      },
+      {
+        "feature": "this license",
+        "coefficient": -0.2925559306969291,
+        "rank": 6
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.27846504187380366,
+        "rank": 7
+      },
+      {
+        "feature": "source",
+        "coefficient": -0.24812216976160062,
+        "rank": 8
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.24296834810220416,
+        "rank": 9
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.24058646433062994,
+        "rank": 10
+      },
+      {
+        "feature": "under",
+        "coefficient": -0.23619726687766734,
+        "rank": 11
+      },
+      {
+        "feature": "to the",
+        "coefficient": -0.22629544678735175,
+        "rank": 12
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.22353251100767624,
+        "rank": 13
+      },
+      {
+        "feature": "code",
+        "coefficient": -0.21418975550906127,
+        "rank": 14
+      },
+      {
+        "feature": "if",
+        "coefficient": -0.21247203366459208,
+        "rank": 15
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.20439792635460033,
+        "rank": 16
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.19854088299934952,
+        "rank": 17
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.19208504249776806,
+        "rank": 18
+      },
+      {
+        "feature": "are",
+        "coefficient": -0.19136990383429034,
+        "rank": 19
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.18899305467581098,
+        "rank": 20
+      }
+    ]
+  },
+  "LGPL-2.1-only": {
+    "spdx_id": "LGPL-2.1-only",
+    "top_positive": [
+      {
+        "feature": "library",
+        "coefficient": 2.404640502168359,
+        "rank": 1
+      },
+      {
+        "feature": "the library",
+        "coefficient": 2.069901336937947,
+        "rank": 2
+      },
+      {
+        "feature": "library or",
+        "coefficient": 0.4939327973025196,
+        "rank": 3
+      },
+      {
+        "feature": "the ordinary",
+        "coefficient": 0.4704568380253995,
+        "rank": 4
+      },
+      {
+        "feature": "ordinary",
+        "coefficient": 0.3682398216946382,
+        "rank": 5
+      },
+      {
+        "feature": "the lesser",
+        "coefficient": 0.35112871644627697,
+        "rank": 6
+      },
+      {
+        "feature": "we",
+        "coefficient": 0.32113837744559376,
+        "rank": 7
+      },
+      {
+        "feature": "it",
+        "coefficient": 0.30352840336506826,
+        "rank": 8
+      },
+      {
+        "feature": "uses the",
+        "coefficient": 0.2993414808078891,
+        "rank": 9
+      },
+      {
+        "feature": "library and",
+        "coefficient": 0.299098652910895,
+        "rank": 10
+      },
+      {
+        "feature": "you",
+        "coefficient": 0.2826351710939219,
+        "rank": 11
+      },
+      {
+        "feature": "that",
+        "coefficient": 0.28251388584622683,
+        "rank": 12
+      },
+      {
+        "feature": "that uses",
+        "coefficient": 0.2818018338990029,
+        "rank": 13
+      },
+      {
+        "feature": "library the",
+        "coefficient": 0.27516711885605977,
+        "rank": 14
+      },
+      {
+        "feature": "ordinary general",
+        "coefficient": 0.25799885808780343,
+        "rank": 15
+      },
+      {
+        "feature": "uses",
+        "coefficient": 0.25624584578484744,
+        "rank": 16
+      },
+      {
+        "feature": "library to",
+        "coefficient": 0.2553504247219911,
+        "rank": 17
+      },
+      {
+        "feature": "these",
+        "coefficient": 0.25133621495055974,
+        "rank": 18
+      },
+      {
+        "feature": "library in",
+        "coefficient": 0.2226413129168901,
+        "rank": 19
+      },
+      {
+        "feature": "general public",
+        "coefficient": 0.22109121289726208,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "the program",
+        "coefficient": -0.39272699419088075,
+        "rank": 1
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.2289249293100326,
+        "rank": 2
+      },
+      {
+        "feature": "covered work",
+        "coefficient": -0.20586087046636517,
+        "rank": 3
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": -0.205551301406635,
+        "rank": 4
+      },
+      {
+        "feature": "the gnu",
+        "coefficient": -0.2037899039702889,
+        "rank": 5
+      },
+      {
+        "feature": "corresponding",
+        "coefficient": -0.1791723813412862,
+        "rank": 6
+      },
+      {
+        "feature": "combined work",
+        "coefficient": -0.17707018368800637,
+        "rank": 7
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.17127122819016202,
+        "rank": 8
+      },
+      {
+        "feature": "convey",
+        "coefficient": -0.16089187522990928,
+        "rank": 9
+      },
+      {
+        "feature": "gnu gpl",
+        "coefficient": -0.157507211996399,
+        "rank": 10
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.1437603786150483,
+        "rank": 11
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.1418159788167668,
+        "rank": 12
+      },
+      {
+        "feature": "the corresponding",
+        "coefficient": -0.1399648259063551,
+        "rank": 13
+      },
+      {
+        "feature": "covered",
+        "coefficient": -0.1393291723205084,
+        "rank": 14
+      },
+      {
+        "feature": "combined",
+        "coefficient": -0.13672040169817337,
+        "rank": 15
+      },
+      {
+        "feature": "source",
+        "coefficient": -0.1271473300272664,
+        "rank": 16
+      },
+      {
+        "feature": "the combined",
+        "coefficient": -0.12185943664828854,
+        "rank": 17
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.12107912322718804,
+        "rank": 18
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.12102064951708617,
+        "rank": 19
+      },
+      {
+        "feature": "product",
+        "coefficient": -0.12046249262575877,
+        "rank": 20
+      }
+    ]
+  },
+  "LGPL-2.1-or-later": {
+    "spdx_id": "LGPL-2.1-or-later",
+    "top_positive": [
+      {
+        "feature": "library",
+        "coefficient": 2.4043520077430123,
+        "rank": 1
+      },
+      {
+        "feature": "the library",
+        "coefficient": 1.885364725019763,
+        "rank": 2
+      },
+      {
+        "feature": "the ordinary",
+        "coefficient": 0.4143793499946223,
+        "rank": 3
+      },
+      {
+        "feature": "lesser",
+        "coefficient": 0.38523084476220004,
+        "rank": 4
+      },
+      {
+        "feature": "library or",
+        "coefficient": 0.38336275407075465,
+        "rank": 5
+      },
+      {
+        "feature": "it",
+        "coefficient": 0.3747993160485552,
+        "rank": 6
+      },
+      {
+        "feature": "general public",
+        "coefficient": 0.3527804053552938,
+        "rank": 7
+      },
+      {
+        "feature": "the lesser",
+        "coefficient": 0.3487850391344391,
+        "rank": 8
+      },
+      {
+        "feature": "public license",
+        "coefficient": 0.346494767233761,
+        "rank": 9
+      },
+      {
+        "feature": "lesser general",
+        "coefficient": 0.32900019738086117,
+        "rank": 10
+      },
+      {
+        "feature": "free",
+        "coefficient": 0.32678473987970597,
+        "rank": 11
+      },
+      {
+        "feature": "general",
+        "coefficient": 0.3244823146509788,
+        "rank": 12
+      },
+      {
+        "feature": "ordinary",
+        "coefficient": 0.32306830668955616,
+        "rank": 13
+      },
+      {
+        "feature": "we",
+        "coefficient": 0.3124094445515109,
+        "rank": 14
+      },
+      {
+        "feature": "free software",
+        "coefficient": 0.29904392631652504,
+        "rank": 15
+      },
+      {
+        "feature": "you",
+        "coefficient": 0.28303161269564386,
+        "rank": 16
+      },
+      {
+        "feature": "library and",
+        "coefficient": 0.27975564060979546,
+        "rank": 17
+      },
+      {
+        "feature": "library is",
+        "coefficient": 0.2771160642298775,
+        "rank": 18
+      },
+      {
+        "feature": "this library",
+        "coefficient": 0.2624061607168598,
+        "rank": 19
+      },
+      {
+        "feature": "library the",
+        "coefficient": 0.2600182183200396,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "the program",
+        "coefficient": -0.4228286413319431,
+        "rank": 1
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.31705796578158707,
+        "rank": 2
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": -0.2158000717328457,
+        "rank": 3
+      },
+      {
+        "feature": "covered work",
+        "coefficient": -0.2117692374567822,
+        "rank": 4
+      },
+      {
+        "feature": "combined work",
+        "coefficient": -0.20044847918312045,
+        "rank": 5
+      },
+      {
+        "feature": "corresponding",
+        "coefficient": -0.1971239311440125,
+        "rank": 6
+      },
+      {
+        "feature": "gnu gpl",
+        "coefficient": -0.174839717319553,
+        "rank": 7
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.16922892639516196,
+        "rank": 8
+      },
+      {
+        "feature": "convey",
+        "coefficient": -0.16740065093730985,
+        "rank": 9
+      },
+      {
+        "feature": "source",
+        "coefficient": -0.16377145985962963,
+        "rank": 10
+      },
+      {
+        "feature": "covered",
+        "coefficient": -0.15974858347967505,
+        "rank": 11
+      },
+      {
+        "feature": "combined",
+        "coefficient": -0.1554737297414463,
+        "rank": 12
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.14768035384818512,
+        "rank": 13
+      },
+      {
+        "feature": "the corresponding",
+        "coefficient": -0.14557801986376884,
+        "rank": 14
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.14522151513586182,
+        "rank": 15
+      },
+      {
+        "feature": "the combined",
+        "coefficient": -0.13293173202043523,
+        "rank": 16
+      },
+      {
+        "feature": "gpl",
+        "coefficient": -0.12849269790734114,
+        "rank": 17
+      },
+      {
+        "feature": "product",
+        "coefficient": -0.12116603798820412,
+        "rank": 18
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.12072673551512836,
+        "rank": 19
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.11817288914838393,
+        "rank": 20
+      }
+    ]
+  },
+  "LGPL-3.0-only": {
+    "spdx_id": "LGPL-3.0-only",
+    "top_positive": [
+      {
+        "feature": "combined",
+        "coefficient": 1.0195304884558782,
+        "rank": 1
+      },
+      {
+        "feature": "combined work",
+        "coefficient": 0.9463979366146307,
+        "rank": 2
+      },
+      {
+        "feature": "the combined",
+        "coefficient": 0.7505431127533657,
+        "rank": 3
+      },
+      {
+        "feature": "the library",
+        "coefficient": 0.6920780653798002,
+        "rank": 4
+      },
+      {
+        "feature": "work",
+        "coefficient": 0.6580730509880593,
+        "rank": 5
+      },
+      {
+        "feature": "gnu gpl",
+        "coefficient": 0.6481752287617074,
+        "rank": 6
+      },
+      {
+        "feature": "the gnu",
+        "coefficient": 0.6431646658247913,
+        "rank": 7
+      },
+      {
+        "feature": "application",
+        "coefficient": 0.6403676299494891,
+        "rank": 8
+      },
+      {
+        "feature": "gnu",
+        "coefficient": 0.6399071094639085,
+        "rank": 9
+      },
+      {
+        "feature": "library",
+        "coefficient": 0.6383637143057037,
+        "rank": 10
+      },
+      {
+        "feature": "of the",
+        "coefficient": 0.5641137178746763,
+        "rank": 11
+      },
+      {
+        "feature": "gpl",
+        "coefficient": 0.5267679616854775,
+        "rank": 12
+      },
+      {
+        "feature": "version",
+        "coefficient": 0.48365298773558074,
+        "rank": 13
+      },
+      {
+        "feature": "corresponding",
+        "coefficient": 0.44248839289734876,
+        "rank": 14
+      },
+      {
+        "feature": "an application",
+        "coefficient": 0.4366779578865341,
+        "rank": 15
+      },
+      {
+        "feature": "linked version",
+        "coefficient": 0.388762399144264,
+        "rank": 16
+      },
+      {
+        "feature": "the linked",
+        "coefficient": 0.388762399144264,
+        "rank": 17
+      },
+      {
+        "feature": "covered work",
+        "coefficient": 0.38696318335687446,
+        "rank": 18
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": 0.371425805207422,
+        "rank": 19
+      },
+      {
+        "feature": "convey",
+        "coefficient": 0.3673046346429505,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "software",
+        "coefficient": -0.3130145743651314,
+        "rank": 1
+      },
+      {
+        "feature": "this library",
+        "coefficient": -0.21725850707838815,
+        "rank": 2
+      },
+      {
+        "feature": "covered software",
+        "coefficient": -0.16263960967365437,
+        "rank": 3
+      },
+      {
+        "feature": "derivative",
+        "coefficient": -0.15652023772968987,
+        "rank": 4
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.13920972329941322,
+        "rank": 5
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.13900997498733125,
+        "rank": 6
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.13259391780460594,
+        "rank": 7
+      },
+      {
+        "feature": "free",
+        "coefficient": -0.12192989166299495,
+        "rank": 8
+      },
+      {
+        "feature": "distribution",
+        "coefficient": -0.11999216265803779,
+        "rank": 9
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.11823955156609348,
+        "rank": 10
+      },
+      {
+        "feature": "affero",
+        "coefficient": -0.11809201845140588,
+        "rank": 11
+      },
+      {
+        "feature": "without",
+        "coefficient": -0.11362386361099368,
+        "rank": 12
+      },
+      {
+        "feature": "package",
+        "coefficient": -0.11311470896808556,
+        "rank": 13
+      },
+      {
+        "feature": "licence",
+        "coefficient": -0.11269503951077206,
+        "rank": 14
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.11226014929360541,
+        "rank": 15
+      },
+      {
+        "feature": "distribute",
+        "coefficient": -0.10547604114447408,
+        "rank": 16
+      },
+      {
+        "feature": "distributed",
+        "coefficient": -0.10539162806140394,
+        "rank": 17
+      },
+      {
+        "feature": "library or",
+        "coefficient": -0.10327146126365958,
+        "rank": 18
+      },
+      {
+        "feature": "the license",
+        "coefficient": -0.10107255977771976,
+        "rank": 19
+      },
+      {
+        "feature": "warranty",
+        "coefficient": -0.10066726763782971,
+        "rank": 20
+      }
+    ]
+  },
+  "LGPL-3.0-or-later": {
+    "spdx_id": "LGPL-3.0-or-later",
+    "top_positive": [
+      {
+        "feature": "library",
+        "coefficient": 1.1677086894934472,
+        "rank": 1
+      },
+      {
+        "feature": "combined",
+        "coefficient": 0.999243753032205,
+        "rank": 2
+      },
+      {
+        "feature": "the gnu",
+        "coefficient": 0.9038482000980423,
+        "rank": 3
+      },
+      {
+        "feature": "combined work",
+        "coefficient": 0.8732186247013126,
+        "rank": 4
+      },
+      {
+        "feature": "gnu",
+        "coefficient": 0.867003003717027,
+        "rank": 5
+      },
+      {
+        "feature": "the library",
+        "coefficient": 0.7535197383910205,
+        "rank": 6
+      },
+      {
+        "feature": "the combined",
+        "coefficient": 0.7437435802963366,
+        "rank": 7
+      },
+      {
+        "feature": "gnu gpl",
+        "coefficient": 0.6988960767900467,
+        "rank": 8
+      },
+      {
+        "feature": "gnu lesser",
+        "coefficient": 0.6744253621197094,
+        "rank": 9
+      },
+      {
+        "feature": "version",
+        "coefficient": 0.6571882821498284,
+        "rank": 10
+      },
+      {
+        "feature": "lesser general",
+        "coefficient": 0.6292701543839957,
+        "rank": 11
+      },
+      {
+        "feature": "application",
+        "coefficient": 0.6240007961018856,
+        "rank": 12
+      },
+      {
+        "feature": "lesser",
+        "coefficient": 0.6153595779268236,
+        "rank": 13
+      },
+      {
+        "feature": "of the",
+        "coefficient": 0.5943374083328425,
+        "rank": 14
+      },
+      {
+        "feature": "gpl",
+        "coefficient": 0.47561984068634816,
+        "rank": 15
+      },
+      {
+        "feature": "linked version",
+        "coefficient": 0.4365234321585668,
+        "rank": 16
+      },
+      {
+        "feature": "the linked",
+        "coefficient": 0.4365234321585668,
+        "rank": 17
+      },
+      {
+        "feature": "public license",
+        "coefficient": 0.39884281362113816,
+        "rank": 18
+      },
+      {
+        "feature": "general public",
+        "coefficient": 0.3948387370360602,
+        "rank": 19
+      },
+      {
+        "feature": "an application",
+        "coefficient": 0.3880951922865661,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "program",
+        "coefficient": -0.44854328338687177,
+        "rank": 1
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.3176717897116994,
+        "rank": 2
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.3121139343100447,
+        "rank": 3
+      },
+      {
+        "feature": "software",
+        "coefficient": -0.2255180264153172,
+        "rank": 4
+      },
+      {
+        "feature": "you",
+        "coefficient": -0.21414195685540366,
+        "rank": 5
+      },
+      {
+        "feature": "rights",
+        "coefficient": -0.2058410502234213,
+        "rank": 6
+      },
+      {
+        "feature": "all",
+        "coefficient": -0.1896077301315525,
+        "rank": 7
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.18559625074775665,
+        "rank": 8
+      },
+      {
+        "feature": "we",
+        "coefficient": -0.1800439735119352,
+        "rank": 9
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.16702335007819236,
+        "rank": 10
+      },
+      {
+        "feature": "distribute",
+        "coefficient": -0.14455771147180996,
+        "rank": 11
+      },
+      {
+        "feature": "other",
+        "coefficient": -0.14337457485667293,
+        "rank": 12
+      },
+      {
+        "feature": "patent",
+        "coefficient": -0.14113936868044144,
+        "rank": 13
+      },
+      {
+        "feature": "must",
+        "coefficient": -0.13785936256544273,
+        "rank": 14
+      },
+      {
+        "feature": "derivative",
+        "coefficient": -0.13767826537431757,
+        "rank": 15
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.13649442238401482,
+        "rank": 16
+      },
+      {
+        "feature": "distribution",
+        "coefficient": -0.12922343287254445,
+        "rank": 17
+      },
+      {
+        "feature": "freedom",
+        "coefficient": -0.12829225408444422,
+        "rank": 18
+      },
+      {
+        "feature": "product",
+        "coefficient": -0.12786581370108696,
+        "rank": 19
+      },
+      {
+        "feature": "so",
+        "coefficient": -0.12354201394219408,
+        "rank": 20
+      }
+    ]
+  },
+  "MIT": {
+    "spdx_id": "MIT",
+    "top_positive": [
+      {
+        "feature": "the software",
+        "coefficient": 1.3836655273561818,
+        "rank": 1
+      },
+      {
+        "feature": "deal in",
+        "coefficient": 0.7055787699560947,
+        "rank": 2
+      },
+      {
+        "feature": "person obtaining",
+        "coefficient": 0.7055787699560947,
+        "rank": 3
+      },
+      {
+        "feature": "deal",
+        "coefficient": 0.7055787699560947,
+        "rank": 4
+      },
+      {
+        "feature": "to deal",
+        "coefficient": 0.7055787699560947,
+        "rank": 5
+      },
+      {
+        "feature": "restriction including",
+        "coefficient": 0.7055787699560947,
+        "rank": 6
+      },
+      {
+        "feature": "documentation files",
+        "coefficient": 0.7055787699560947,
+        "rank": 7
+      },
+      {
+        "feature": "software",
+        "coefficient": 0.6922288604729455,
+        "rank": 8
+      },
+      {
+        "feature": "persons to",
+        "coefficient": 0.6145670950293348,
+        "rank": 9
+      },
+      {
+        "feature": "without restriction",
+        "coefficient": 0.5920923392033146,
+        "rank": 10
+      },
+      {
+        "feature": "limitation the",
+        "coefficient": 0.5762970107460114,
+        "rank": 11
+      },
+      {
+        "feature": "files the",
+        "coefficient": 0.557083009653448,
+        "rank": 12
+      },
+      {
+        "feature": "associated documentation",
+        "coefficient": 0.5208867135972782,
+        "rank": 13
+      },
+      {
+        "feature": "obtaining copy",
+        "coefficient": 0.5113347661891229,
+        "rank": 14
+      },
+      {
+        "feature": "granted free",
+        "coefficient": 0.5113347661891229,
+        "rank": 15
+      },
+      {
+        "feature": "and associated",
+        "coefficient": 0.4987622737477717,
+        "rank": 16
+      },
+      {
+        "feature": "software without",
+        "coefficient": 0.4767257520433028,
+        "rank": 17
+      },
+      {
+        "feature": "sublicense and",
+        "coefficient": 0.4502675661066082,
+        "rank": 18
+      },
+      {
+        "feature": "furnished",
+        "coefficient": 0.44052882256382436,
+        "rank": 19
+      },
+      {
+        "feature": "is furnished",
+        "coefficient": 0.44052882256382436,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "you",
+        "coefficient": -0.4710874665996831,
+        "rank": 1
+      },
+      {
+        "feature": "license",
+        "coefficient": -0.39965126293330705,
+        "rank": 2
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.3669826291682206,
+        "rank": 3
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.3562967959537576,
+        "rank": 4
+      },
+      {
+        "feature": "by",
+        "coefficient": -0.31133703364596704,
+        "rank": 5
+      },
+      {
+        "feature": "this license",
+        "coefficient": -0.27516412367927134,
+        "rank": 6
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.2502536199027194,
+        "rank": 7
+      },
+      {
+        "feature": "source",
+        "coefficient": -0.22808969885136032,
+        "rank": 8
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.21293860650487595,
+        "rank": 9
+      },
+      {
+        "feature": "under",
+        "coefficient": -0.2111306311697969,
+        "rank": 10
+      },
+      {
+        "feature": "code",
+        "coefficient": -0.2037082115227146,
+        "rank": 11
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.2018310269332918,
+        "rank": 12
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.20086110383056258,
+        "rank": 13
+      },
+      {
+        "feature": "derivative",
+        "coefficient": -0.19674444086311346,
+        "rank": 14
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.19102121834587774,
+        "rank": 15
+      },
+      {
+        "feature": "if",
+        "coefficient": -0.1824392741502609,
+        "rank": 16
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.18151428615530915,
+        "rank": 17
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.17532852639669813,
+        "rank": 18
+      },
+      {
+        "feature": "are",
+        "coefficient": -0.17397207027748535,
+        "rank": 19
+      },
+      {
+        "feature": "works",
+        "coefficient": -0.16264954425553757,
+        "rank": 20
+      }
+    ]
+  },
+  "MPL-2.0": {
+    "spdx_id": "MPL-2.0",
+    "top_positive": [
+      {
+        "feature": "covered software",
+        "coefficient": 2.3306389626407897,
+        "rank": 1
+      },
+      {
+        "feature": "contributor",
+        "coefficient": 1.0806843217226976,
+        "rank": 2
+      },
+      {
+        "feature": "covered",
+        "coefficient": 0.7870781147957646,
+        "rank": 3
+      },
+      {
+        "feature": "code form",
+        "coefficient": 0.7024784382095726,
+        "rank": 4
+      },
+      {
+        "feature": "secondary",
+        "coefficient": 0.6778010437483033,
+        "rank": 5
+      },
+      {
+        "feature": "license",
+        "coefficient": 0.67669207838244,
+        "rank": 6
+      },
+      {
+        "feature": "form",
+        "coefficient": 0.5375704781543204,
+        "rank": 7
+      },
+      {
+        "feature": "the covered",
+        "coefficient": 0.528480791877228,
+        "rank": 8
+      },
+      {
+        "feature": "its contributions",
+        "coefficient": 0.5208929926573566,
+        "rank": 9
+      },
+      {
+        "feature": "with secondary",
+        "coefficient": 0.48669935127656955,
+        "rank": 10
+      },
+      {
+        "feature": "under",
+        "coefficient": 0.4684567958115787,
+        "rank": 11
+      },
+      {
+        "feature": "means",
+        "coefficient": 0.45198421690024554,
+        "rank": 12
+      },
+      {
+        "feature": "secondary licenses",
+        "coefficient": 0.4470107065165154,
+        "rank": 13
+      },
+      {
+        "feature": "contributions",
+        "coefficient": 0.4261680464249602,
+        "rank": 14
+      },
+      {
+        "feature": "such",
+        "coefficient": 0.4196880058819744,
+        "rank": 15
+      },
+      {
+        "feature": "secondary license",
+        "coefficient": 0.39805589063584895,
+        "rank": 16
+      },
+      {
+        "feature": "such contributor",
+        "coefficient": 0.3820901901803862,
+        "rank": 17
+      },
+      {
+        "feature": "larger work",
+        "coefficient": 0.37352122509396635,
+        "rank": 18
+      },
+      {
+        "feature": "licenses",
+        "coefficient": 0.3682138136562673,
+        "rank": 19
+      },
+      {
+        "feature": "this license",
+        "coefficient": 0.36145488235082734,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "program",
+        "coefficient": -0.4765359427940412,
+        "rank": 1
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.39367280566222285,
+        "rank": 2
+      },
+      {
+        "feature": "initial developer",
+        "coefficient": -0.3274965336507282,
+        "rank": 3
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.30231576036859154,
+        "rank": 4
+      },
+      {
+        "feature": "original software",
+        "coefficient": -0.29424778758389875,
+        "rank": 5
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.293927189207928,
+        "rank": 6
+      },
+      {
+        "feature": "developer",
+        "coefficient": -0.253538569404639,
+        "rank": 7
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.23321981385332813,
+        "rank": 8
+      },
+      {
+        "feature": "covered work",
+        "coefficient": -0.19911471803348074,
+        "rank": 9
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.19664537802399717,
+        "rank": 10
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.1937504129789434,
+        "rank": 11
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.19208890373313578,
+        "rank": 12
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.16166233536212377,
+        "rank": 13
+      },
+      {
+        "feature": "corresponding source",
+        "coefficient": -0.15876510220246415,
+        "rank": 14
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.15723855241849086,
+        "rank": 15
+      },
+      {
+        "feature": "works",
+        "coefficient": -0.15700492379531172,
+        "rank": 16
+      },
+      {
+        "feature": "corresponding",
+        "coefficient": -0.15587064653553692,
+        "rank": 17
+      },
+      {
+        "feature": "free software",
+        "coefficient": -0.14645177227773937,
+        "rank": 18
+      },
+      {
+        "feature": "original",
+        "coefficient": -0.14482083781803567,
+        "rank": 19
+      },
+      {
+        "feature": "derivative",
+        "coefficient": -0.14450210187955623,
+        "rank": 20
+      }
+    ]
+  },
+  "ODbL-1.0": {
+    "spdx_id": "ODbL-1.0",
+    "top_positive": [
+      {
+        "feature": "database",
+        "coefficient": 3.282062302245597,
+        "rank": 1
+      },
+      {
+        "feature": "the database",
+        "coefficient": 1.5159862254572147,
+        "rank": 2
+      },
+      {
+        "feature": "derivative database",
+        "coefficient": 0.7321882797260024,
+        "rank": 3
+      },
+      {
+        "feature": "database or",
+        "coefficient": 0.5457448968632036,
+        "rank": 4
+      },
+      {
+        "feature": "contents",
+        "coefficient": 0.47500756421716256,
+        "rank": 5
+      },
+      {
+        "feature": "rights",
+        "coefficient": 0.4437853447970843,
+        "rank": 6
+      },
+      {
+        "feature": "this database",
+        "coefficient": 0.43520463883512084,
+        "rank": 7
+      },
+      {
+        "feature": "the contents",
+        "coefficient": 0.4148887075310681,
+        "rank": 8
+      },
+      {
+        "feature": "substantial part",
+        "coefficient": 0.36708811843892464,
+        "rank": 9
+      },
+      {
+        "feature": "databases",
+        "coefficient": 0.3352201378846977,
+        "rank": 10
+      },
+      {
+        "feature": "derivative",
+        "coefficient": 0.29864367312748136,
+        "rank": 11
+      },
+      {
+        "feature": "re",
+        "coefficient": 0.2846815374608312,
+        "rank": 12
+      },
+      {
+        "feature": "licensor",
+        "coefficient": 0.2737143446101672,
+        "rank": 13
+      },
+      {
+        "feature": "the licensor",
+        "coefficient": 0.2645216058622771,
+        "rank": 14
+      },
+      {
+        "feature": "database and",
+        "coefficient": 0.2641249161072897,
+        "rank": 15
+      },
+      {
+        "feature": "substantial",
+        "coefficient": 0.250997421768557,
+        "rank": 16
+      },
+      {
+        "feature": "extraction",
+        "coefficient": 0.24251557279023866,
+        "rank": 17
+      },
+      {
+        "feature": "re utilisation",
+        "coefficient": 0.2369120896761042,
+        "rank": 18
+      },
+      {
+        "feature": "utilisation",
+        "coefficient": 0.2369120896761042,
+        "rank": 19
+      },
+      {
+        "feature": "or substantial",
+        "coefficient": 0.23266212826006416,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "software",
+        "coefficient": -0.39299170588400556,
+        "rank": 1
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.3688947305848661,
+        "rank": 2
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.30210600587646047,
+        "rank": 3
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.2432874024772681,
+        "rank": 4
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.24238555425340713,
+        "rank": 5
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.23065053499163382,
+        "rank": 6
+      },
+      {
+        "feature": "source",
+        "coefficient": -0.22677782132857494,
+        "rank": 7
+      },
+      {
+        "feature": "code",
+        "coefficient": -0.20400428699130838,
+        "rank": 8
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.1962811891183347,
+        "rank": 9
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.19500868723689177,
+        "rank": 10
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.1941435037475502,
+        "rank": 11
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.1865249905295775,
+        "rank": 12
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.179088989437688,
+        "rank": 13
+      },
+      {
+        "feature": "you",
+        "coefficient": -0.17690536711430813,
+        "rank": 14
+      },
+      {
+        "feature": "this software",
+        "coefficient": -0.17465392900341906,
+        "rank": 15
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.16849550357782184,
+        "rank": 16
+      },
+      {
+        "feature": "general public",
+        "coefficient": -0.14434458606065206,
+        "rank": 17
+      },
+      {
+        "feature": "public license",
+        "coefficient": -0.1397136870335656,
+        "rank": 18
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.13678569810135557,
+        "rank": 19
+      },
+      {
+        "feature": "general",
+        "coefficient": -0.13609209097355027,
+        "rank": 20
+      }
+    ]
+  },
+  "OpenSSL": {
+    "spdx_id": "OpenSSL",
+    "top_positive": [
+      {
+        "feature": "openssl",
+        "coefficient": 1.9617342856062085,
+        "rank": 1
+      },
+      {
+        "feature": "the openssl",
+        "coefficient": 1.1442104349793967,
+        "rank": 2
+      },
+      {
+        "feature": "email",
+        "coefficient": 1.0391130675479505,
+        "rank": 3
+      },
+      {
+        "feature": "project",
+        "coefficient": 0.8533566750271557,
+        "rank": 4
+      },
+      {
+        "feature": "openssl project",
+        "coefficient": 0.8533566750271557,
+        "rank": 5
+      },
+      {
+        "feature": "eric",
+        "coefficient": 0.812408682264208,
+        "rank": 6
+      },
+      {
+        "feature": "young",
+        "coefficient": 0.812408682264208,
+        "rank": 7
+      },
+      {
+        "feature": "eric young",
+        "coefficient": 0.812408682264208,
+        "rank": 8
+      },
+      {
+        "feature": "this product",
+        "coefficient": 0.7452463500196895,
+        "rank": 9
+      },
+      {
+        "feature": "product includes",
+        "coefficient": 0.7452463500196895,
+        "rank": 10
+      },
+      {
+        "feature": "toolkit",
+        "coefficient": 0.5952459643304351,
+        "rank": 11
+      },
+      {
+        "feature": "openssl toolkit",
+        "coefficient": 0.5131316462486168,
+        "rank": 12
+      },
+      {
+        "feature": "includes software",
+        "coefficient": 0.508415356096943,
+        "rank": 13
+      },
+      {
+        "feature": "ssl",
+        "coefficient": 0.4940137784744262,
+        "rank": 14
+      },
+      {
+        "feature": "software written",
+        "coefficient": 0.47194464652523943,
+        "rank": 15
+      },
+      {
+        "feature": "by eric",
+        "coefficient": 0.47194464652523943,
+        "rank": 16
+      },
+      {
+        "feature": "written",
+        "coefficient": 0.46760016587170294,
+        "rank": 17
+      },
+      {
+        "feature": "young email",
+        "coefficient": 0.463132021646483,
+        "rank": 18
+      },
+      {
+        "feature": "cryptographic",
+        "coefficient": 0.44800859030444373,
+        "rank": 19
+      },
+      {
+        "feature": "written by",
+        "coefficient": 0.42342286802694024,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "you",
+        "coefficient": -0.4197546820185841,
+        "rank": 1
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.3895113926377069,
+        "rank": 2
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.27525825479471355,
+        "rank": 3
+      },
+      {
+        "feature": "this license",
+        "coefficient": -0.25842795049654554,
+        "rank": 4
+      },
+      {
+        "feature": "license",
+        "coefficient": -0.22407675402957378,
+        "rank": 5
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.2059139661143354,
+        "rank": 6
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.20426927238898307,
+        "rank": 7
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.1984204213476717,
+        "rank": 8
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.18827723564765467,
+        "rank": 9
+      },
+      {
+        "feature": "of the",
+        "coefficient": -0.17839368648526335,
+        "rank": 10
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.1771195365264581,
+        "rank": 11
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.148593962549509,
+        "rank": 12
+      },
+      {
+        "feature": "under",
+        "coefficient": -0.14809302365170346,
+        "rank": 13
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.14519467930335977,
+        "rank": 14
+      },
+      {
+        "feature": "your",
+        "coefficient": -0.14002598634846541,
+        "rank": 15
+      },
+      {
+        "feature": "copy",
+        "coefficient": -0.13863793210353223,
+        "rank": 16
+      },
+      {
+        "feature": "general public",
+        "coefficient": -0.12462580283134363,
+        "rank": 17
+      },
+      {
+        "feature": "general",
+        "coefficient": -0.12377726365903784,
+        "rank": 18
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.12287211358718375,
+        "rank": 19
+      },
+      {
+        "feature": "public license",
+        "coefficient": -0.12061877784394665,
+        "rank": 20
+      }
+    ]
+  },
+  "Python-2.0": {
+    "spdx_id": "Python-2.0",
+    "top_positive": [
+      {
+        "feature": "python",
+        "coefficient": 2.1595338498721146,
+        "rank": 1
+      },
+      {
+        "feature": "license agreement",
+        "coefficient": 1.0737211681945094,
+        "rank": 2
+      },
+      {
+        "feature": "beopen",
+        "coefficient": 0.8711755104453659,
+        "rank": 3
+      },
+      {
+        "feature": "licensee",
+        "coefficient": 0.8509909660606604,
+        "rank": 4
+      },
+      {
+        "feature": "psf",
+        "coefficient": 0.8324367307186793,
+        "rank": 5
+      },
+      {
+        "feature": "agreement",
+        "coefficient": 0.7540948596564059,
+        "rank": 6
+      },
+      {
+        "feature": "cnri",
+        "coefficient": 0.5918251984791421,
+        "rank": 7
+      },
+      {
+        "feature": "otherwise using",
+        "coefficient": 0.5216046551072546,
+        "rank": 8
+      },
+      {
+        "feature": "derivative version",
+        "coefficient": 0.3973090591267678,
+        "rank": 9
+      },
+      {
+        "feature": "to licensee",
+        "coefficient": 0.3934135757813411,
+        "rank": 10
+      },
+      {
+        "feature": "derivative",
+        "coefficient": 0.3853900124607162,
+        "rank": 11
+      },
+      {
+        "feature": "makes no",
+        "coefficient": 0.35000331693662984,
+        "rank": 12
+      },
+      {
+        "feature": "python 6b1",
+        "coefficient": 0.3429888065336439,
+        "rank": 13
+      },
+      {
+        "feature": "6b1",
+        "coefficient": 0.3429888065336439,
+        "rank": 14
+      },
+      {
+        "feature": "using python",
+        "coefficient": 0.3229501255438709,
+        "rank": 15
+      },
+      {
+        "feature": "licensee or",
+        "coefficient": 0.3171647662708254,
+        "rank": 16
+      },
+      {
+        "feature": "any derivative",
+        "coefficient": 0.3099970630318822,
+        "rank": 17
+      },
+      {
+        "feature": "alone or",
+        "coefficient": 0.28700282241542324,
+        "rank": 18
+      },
+      {
+        "feature": "python software",
+        "coefficient": 0.27385416513008093,
+        "rank": 19
+      },
+      {
+        "feature": "agrees to",
+        "coefficient": 0.27176068990772423,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "you",
+        "coefficient": -0.5238211058985459,
+        "rank": 1
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.28820699306288905,
+        "rank": 2
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.2839813169735799,
+        "rank": 3
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.23400075853668226,
+        "rank": 4
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.23330140837114216,
+        "rank": 5
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.2317719169244325,
+        "rank": 6
+      },
+      {
+        "feature": "of the",
+        "coefficient": -0.230972530083917,
+        "rank": 7
+      },
+      {
+        "feature": "under",
+        "coefficient": -0.22417647719121508,
+        "rank": 8
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.21249672291870983,
+        "rank": 9
+      },
+      {
+        "feature": "with",
+        "coefficient": -0.19716484969608195,
+        "rank": 10
+      },
+      {
+        "feature": "code",
+        "coefficient": -0.1965417794809787,
+        "rank": 11
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.185117345771405,
+        "rank": 12
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.17968916637963622,
+        "rank": 13
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.1592582735194604,
+        "rank": 14
+      },
+      {
+        "feature": "your",
+        "coefficient": -0.15488195120612328,
+        "rank": 15
+      },
+      {
+        "feature": "database",
+        "coefficient": -0.15206132946924728,
+        "rank": 16
+      },
+      {
+        "feature": "covered",
+        "coefficient": -0.1489336923509885,
+        "rank": 17
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.14819756611853657,
+        "rank": 18
+      },
+      {
+        "feature": "if",
+        "coefficient": -0.14391059612658924,
+        "rank": 19
+      },
+      {
+        "feature": "must",
+        "coefficient": -0.1368720683185965,
+        "rank": 20
+      }
+    ]
+  },
+  "Unlicense": {
+    "spdx_id": "Unlicense",
+    "top_positive": [
+      {
+        "feature": "domain",
+        "coefficient": 1.0751350281676781,
+        "rank": 1
+      },
+      {
+        "feature": "public domain",
+        "coefficient": 1.0751350281676781,
+        "rank": 2
+      },
+      {
+        "feature": "this dedication",
+        "coefficient": 0.9238374177605794,
+        "rank": 3
+      },
+      {
+        "feature": "dedication",
+        "coefficient": 0.9238374177605794,
+        "rank": 4
+      },
+      {
+        "feature": "the public",
+        "coefficient": 0.6702370377988663,
+        "rank": 5
+      },
+      {
+        "feature": "as compiled",
+        "coefficient": 0.624163412213956,
+        "rank": 6
+      },
+      {
+        "feature": "and by",
+        "coefficient": 0.624163412213956,
+        "rank": 7
+      },
+      {
+        "feature": "use compile",
+        "coefficient": 0.624163412213956,
+        "rank": 8
+      },
+      {
+        "feature": "anyone is",
+        "coefficient": 0.624163412213956,
+        "rank": 9
+      },
+      {
+        "feature": "and unencumbered",
+        "coefficient": 0.624163412213956,
+        "rank": 10
+      },
+      {
+        "feature": "free and",
+        "coefficient": 0.5800909705631897,
+        "rank": 11
+      },
+      {
+        "feature": "is free",
+        "coefficient": 0.5408252199725153,
+        "rank": 12
+      },
+      {
+        "feature": "either in",
+        "coefficient": 0.5251391114861924,
+        "rank": 13
+      },
+      {
+        "feature": "non commercial",
+        "coefficient": 0.5226049884769098,
+        "rank": 14
+      },
+      {
+        "feature": "commercial and",
+        "coefficient": 0.5226049884769098,
+        "rank": 15
+      },
+      {
+        "feature": "any means",
+        "coefficient": 0.5204882934320524,
+        "rank": 16
+      },
+      {
+        "feature": "this software",
+        "coefficient": 0.4938062684868498,
+        "rank": 17
+      },
+      {
+        "feature": "commercial",
+        "coefficient": 0.49039856932871795,
+        "rank": 18
+      },
+      {
+        "feature": "means in",
+        "coefficient": 0.4887611001850419,
+        "rank": 19
+      },
+      {
+        "feature": "form or",
+        "coefficient": 0.4672444935796225,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "you",
+        "coefficient": -0.5192822058967621,
+        "rank": 1
+      },
+      {
+        "feature": "license",
+        "coefficient": -0.5032675013421766,
+        "rank": 2
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.4094481701372005,
+        "rank": 3
+      },
+      {
+        "feature": "of the",
+        "coefficient": -0.29709651254081687,
+        "rank": 4
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.27808889564138506,
+        "rank": 5
+      },
+      {
+        "feature": "this license",
+        "coefficient": -0.27495467404402274,
+        "rank": 6
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.2507274210214551,
+        "rank": 7
+      },
+      {
+        "feature": "it",
+        "coefficient": -0.23724204717994277,
+        "rank": 8
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.22517351813966752,
+        "rank": 9
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.22305786110011494,
+        "rank": 10
+      },
+      {
+        "feature": "if",
+        "coefficient": -0.20022632462149925,
+        "rank": 11
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.19662422365742888,
+        "rank": 12
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.18589914701356586,
+        "rank": 13
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.17946734228892144,
+        "rank": 14
+      },
+      {
+        "feature": "not",
+        "coefficient": -0.17490478493530504,
+        "rank": 15
+      },
+      {
+        "feature": "are",
+        "coefficient": -0.16685273377148435,
+        "rank": 16
+      },
+      {
+        "feature": "terms",
+        "coefficient": -0.16445738382581718,
+        "rank": 17
+      },
+      {
+        "feature": "on",
+        "coefficient": -0.16267128624588784,
+        "rank": 18
+      },
+      {
+        "feature": "with",
+        "coefficient": -0.16019516776339893,
+        "rank": 19
+      },
+      {
+        "feature": "contributor",
+        "coefficient": -0.16002875949542086,
+        "rank": 20
+      }
+    ]
+  },
+  "Zlib": {
+    "spdx_id": "Zlib",
+    "top_positive": [
+      {
+        "feature": "this software",
+        "coefficient": 1.2873762797291683,
+        "rank": 1
+      },
+      {
+        "feature": "must not",
+        "coefficient": 1.0096687101413606,
+        "rank": 2
+      },
+      {
+        "feature": "misrepresented",
+        "coefficient": 0.8470907293521219,
+        "rank": 3
+      },
+      {
+        "feature": "be misrepresented",
+        "coefficient": 0.8470907293521219,
+        "rank": 4
+      },
+      {
+        "feature": "altered",
+        "coefficient": 0.7966263227335426,
+        "rank": 5
+      },
+      {
+        "feature": "held liable",
+        "coefficient": 0.7168993415707039,
+        "rank": 6
+      },
+      {
+        "feature": "be held",
+        "coefficient": 0.7168993415707039,
+        "rank": 7
+      },
+      {
+        "feature": "event will",
+        "coefficient": 0.7168993415707039,
+        "rank": 8
+      },
+      {
+        "feature": "warranty in",
+        "coefficient": 0.7168993415707039,
+        "rank": 9
+      },
+      {
+        "feature": "will the",
+        "coefficient": 0.7168993415707039,
+        "rank": 10
+      },
+      {
+        "feature": "software permission",
+        "coefficient": 0.7168993415707039,
+        "rank": 11
+      },
+      {
+        "feature": "original software",
+        "coefficient": 0.6539074587312409,
+        "rank": 12
+      },
+      {
+        "feature": "authors be",
+        "coefficient": 0.6121656843305483,
+        "rank": 13
+      },
+      {
+        "feature": "use this",
+        "coefficient": 0.5996788487293415,
+        "rank": 14
+      },
+      {
+        "feature": "not be",
+        "coefficient": 0.540168341495709,
+        "rank": 15
+      },
+      {
+        "feature": "the authors",
+        "coefficient": 0.532387990143999,
+        "rank": 16
+      },
+      {
+        "feature": "software",
+        "coefficient": 0.5177385987855027,
+        "rank": 17
+      },
+      {
+        "feature": "permission is",
+        "coefficient": 0.48577931186848516,
+        "rank": 18
+      },
+      {
+        "feature": "to alter",
+        "coefficient": 0.46458489306312384,
+        "rank": 19
+      },
+      {
+        "feature": "any damages",
+        "coefficient": 0.4462324290594999,
+        "rank": 20
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "of the",
+        "coefficient": -0.4270177510335133,
+        "rank": 1
+      },
+      {
+        "feature": "license",
+        "coefficient": -0.42223086607988985,
+        "rank": 2
+      },
+      {
+        "feature": "work",
+        "coefficient": -0.4194847160481974,
+        "rank": 3
+      },
+      {
+        "feature": "by",
+        "coefficient": -0.3027397242195139,
+        "rank": 4
+      },
+      {
+        "feature": "this license",
+        "coefficient": -0.29093919178640215,
+        "rank": 5
+      },
+      {
+        "feature": "program",
+        "coefficient": -0.28918795417297494,
+        "rank": 6
+      },
+      {
+        "feature": "the software",
+        "coefficient": -0.2883052963993544,
+        "rank": 7
+      },
+      {
+        "feature": "that",
+        "coefficient": -0.2693815146956726,
+        "rank": 8
+      },
+      {
+        "feature": "with",
+        "coefficient": -0.25780480213567186,
+        "rank": 9
+      },
+      {
+        "feature": "under",
+        "coefficient": -0.23717457289535468,
+        "rank": 10
+      },
+      {
+        "feature": "library",
+        "coefficient": -0.2330740444692172,
+        "rank": 11
+      },
+      {
+        "feature": "the program",
+        "coefficient": -0.23124966943899244,
+        "rank": 12
+      },
+      {
+        "feature": "code",
+        "coefficient": -0.20781474249004758,
+        "rank": 13
+      },
+      {
+        "feature": "the work",
+        "coefficient": -0.19699589651367244,
+        "rank": 14
+      },
+      {
+        "feature": "version",
+        "coefficient": -0.19389845237606648,
+        "rank": 15
+      },
+      {
+        "feature": "the library",
+        "coefficient": -0.18560907986183392,
+        "rank": 16
+      },
+      {
+        "feature": "other",
+        "coefficient": -0.18273307060318622,
+        "rank": 17
+      },
+      {
+        "feature": "public",
+        "coefficient": -0.1822003867557326,
+        "rank": 18
+      },
+      {
+        "feature": "are",
+        "coefficient": -0.17623219240446525,
+        "rank": 19
+      },
+      {
+        "feature": "terms",
+        "coefficient": -0.17458017961494973,
+        "rank": 20
+      }
+    ]
+  }
+}

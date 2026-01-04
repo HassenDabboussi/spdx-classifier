@@ -1,0 +1,36 @@
+{
+  "cross_family_confusion_rate": 0.0,
+  "within_family_confusion_rate": 1.0,
+  "family_confusion_matrix": [
+    [
+      29,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      13,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      17
+    ]
+  ],
+  "families": [
+    "permissive",
+    "weak_copyleft",
+    "strong_copyleft",
+    "other"
+  ]
+}
