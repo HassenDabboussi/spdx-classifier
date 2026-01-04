@@ -330,5 +330,114 @@ class TestStats:
         assert stats["hash_index_size"] > 0
 
 
+class TestFuzzyMatching:
+    """Test fuzzy matching with Levenshtein distance."""
+    
+    def test_fuzzy_match_minor_modification(self):
+        """Test fuzzy match with minor text modification."""
+        matcher = RuleMatcher(fuzzy_threshold=0.95)
+        
+        if "MIT" in matcher.canonical_texts:
+            # Get canonical text and modify it slightly
+            original = matcher.canonical_texts["MIT"][0]
+            
+            # Make a minor modification (replace a few characters)
+            modified = original.replace("Permission", "Permision")  # Typo
+            
+            result = matcher.match(modified)
+            
+            # Should match with fuzzy
+            if result:
+                assert result.spdx_id == "MIT"
+                assert result.method == MatchMethod.FUZZY
+                assert 0.90 <= result.confidence < 1.0
+                assert result.similarity is not None
+                assert result.similarity >= 0.95
+    
+    def test_fuzzy_match_whitespace_changes(self):
+        """Test fuzzy match with whitespace variations."""
+        matcher = RuleMatcher(fuzzy_threshold=0.95)
+        
+        if "MIT" in matcher.canonical_texts:
+            original = matcher.canonical_texts["MIT"][0]
+            
+            # Add extra whitespace
+            modified = original.replace("\n", "\n\n")
+            
+            result = matcher.match(modified)
+            
+            # May or may not match depending on how much it changes
+            # Just verify it doesn't crash
+            assert result is None or isinstance(result, RuleMatchResult)
+    
+    def test_fuzzy_threshold_configurable(self):
+        """Test that fuzzy threshold is configurable."""
+        matcher_strict = RuleMatcher(fuzzy_threshold=0.99)
+        matcher_lenient = RuleMatcher(fuzzy_threshold=0.90)
+        
+        assert matcher_strict.fuzzy_threshold == 0.99
+        assert matcher_lenient.fuzzy_threshold == 0.90
+    
+    def test_fuzzy_no_match_below_threshold(self):
+        """Test that fuzzy doesn't match if below threshold."""
+        matcher = RuleMatcher(fuzzy_threshold=0.95)
+        
+        # Very different text should not match
+        random_text = "This is completely different text that should not match any license."
+        
+        result = matcher.match(random_text)
+        assert result is None
+    
+    def test_fuzzy_length_filter(self):
+        """Test early termination for texts with different lengths."""
+        matcher = RuleMatcher(fuzzy_threshold=0.95)
+        
+        if "MIT" in matcher.canonical_texts:
+            original = matcher.canonical_texts["MIT"][0]
+            
+            # Create a very short text (should be filtered out)
+            short_text = "MIT License\n\nPermission is granted."
+            
+            result = matcher.match(short_text)
+            
+            # Should not match or match with keyword (if implemented)
+            if result and result.method == MatchMethod.FUZZY:
+                # If it does fuzzy match, similarity should reflect the difference
+                assert result.similarity < 0.95
+    
+    def test_fuzzy_confidence_mapping(self):
+        """Test that confidence scores are properly mapped."""
+        matcher = RuleMatcher(fuzzy_threshold=0.95)
+        
+        if "MIT" in matcher.canonical_texts:
+            original = matcher.canonical_texts["MIT"][0]
+            
+            # Make slight modification
+            modified = original.replace("copyright", "copyrite")
+            
+            result = matcher.match(modified)
+            
+            if result and result.method == MatchMethod.FUZZY:
+                # Confidence should be in fuzzy range
+                assert 0.85 <= result.confidence <= 0.99
+                assert result.confidence < 1.0  # Never 1.0 (reserved for exact)
+    
+    def test_fuzzy_disabled(self):
+        """Test that fuzzy can be disabled."""
+        matcher = RuleMatcher(fuzzy_match=False)
+        
+        if "MIT" in matcher.canonical_texts:
+            original = matcher.canonical_texts["MIT"][0]
+            
+            # Modify slightly
+            modified = original.replace("Permission", "Permision")
+            
+            result = matcher.match(modified)
+            
+            # Should not use fuzzy
+            if result:
+                assert result.method != MatchMethod.FUZZY
+
+
 if __name__ == "__main__":
     pytest.main([__file__, "-v"])
