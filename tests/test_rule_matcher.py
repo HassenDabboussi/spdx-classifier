@@ -242,6 +242,43 @@ class TestExactMatching:
         
         # Should match at least 2 licenses
         assert matched_count >= 2
+    
+    def test_exact_match_identical_texts(self):
+        """Test that licenses with identical canonical text are all recognized."""
+        matcher = RuleMatcher()
+        
+        # GPL-2.0-only and GPL-2.0-or-later have identical canonical text
+        if "GPL-2.0-only" in matcher.canonical_texts:
+            gpl2_only_text = matcher.canonical_texts["GPL-2.0-only"][0]
+            result = matcher.match(gpl2_only_text)
+            
+            assert result is not None
+            assert result.method == MatchMethod.EXACT
+            assert result.confidence == 1.0
+            
+            # all_matches should contain both variants
+            assert result.all_matches is not None
+            assert "GPL-2.0-only" in result.all_matches
+            assert "GPL-2.0-or-later" in result.all_matches
+    
+    def test_all_27_canonical_texts_match(self):
+        """Test that all 27 canonical license texts match correctly."""
+        matcher = RuleMatcher()
+        
+        matched_count = 0
+        for spdx_id, texts in matcher.canonical_texts.items():
+            for text in texts:
+                result = matcher.match(text)
+                
+                if result:
+                    # Check if the expected ID is primary or in all_matches
+                    if result.spdx_id == spdx_id:
+                        matched_count += 1
+                    elif result.all_matches and spdx_id in result.all_matches:
+                        matched_count += 1
+        
+        # All 27 licenses should match correctly
+        assert matched_count == 27, f"Expected 27 matches, got {matched_count}"
 
 
 class TestMatchOrchestration:
