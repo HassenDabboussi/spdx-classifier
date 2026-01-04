@@ -1,0 +1,40 @@
+{
+  "model_version": "v1.0.0",
+  "timestamp": "2026-01-04T19:16:09.890536",
+  "metrics": {
+    "accuracy": 0.9285714285714286,
+    "f1_macro": 0.9069958847736624,
+    "f1_weighted": 0.9232804232804233,
+    "f1_micro": 0.9285714285714286,
+    "f1_per_class": {
+      "AGPL-3.0-only": 1.0,
+      "AGPL-3.0-or-later": 1.0,
+      "Apache-2.0": 1.0,
+      "Artistic-2.0": 1.0,
+      "BSD-2-Clause": 1.0,
+      "BSD-3-Clause": 1.0,
+      "BSL-1.0": 1.0,
+      "CC0-1.0": 1.0,
+      "CDDL-1.0": 1.0,
+      "EPL-2.0": 1.0,
+      "EUPL-1.2": 1.0,
+      "GPL-2.0-only": 1.0,
+      "GPL-2.0-or-later": 1.0,
+      "GPL-3.0-only": 0.0,
+      "GPL-3.0-or-later": 0.3333333333333333,
+      "ISC": 1.0,
+      "LGPL-2.1-only": 0.8888888888888888,
+      "LGPL-2.1-or-later": 0.6666666666666666,
+      "LGPL-3.0-only": 0.8,
+      "LGPL-3.0-or-later": 0.8,
+      "MIT": 1.0,
+      "MPL-2.0": 1.0,
+      "ODbL-1.0": 1.0,
+      "OpenSSL": 1.0,
+      "Python-2.0": 1.0,
+      "Unlicense": 1.0,
+      "Zlib": 1.0
+    }
+  },
+  "hyperopt": null
+}

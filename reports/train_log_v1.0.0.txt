@@ -1,0 +1,23 @@
+2026-01-04 19:16:07,881 - spdx_trainer - INFO - ============================================================
+2026-01-04 19:16:07,882 - spdx_trainer - INFO - SPDX License Classifier Training
+2026-01-04 19:16:07,882 - spdx_trainer - INFO - Model Version: v1.0.0
+2026-01-04 19:16:07,882 - spdx_trainer - INFO - Timestamp: 2026-01-04T19:16:07.882307
+2026-01-04 19:16:07,882 - spdx_trainer - INFO - ============================================================
+2026-01-04 19:16:07,882 - spdx_trainer - INFO - Loading training data from C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\data\processed\train.csv...
+2026-01-04 19:16:07,882 - spdx_trainer - INFO - Loading validation data from C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\data\processed\val.csv...
+2026-01-04 19:16:07,941 - spdx_trainer - INFO - Training samples: 392
+2026-01-04 19:16:07,941 - spdx_trainer - INFO - Validation samples: 84
+2026-01-04 19:16:07,942 - spdx_trainer - INFO - Number of classes: 27
+2026-01-04 19:16:07,942 - spdx_trainer - INFO - Training with default hyperparameters...
+2026-01-04 19:16:09,279 - spdx_trainer - INFO - Evaluating on validation set...
+2026-01-04 19:16:09,763 - spdx_trainer - INFO - Validation accuracy: 0.9286
+2026-01-04 19:16:09,763 - spdx_trainer - INFO - Validation F1 (macro): 0.9070
+2026-01-04 19:16:09,763 - spdx_trainer - INFO - Saving model to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v1.0.0...
+2026-01-04 19:16:09,890 - spdx_trainer - INFO - Saved metrics to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v1.0.0\metrics.json
+2026-01-04 19:16:09,890 - spdx_trainer - INFO - Saved validation report to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\reports\val_report_v1.0.0.json
+2026-01-04 19:16:09,891 - spdx_trainer - INFO - ============================================================
+2026-01-04 19:16:09,891 - spdx_trainer - INFO - Training Complete!
+2026-01-04 19:16:09,891 - spdx_trainer - INFO - Elapsed time: 2.0s
+2026-01-04 19:16:09,891 - spdx_trainer - INFO - Validation accuracy: 0.9286
+2026-01-04 19:16:09,891 - spdx_trainer - INFO - Validation F1 (macro): 0.9070
+2026-01-04 19:16:09,891 - spdx_trainer - INFO - ============================================================
