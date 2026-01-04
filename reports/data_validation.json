@@ -1,0 +1,90 @@
+{
+  "validation_timestamp": "2026-01-04T17:37:55.049940",
+  "dataset_info": {
+    "total_samples": 560,
+    "train_samples": 392,
+    "val_samples": 84,
+    "test_samples": 84
+  },
+  "validations": {
+    "spdx_ids": {
+      "passed": true,
+      "total_unique_spdx_ids": 27,
+      "expected_spdx_ids": 27,
+      "unknown_spdx_ids": [],
+      "missing_spdx_ids": []
+    },
+    "empty_texts": {
+      "passed": true,
+      "null_count": 0,
+      "empty_count": 0,
+      "total_invalid": 0
+    },
+    "text_length": {
+      "min_length": 169,
+      "max_length": 42959,
+      "mean_length": 11954.728571428572,
+      "median_length": 8697.0,
+      "std_length": 11428.925879844608,
+      "q25_length": 1371.0,
+      "q75_length": 17581.0,
+      "outlier_count": 2,
+      "outlier_percentage": 0.35714285714285715
+    },
+    "class_balance": {
+      "class_distribution": {
+        "AGPL-3.0-only": 24,
+        "Apache-2.0": 24,
+        "Artistic-2.0": 24,
+        "BSD-2-Clause": 24,
+        "BSD-3-Clause": 24,
+        "BSL-1.0": 24,
+        "CDDL-1.0": 24,
+        "EUPL-1.2": 24,
+        "EPL-2.0": 24,
+        "GPL-2.0-only": 24,
+        "GPL-3.0-only": 24,
+        "ODbL-1.0": 24,
+        "ISC": 24,
+        "LGPL-3.0-only": 24,
+        "MIT": 24,
+        "Zlib": 24,
+        "Unlicense": 24,
+        "OpenSSL": 23,
+        "LGPL-2.1-only": 23,
+        "Python-2.0": 22,
+        "CC0-1.0": 12,
+        "MPL-2.0": 12,
+        "AGPL-3.0-or-later": 12,
+        "GPL-2.0-or-later": 12,
+        "GPL-3.0-or-later": 12,
+        "LGPL-2.1-or-later": 12,
+        "LGPL-3.0-or-later": 12
+      },
+      "min_samples": 12,
+      "max_samples": 24,
+      "mean_samples": 20.74074074074074,
+      "median_samples": 24.0,
+      "imbalance_ratio": 2.0,
+      "low_sample_classes": {}
+    },
+    "split_leakage": {
+      "passed": true,
+      "train_val_overlap": 0,
+      "train_test_overlap": 0,
+      "val_test_overlap": 0,
+      "total_overlaps": 0
+    },
+    "split_stratification": {
+      "passed": true,
+      "total_classes": 27,
+      "train_classes": 27,
+      "val_classes": 27,
+      "test_classes": 27,
+      "missing_in_train": [],
+      "missing_in_val": [],
+      "missing_in_test": []
+    }
+  },
+  "overall_status": "PASSED"
+}
