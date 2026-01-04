@@ -177,6 +177,9 @@ SCORING_METRIC = "f1_macro"
 # Rule-based confidence threshold (calibrated on validation set)
 RULE_THRESHOLD = 0.95  # To be calibrated
 
+# ML confidence threshold for accepting predictions
+ML_THRESHOLD = 0.70  # To be calibrated
+
 # ML unknown threshold (low confidence → UNKNOWN)
 UNKNOWN_THRESHOLD = 0.50  # To be calibrated
 

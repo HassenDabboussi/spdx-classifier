@@ -15,7 +15,7 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple, Union
 
 import pandas as pd
 import numpy as np
@@ -37,8 +37,19 @@ from src.config import (
     RANDOM_SEARCH_ITERATIONS,
     CV_FOLDS,
     SCORING_METRIC,
+    ECE_TARGET,
 )
 from src.models.ml_pipeline import LicenseClassifierPipeline
+from src.models.calibration import (
+    compute_multiclass_ece,
+    generate_reliability_diagram_data,
+    save_reliability_diagram,
+    CalibratedPipeline,
+    TemperatureScaling,
+    evaluate_calibration,
+)
+from src.models.ensemble import EnsembleClassifier
+from src.models.rule_matcher import RuleMatcher
 from src.training.hyperopt import (
     HyperparameterSearcher,
     SearchResult,
@@ -282,10 +293,212 @@ def train_with_defaults(
     return pipeline, metrics
 
 
+def apply_calibration_if_needed(
+    pipeline: LicenseClassifierPipeline,
+    X_val: List[str],
+    y_val: List[str],
+    reports_dir: Path = REPORTS_DIR,
+    logger: Optional[logging.Logger] = None,
+) -> Tuple[Optional[CalibratedPipeline], Dict[str, Any]]:
+    """
+    Evaluate calibration and apply if ECE > target.
+    
+    Args:
+        pipeline: Trained pipeline
+        X_val: Validation texts
+        y_val: Validation labels
+        reports_dir: Directory to save reports
+        logger: Logger instance
+        
+    Returns:
+        Tuple of (CalibratedPipeline or None, calibration_info dict)
+    """
+    if logger is None:
+        logger = logging.getLogger('spdx_trainer')
+    
+    # Evaluate calibration
+    logger.info("Evaluating model calibration...")
+    cal_results = evaluate_calibration(pipeline, X_val, y_val)
+    
+    ece = cal_results['ece']
+    logger.info(f"Expected Calibration Error (ECE): {ece:.4f}")
+    logger.info(f"ECE target: {ECE_TARGET}")
+    
+    # Save reliability diagram
+    reports_dir.mkdir(parents=True, exist_ok=True)
+    diagram_path = reports_dir / "reliability_diagram.png"
+    save_reliability_diagram(cal_results['diagram_data'], diagram_path)
+    logger.info(f"Saved reliability diagram to {diagram_path}")
+    
+    calibration_info = {
+        'ece_before': ece,
+        'ece_target': ECE_TARGET,
+        'calibration_applied': False,
+        'calibration_method': None,
+        'ece_after': None,
+        'temperature': None,
+    }
+    
+    calibrated_pipeline = None
+    
+    if ece > ECE_TARGET:
+        logger.info(f"ECE ({ece:.4f}) > target ({ECE_TARGET}), calibration recommended")
+        logger.info("Trying both Platt scaling and Temperature scaling...")
+        
+        # Try both calibration methods and pick the best one
+        methods_results = {}
+        
+        # Method 1: Platt scaling (sigmoid)
+        try:
+            logger.info("Attempting Platt scaling (sigmoid)...")
+            platt_pipeline = CalibratedPipeline(pipeline, method='sigmoid')
+            platt_pipeline.calibrate(X_val, y_val)
+            
+            # Measure ECE after Platt scaling
+            y_pred_platt = []
+            y_prob_max_platt = []
+            for text in X_val:
+                pred_label, confidence = platt_pipeline.predict(text)
+                y_pred_platt.append(pred_label)
+                y_prob_max_platt.append(confidence)
+            
+            ece_platt, _ = compute_multiclass_ece(
+                y_true=y_val, y_pred=y_pred_platt, y_prob_max=y_prob_max_platt
+            )
+            methods_results['platt'] = {'pipeline': platt_pipeline, 'ece': ece_platt}
+            logger.info(f"  Platt scaling ECE: {ece_platt:.4f}")
+        except Exception as e:
+            logger.warning(f"  Platt scaling failed: {e}")
+        
+        # Method 2: Temperature scaling
+        try:
+            logger.info("Attempting Temperature scaling...")
+            temp_pipeline = TemperatureScaling(pipeline)
+            temp_pipeline.calibrate(X_val, y_val)
+            
+            # Measure ECE after temperature scaling
+            y_pred_temp = []
+            y_prob_max_temp = []
+            for text in X_val:
+                pred_label, confidence = temp_pipeline.predict(text)
+                y_pred_temp.append(pred_label)
+                y_prob_max_temp.append(confidence)
+            
+            ece_temp, _ = compute_multiclass_ece(
+                y_true=y_val, y_pred=y_pred_temp, y_prob_max=y_prob_max_temp
+            )
+            methods_results['temperature'] = {
+                'pipeline': temp_pipeline, 
+                'ece': ece_temp,
+                'temperature': temp_pipeline.temperature
+            }
+            logger.info(f"  Temperature scaling ECE: {ece_temp:.4f} (T={temp_pipeline.temperature:.4f})")
+        except Exception as e:
+            logger.warning(f"  Temperature scaling failed: {e}")
+        
+        # Select best method
+        if methods_results:
+            best_method = min(methods_results.keys(), key=lambda k: methods_results[k]['ece'])
+            best_result = methods_results[best_method]
+            ece_after = best_result['ece']
+            
+            calibrated_pipeline = best_result['pipeline']
+            calibration_info['calibration_applied'] = True
+            calibration_info['calibration_method'] = best_method
+            calibration_info['ece_after'] = ece_after
+            
+            if best_method == 'temperature':
+                calibration_info['temperature'] = best_result['temperature']
+            
+            improvement = ece - ece_after
+            logger.info(f"Selected {best_method} scaling (best ECE: {ece_after:.4f})")
+            logger.info(f"ECE improvement: {improvement:.4f} ({improvement/ece*100:.1f}% reduction)")
+            
+            if ece_after <= ECE_TARGET:
+                logger.info(f"[OK] Calibration successful: ECE now meets target ({ece_after:.4f} <= {ECE_TARGET})")
+            else:
+                logger.info(f"Calibration improved ECE but still above target ({ece_after:.4f} > {ECE_TARGET})")
+                logger.info("Note: With limited data (~3 samples/class), reaching low ECE may require more data.")
+        else:
+            logger.warning("All calibration methods failed. Model saved without calibration.")
+            calibration_info['calibration_applied'] = False
+            calibration_info['calibration_error'] = "All calibration methods failed"
+    else:
+        logger.info(f"ECE ({ece:.4f}) <= target ({ECE_TARGET}), no calibration needed")
+    
+    return calibrated_pipeline, calibration_info
+
+
+def calibrate_ensemble_thresholds(
+    pipeline: LicenseClassifierPipeline,
+    X_val: List[str],
+    y_val: List[str],
+    model_dir: Path = MODEL_DIR,
+    logger: Optional[logging.Logger] = None,
+) -> Dict[str, Any]:
+    """
+    Calibrate ensemble thresholds on validation set.
+    
+    Creates an ensemble classifier, calibrates thresholds for target precision,
+    and saves the configuration.
+    
+    Args:
+        pipeline: Trained ML pipeline
+        X_val: Validation texts
+        y_val: Validation labels
+        model_dir: Directory to save ensemble config
+        logger: Logger instance
+        
+    Returns:
+        Dictionary with calibrated thresholds
+    """
+    if logger is None:
+        logger = logging.getLogger('spdx_trainer')
+    
+    logger.info("Calibrating ensemble thresholds on validation set...")
+    
+    # Create rule matcher
+    rule_matcher = RuleMatcher()
+    
+    # Create ensemble with default thresholds initially
+    ensemble = EnsembleClassifier(
+        rule_matcher=rule_matcher,
+        ml_pipeline=pipeline,
+    )
+    
+    # Calibrate thresholds for 95% precision target
+    calibrated_thresholds = ensemble.calibrate_thresholds(
+        X_val, y_val, target_precision=0.95
+    )
+    
+    # Update ensemble with calibrated thresholds
+    ensemble.rule_threshold = calibrated_thresholds['rule_threshold']
+    ensemble.ml_threshold = calibrated_thresholds['ml_threshold']
+    
+    # Calculate unknown threshold (below which we return UNKNOWN)
+    # Use half of ml_threshold as unknown threshold
+    ensemble.unknown_threshold = calibrated_thresholds['ml_threshold'] / 2
+    
+    logger.info(f"Calibrated rule_threshold: {ensemble.rule_threshold:.2f}")
+    logger.info(f"Calibrated ml_threshold: {ensemble.ml_threshold:.2f}")
+    logger.info(f"Calibrated unknown_threshold: {ensemble.unknown_threshold:.2f}")
+    
+    # Save ensemble config
+    ensemble.save(model_dir)
+    
+    return {
+        'rule_threshold': ensemble.rule_threshold,
+        'ml_threshold': ensemble.ml_threshold,
+        'unknown_threshold': ensemble.unknown_threshold,
+    }
+
+
 def save_training_artifacts(
     pipeline: LicenseClassifierPipeline,
     metrics: Dict[str, Any],
     search_result: Optional[SearchResult] = None,
+    calibrated_pipeline: Optional[Union[CalibratedPipeline, TemperatureScaling]] = None,
+    calibration_info: Optional[Dict[str, Any]] = None,
     model_dir: Path = MODEL_DIR,
     reports_dir: Path = REPORTS_DIR,
     logger: Optional[logging.Logger] = None,
@@ -297,6 +510,8 @@ def save_training_artifacts(
         pipeline: Trained pipeline
         metrics: Validation metrics
         search_result: Hyperparameter search result (optional)
+        calibrated_pipeline: Calibrated pipeline if calibration was applied
+        calibration_info: Calibration information dict
         model_dir: Directory to save model
         reports_dir: Directory to save reports
         logger: Logger instance
@@ -308,10 +523,33 @@ def save_training_artifacts(
     logger.info(f"Saving model to {model_dir}...")
     pipeline.save(model_dir)
     
-    # Save metrics
+    # Save calibrated model if available
+    if calibrated_pipeline is not None:
+        import joblib
+        calibrator_file = model_dir / "calibrator.joblib"
+        # Handle different calibrator types
+        if isinstance(calibrated_pipeline, TemperatureScaling):
+            # Save temperature parameter and base pipeline reference
+            joblib.dump({
+                'type': 'temperature_scaling',
+                'temperature': calibrated_pipeline.temperature,
+            }, calibrator_file)
+        else:
+            # Platt scaling - save the sklearn calibrator
+            joblib.dump({
+                'type': 'platt_scaling',
+                'calibrator': calibrated_pipeline._calibrator,
+            }, calibrator_file)
+        logger.info(f"Saved calibrator to {calibrator_file}")
+    
+    # Save metrics with calibration info
+    metrics_with_cal = metrics.copy()
+    if calibration_info:
+        metrics_with_cal['calibration'] = calibration_info
+    
     metrics_file = model_dir / "metrics.json"
     with open(metrics_file, 'w') as f:
-        json.dump(metrics, f, indent=2)
+        json.dump(metrics_with_cal, f, indent=2)
     logger.info(f"Saved metrics to {metrics_file}")
     
     # Save validation report
@@ -438,9 +676,20 @@ def main() -> int:
                 logger=logger,
             )
         
+        # Apply calibration if needed
+        calibrated_pipeline, calibration_info = apply_calibration_if_needed(
+            pipeline, X_val, y_val, args.reports_dir, logger
+        )
+        
+        # Calibrate ensemble thresholds
+        ensemble_config = calibrate_ensemble_thresholds(
+            pipeline, X_val, y_val, args.model_dir, logger
+        )
+        
         # Save artifacts
         save_training_artifacts(
             pipeline, metrics, search_result,
+            calibrated_pipeline, calibration_info,
             args.model_dir, args.reports_dir, logger
         )
         

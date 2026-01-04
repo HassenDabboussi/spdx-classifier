@@ -1,23 +1,42 @@
-2026-01-04 19:16:07,881 - spdx_trainer - INFO - ============================================================
-2026-01-04 19:16:07,882 - spdx_trainer - INFO - SPDX License Classifier Training
-2026-01-04 19:16:07,882 - spdx_trainer - INFO - Model Version: v1.0.0
-2026-01-04 19:16:07,882 - spdx_trainer - INFO - Timestamp: 2026-01-04T19:16:07.882307
-2026-01-04 19:16:07,882 - spdx_trainer - INFO - ============================================================
-2026-01-04 19:16:07,882 - spdx_trainer - INFO - Loading training data from C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\data\processed\train.csv...
-2026-01-04 19:16:07,882 - spdx_trainer - INFO - Loading validation data from C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\data\processed\val.csv...
-2026-01-04 19:16:07,941 - spdx_trainer - INFO - Training samples: 392
-2026-01-04 19:16:07,941 - spdx_trainer - INFO - Validation samples: 84
-2026-01-04 19:16:07,942 - spdx_trainer - INFO - Number of classes: 27
-2026-01-04 19:16:07,942 - spdx_trainer - INFO - Training with default hyperparameters...
-2026-01-04 19:16:09,279 - spdx_trainer - INFO - Evaluating on validation set...
-2026-01-04 19:16:09,763 - spdx_trainer - INFO - Validation accuracy: 0.9286
-2026-01-04 19:16:09,763 - spdx_trainer - INFO - Validation F1 (macro): 0.9070
-2026-01-04 19:16:09,763 - spdx_trainer - INFO - Saving model to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v1.0.0...
-2026-01-04 19:16:09,890 - spdx_trainer - INFO - Saved metrics to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v1.0.0\metrics.json
-2026-01-04 19:16:09,890 - spdx_trainer - INFO - Saved validation report to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\reports\val_report_v1.0.0.json
-2026-01-04 19:16:09,891 - spdx_trainer - INFO - ============================================================
-2026-01-04 19:16:09,891 - spdx_trainer - INFO - Training Complete!
-2026-01-04 19:16:09,891 - spdx_trainer - INFO - Elapsed time: 2.0s
-2026-01-04 19:16:09,891 - spdx_trainer - INFO - Validation accuracy: 0.9286
-2026-01-04 19:16:09,891 - spdx_trainer - INFO - Validation F1 (macro): 0.9070
-2026-01-04 19:16:09,891 - spdx_trainer - INFO - ============================================================
+2026-01-04 20:10:40,568 - spdx_trainer - INFO - ============================================================
+2026-01-04 20:10:40,568 - spdx_trainer - INFO - SPDX License Classifier Training
+2026-01-04 20:10:40,568 - spdx_trainer - INFO - Model Version: v1.0.0
+2026-01-04 20:10:40,568 - spdx_trainer - INFO - Timestamp: 2026-01-04T20:10:40.568576
+2026-01-04 20:10:40,568 - spdx_trainer - INFO - ============================================================
+2026-01-04 20:10:40,568 - spdx_trainer - INFO - Loading training data from C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\data\processed\train.csv...
+2026-01-04 20:10:40,568 - spdx_trainer - INFO - Loading validation data from C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\data\processed\val.csv...
+2026-01-04 20:10:40,629 - spdx_trainer - INFO - Training samples: 392
+2026-01-04 20:10:40,629 - spdx_trainer - INFO - Validation samples: 84
+2026-01-04 20:10:40,629 - spdx_trainer - INFO - Number of classes: 27
+2026-01-04 20:10:40,629 - spdx_trainer - INFO - Training with default hyperparameters...
+2026-01-04 20:10:41,935 - spdx_trainer - INFO - Evaluating on validation set...
+2026-01-04 20:10:42,408 - spdx_trainer - INFO - Validation accuracy: 0.9286
+2026-01-04 20:10:42,408 - spdx_trainer - INFO - Validation F1 (macro): 0.9070
+2026-01-04 20:10:42,408 - spdx_trainer - INFO - Evaluating model calibration...
+2026-01-04 20:10:42,835 - spdx_trainer - INFO - Expected Calibration Error (ECE): 0.3721
+2026-01-04 20:10:42,836 - spdx_trainer - INFO - ECE target: 0.05
+2026-01-04 20:10:43,374 - spdx_trainer - INFO - Saved reliability diagram to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\reports\reliability_diagram.png
+2026-01-04 20:10:43,375 - spdx_trainer - INFO - ECE (0.3721) > target (0.05), calibration recommended
+2026-01-04 20:10:43,375 - spdx_trainer - INFO - Trying both Platt scaling and Temperature scaling...
+2026-01-04 20:10:43,375 - spdx_trainer - INFO - Attempting Platt scaling (sigmoid)...
+2026-01-04 20:10:43,865 - spdx_trainer - INFO -   Platt scaling ECE: 0.2956
+2026-01-04 20:10:43,865 - spdx_trainer - INFO - Attempting Temperature scaling...
+2026-01-04 20:10:44,730 - spdx_trainer - INFO -   Temperature scaling ECE: 0.0436 (T=0.1000)
+2026-01-04 20:10:44,730 - spdx_trainer - INFO - Selected temperature scaling (best ECE: 0.0436)
+2026-01-04 20:10:44,730 - spdx_trainer - INFO - ECE improvement: 0.3285 (88.3% reduction)
+2026-01-04 20:10:44,730 - spdx_trainer - INFO - [OK] Calibration successful: ECE now meets target (0.0436 <= 0.05)
+2026-01-04 20:10:44,730 - spdx_trainer - INFO - Calibrating ensemble thresholds on validation set...
+2026-01-04 20:10:46,954 - spdx_trainer - INFO - Calibrated rule_threshold: 0.99
+2026-01-04 20:10:46,954 - spdx_trainer - INFO - Calibrated ml_threshold: 0.75
+2026-01-04 20:10:46,954 - spdx_trainer - INFO - Calibrated unknown_threshold: 0.37
+2026-01-04 20:10:46,955 - spdx_trainer - INFO - Saving model to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v1.0.0...
+2026-01-04 20:10:47,044 - spdx_trainer - INFO - Saved calibrator to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v1.0.0\calibrator.joblib
+2026-01-04 20:10:47,044 - spdx_trainer - INFO - Saved metrics to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v1.0.0\metrics.json
+2026-01-04 20:10:47,045 - spdx_trainer - INFO - Saved validation report to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\reports\val_report_v1.0.0.json
+2026-01-04 20:10:47,045 - spdx_trainer - INFO - ============================================================
+2026-01-04 20:10:47,045 - spdx_trainer - INFO - Training Complete!
+2026-01-04 20:10:47,045 - spdx_trainer - INFO - Elapsed time: 6.5s
+2026-01-04 20:10:47,045 - spdx_trainer - INFO - Validation accuracy: 0.9286
+2026-01-04 20:10:47,045 - spdx_trainer - INFO - Validation F1 (macro): 0.9070
+2026-01-04 20:10:47,045 - spdx_trainer - INFO - ============================================================
+2026-01-04 20:10:47,046 - spdx_trainer - INFO - [PASS] Targets met: accuracy >= 85%, F1 >= 0.80
