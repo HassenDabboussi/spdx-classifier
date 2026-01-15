@@ -1,0 +1,1593 @@
+2026-01-05 20:24:29,441 - INFO - Loaded 0 existing content hashes
+2026-01-05 20:24:29,441 - INFO - Starting collection for 47 licenses
+2026-01-05 20:24:29,441 - INFO - Target: 50 samples each
+2026-01-05 20:24:29,441 - INFO - 
+============================================================
+2026-01-05 20:24:29,441 - INFO - Processing 1/47: MIT
+2026-01-05 20:24:29,441 - INFO - ============================================================
+2026-01-05 20:24:29,442 - INFO - Collecting samples for MIT (target: 50)
+2026-01-05 20:26:14,758 - INFO - Collected 50 samples for MIT
+2026-01-05 20:26:14,758 - INFO - 
+============================================================
+2026-01-05 20:26:14,760 - INFO - Processing 2/47: Apache-2.0
+2026-01-05 20:26:14,760 - INFO - ============================================================
+2026-01-05 20:26:14,760 - INFO - Collecting samples for Apache-2.0 (target: 50)
+2026-01-05 20:30:05,776 - INFO - Collected 50 samples for Apache-2.0
+2026-01-05 20:30:05,776 - INFO - 
+============================================================
+2026-01-05 20:30:05,776 - INFO - Processing 3/47: GPL-3.0-or-later
+2026-01-05 20:30:05,776 - INFO - ============================================================
+2026-01-05 20:30:05,777 - INFO - Collecting samples for GPL-3.0-or-later (target: 50)
+2026-01-05 20:30:07,075 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Agpl-3.0%2B+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-05 20:30:07,076 - WARNING - No more repos found for GPL-3.0-or-later at page 1
+2026-01-05 20:30:07,076 - INFO - Collected 0 samples for GPL-3.0-or-later
+2026-01-05 20:30:07,077 - INFO - 
+============================================================
+2026-01-05 20:30:07,077 - INFO - Processing 4/47: BSD-3-Clause
+2026-01-05 20:30:07,077 - INFO - ============================================================
+2026-01-05 20:30:07,077 - INFO - Collecting samples for BSD-3-Clause (target: 50)
+2026-01-05 20:31:40,953 - INFO - Collected 50 samples for BSD-3-Clause
+2026-01-05 20:31:40,954 - INFO - 
+============================================================
+2026-01-05 20:31:40,954 - INFO - Processing 5/47: BSD-2-Clause
+2026-01-05 20:31:40,954 - INFO - ============================================================
+2026-01-05 20:31:40,954 - INFO - Collecting samples for BSD-2-Clause (target: 50)
+2026-01-05 20:33:32,127 - INFO - Collected 50 samples for BSD-2-Clause
+2026-01-05 20:33:32,127 - INFO - 
+============================================================
+2026-01-05 20:33:32,127 - INFO - Processing 6/47: GPL-2.0-or-later
+2026-01-05 20:33:32,127 - INFO - ============================================================
+2026-01-05 20:33:32,127 - INFO - Collecting samples for GPL-2.0-or-later (target: 50)
+2026-01-05 20:33:33,410 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Agpl-2.0%2B+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-05 20:33:33,410 - WARNING - No more repos found for GPL-2.0-or-later at page 1
+2026-01-05 20:33:33,411 - INFO - Collected 0 samples for GPL-2.0-or-later
+2026-01-05 20:33:33,411 - INFO - 
+============================================================
+2026-01-05 20:33:33,411 - INFO - Processing 7/47: ISC
+2026-01-05 20:33:33,411 - INFO - ============================================================
+2026-01-05 20:33:33,411 - INFO - Collecting samples for ISC (target: 50)
+2026-01-05 20:35:20,276 - INFO - Collected 50 samples for ISC
+2026-01-05 20:35:20,276 - INFO - 
+============================================================
+2026-01-05 20:35:20,276 - INFO - Processing 8/47: LGPL-2.1-or-later
+2026-01-05 20:35:20,276 - INFO - ============================================================
+2026-01-05 20:35:20,276 - INFO - Collecting samples for LGPL-2.1-or-later (target: 50)
+2026-01-05 20:35:21,877 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Algpl-2.1%2B+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-05 20:35:21,878 - WARNING - No more repos found for LGPL-2.1-or-later at page 1
+2026-01-05 20:35:21,878 - INFO - Collected 0 samples for LGPL-2.1-or-later
+2026-01-05 20:35:21,879 - INFO - 
+============================================================
+2026-01-05 20:35:21,879 - INFO - Processing 9/47: LGPL-3.0-or-later
+2026-01-05 20:35:21,879 - INFO - ============================================================
+2026-01-05 20:35:21,879 - INFO - Collecting samples for LGPL-3.0-or-later (target: 50)
+2026-01-05 20:35:23,352 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Algpl-3.0%2B+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-05 20:35:23,352 - WARNING - No more repos found for LGPL-3.0-or-later at page 1
+2026-01-05 20:35:23,352 - INFO - Collected 0 samples for LGPL-3.0-or-later
+2026-01-05 20:35:23,353 - INFO - 
+============================================================
+2026-01-05 20:35:23,353 - INFO - Processing 10/47: OFL-1.1
+2026-01-05 20:35:23,353 - INFO - ============================================================
+2026-01-05 20:35:23,353 - INFO - Collecting samples for OFL-1.1 (target: 50)
+2026-01-05 20:36:58,611 - INFO - Collected 50 samples for OFL-1.1
+2026-01-05 20:36:58,611 - INFO - 
+============================================================
+2026-01-05 20:36:58,611 - INFO - Processing 11/47: GPL-3.0-only
+2026-01-05 20:36:58,611 - INFO - ============================================================
+2026-01-05 20:36:58,611 - INFO - Collecting samples for GPL-3.0-only (target: 50)
+2026-01-05 20:45:51,650 - INFO - Loaded 300 existing content hashes
+2026-01-05 20:45:51,651 - INFO - Starting collection for 47 licenses
+2026-01-05 20:45:51,651 - INFO - Target: 50 samples each
+2026-01-05 20:45:51,651 - INFO - 
+============================================================
+2026-01-05 20:45:51,651 - INFO - Processing 1/47: MIT
+2026-01-05 20:45:51,651 - INFO - ============================================================
+2026-01-05 20:45:51,651 - INFO - Collecting samples for MIT (target: 50)
+2026-01-05 20:45:51,651 - INFO - Already have 50 samples for MIT, skipping
+2026-01-05 20:45:51,651 - INFO - Collected 50 samples for MIT
+2026-01-05 20:45:51,652 - INFO - 
+============================================================
+2026-01-05 20:45:51,652 - INFO - Processing 2/47: Apache-2.0
+2026-01-05 20:45:51,652 - INFO - ============================================================
+2026-01-05 20:45:51,652 - INFO - Collecting samples for Apache-2.0 (target: 50)
+2026-01-05 20:45:51,652 - INFO - Already have 50 samples for Apache-2.0, skipping
+2026-01-05 20:45:51,652 - INFO - Collected 50 samples for Apache-2.0
+2026-01-05 20:45:51,652 - INFO - 
+============================================================
+2026-01-05 20:45:51,652 - INFO - Processing 3/47: GPL-3.0-or-later
+2026-01-05 20:45:51,652 - INFO - ============================================================
+2026-01-05 20:45:51,652 - INFO - Collecting samples for GPL-3.0-or-later (target: 50)
+2026-01-05 20:47:49,107 - INFO - Loaded 300 existing content hashes
+2026-01-05 20:47:49,108 - INFO - Starting collection for 47 licenses
+2026-01-05 20:47:49,108 - INFO - Target: 50 samples each
+2026-01-05 20:47:49,108 - INFO - 
+============================================================
+2026-01-05 20:47:49,108 - INFO - Processing 1/47: MIT
+2026-01-05 20:47:49,108 - INFO - ============================================================
+2026-01-05 20:47:49,108 - INFO - Collecting samples for MIT (target: 50)
+2026-01-05 20:47:49,108 - INFO - Already have 50 samples for MIT, skipping
+2026-01-05 20:47:49,108 - INFO - Collected 50 samples for MIT
+2026-01-05 20:47:49,108 - INFO - 
+============================================================
+2026-01-05 20:47:49,108 - INFO - Processing 2/47: Apache-2.0
+2026-01-05 20:47:49,109 - INFO - ============================================================
+2026-01-05 20:47:49,109 - INFO - Collecting samples for Apache-2.0 (target: 50)
+2026-01-05 20:47:49,109 - INFO - Already have 50 samples for Apache-2.0, skipping
+2026-01-05 20:47:49,109 - INFO - Collected 50 samples for Apache-2.0
+2026-01-05 20:47:49,109 - INFO - 
+============================================================
+2026-01-05 20:47:49,109 - INFO - Processing 3/47: GPL-3.0-or-later
+2026-01-05 20:47:49,109 - INFO - ============================================================
+2026-01-05 20:47:49,109 - INFO - Collecting samples for GPL-3.0-or-later (target: 50)
+2026-01-05 20:47:54,909 - INFO - [GPL-3.0-or-later] 1/50 - massgravel/Microsoft-Activation-Scripts (161492 stars)
+2026-01-05 20:47:56,471 - INFO - [GPL-3.0-or-later] 2/50 - justjavac/free-programming-books-zh_CN (116104 stars)
+2026-01-05 20:48:02,398 - INFO - [GPL-3.0-or-later] 3/50 - 2dust/v2rayN (93913 stars)
+2026-01-05 20:48:06,230 - INFO - [GPL-3.0-or-later] 4/50 - netdata/netdata (77239 stars)
+2026-01-05 20:48:16,757 - INFO - [GPL-3.0-or-later] 5/50 - gorhill/uBlock (60759 stars)
+2026-01-05 20:48:31,038 - INFO - [GPL-3.0-or-later] 6/50 - deepfakes/faceswap (54847 stars)
+2026-01-05 20:48:45,309 - INFO - [GPL-3.0-or-later] 7/50 - GitSquared/edex-ui (43823 stars)
+2026-01-05 20:48:49,803 - INFO - [GPL-3.0-or-later] 8/50 - gedoor/legado (42961 stars)
+2026-01-05 20:49:31,849 - INFO - [GPL-3.0-or-later] 9/50 - frappe/erpnext (30896 stars)
+2026-01-05 20:49:34,074 - INFO - [GPL-3.0-or-later] 10/50 - datalab-to/marker (30727 stars)
+2026-01-05 20:49:46,082 - INFO - [GPL-3.0-or-later] 11/50 - bigint/hey (29517 stars)
+2026-01-05 20:49:53,567 - INFO - [GPL-3.0-or-later] 12/50 - python-telegram-bot/python-telegram-bot (28603 stars)
+2026-01-05 20:50:06,345 - INFO - [GPL-3.0-or-later] 13/50 - fanmingming/live (26979 stars)
+2026-01-05 20:50:08,688 - INFO - [GPL-3.0-or-later] 14/50 - Wox-launcher/Wox (26457 stars)
+2026-01-05 20:50:15,368 - INFO - [GPL-3.0-or-later] 15/50 - Anuken/Mindustry (26133 stars)
+2026-01-05 20:50:22,864 - INFO - [GPL-3.0-or-later] 16/50 - jordanbaird/Ice (25166 stars)
+2026-01-05 20:50:31,858 - INFO - [GPL-3.0-or-later] 17/50 - kavishdevar/librepods (24093 stars)
+2026-01-05 20:51:03,349 - INFO - [GPL-3.0-or-later] 18/50 - TheAlgorithms/C (21534 stars)
+2026-01-05 20:51:07,867 - INFO - [GPL-3.0-or-later] 19/50 - matomo-org/matomo (21160 stars)
+2026-01-05 20:51:32,567 - INFO - [GPL-3.0-or-later] 20/50 - trojan-gfw/trojan (19600 stars)
+2026-01-05 20:51:44,558 - INFO - [GPL-3.0-or-later] 21/50 - datalab-to/surya (19071 stars)
+2026-01-05 20:51:56,557 - INFO - [GPL-3.0-or-later] 22/50 - 0x192/universal-android-debloater (18576 stars)
+2026-01-05 20:51:58,828 - INFO - [GPL-3.0-or-later] 23/50 - TranslucentTB/TranslucentTB (18571 stars)
+2026-01-05 20:52:20,580 - INFO - [GPL-3.0-or-later] 24/50 - InstaPy/InstaPy (17676 stars)
+2026-01-05 20:52:29,558 - INFO - [GPL-3.0-or-later] 25/50 - MarlinFirmware/Marlin (17226 stars)
+2026-01-05 20:52:33,320 - INFO - [GPL-3.0-or-later] 26/50 - Foundry376/Mailspring (17006 stars)
+2026-01-05 20:52:53,603 - INFO - [GPL-3.0-or-later] 27/50 - OpenRA/OpenRA (16302 stars)
+2026-01-05 20:53:07,845 - INFO - [GPL-3.0-or-later] 28/50 - bbfamily/abu (15753 stars)
+2026-01-05 20:53:23,592 - INFO - [GPL-3.0-or-later] 29/50 - Konloch/bytecode-viewer (15367 stars)
+2026-01-05 20:53:36,354 - INFO - [GPL-3.0-or-later] 30/50 - lra/mackup (15044 stars)
+2026-01-05 20:53:46,138 - INFO - [GPL-3.0-or-later] 31/50 - java-decompiler/jd-gui (14960 stars)
+2026-01-05 20:53:58,106 - INFO - [GPL-3.0-or-later] 32/50 - xiaoyaocz/dart_simple_live (14598 stars)
+2026-01-05 20:54:39,363 - INFO - [GPL-3.0-or-later] 33/50 - Tichau/FileConverter (13267 stars)
+2026-01-05 20:54:50,186 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/Uniswap/interface/license
+2026-01-05 20:55:06,217 - INFO - [GPL-3.0-or-later] 34/50 - espanso/espanso (12799 stars)
+2026-01-05 20:55:15,224 - INFO - [GPL-3.0-or-later] 35/50 - WEIFENG2333/VideoCaptioner (12631 stars)
+2026-01-05 20:55:32,482 - INFO - [GPL-3.0-or-later] 36/50 - s0md3v/Photon (12486 stars)
+2026-01-05 20:55:38,496 - INFO - [GPL-3.0-or-later] 37/50 - zealdocs/zeal (12461 stars)
+2026-01-05 20:55:42,995 - INFO - [GPL-3.0-or-later] 38/50 - reactioncommerce/reaction (12443 stars)
+2026-01-05 20:55:58,009 - INFO - [GPL-3.0-or-later] 39/50 - jopohl/urh (12072 stars)
+2026-01-05 20:56:07,758 - INFO - [GPL-3.0-or-later] 40/50 - 89luca89/distrobox (11886 stars)
+2026-01-05 20:56:13,012 - INFO - [GPL-3.0-or-later] 41/50 - future-architect/vuls (11875 stars)
+2026-01-05 20:56:46,027 - INFO - [GPL-3.0-or-later] 42/50 - tisfeng/Easydict (11394 stars)
+2026-01-05 20:56:51,997 - INFO - [GPL-3.0-or-later] 43/50 - advplyr/audiobookshelf (11228 stars)
+2026-01-05 20:57:27,265 - INFO - [GPL-3.0-or-later] 44/50 - hectorqin/reader (10675 stars)
+2026-01-05 20:57:55,335 - INFO - [GPL-3.0-or-later] 45/50 - codexu/note-gen (10431 stars)
+2026-01-05 20:58:08,073 - INFO - [GPL-3.0-or-later] 46/50 - cs01/gdbgui (10243 stars)
+2026-01-05 20:58:38,018 - INFO - [GPL-3.0-or-later] 47/50 - iamgio/quarkdown (9788 stars)
+2026-01-05 20:58:40,313 - INFO - [GPL-3.0-or-later] 48/50 - MrKai77/Loop (9780 stars)
+2026-01-05 20:58:41,774 - INFO - [GPL-3.0-or-later] 49/50 - imputnet/helium (9745 stars)
+2026-01-05 20:58:58,303 - INFO - [GPL-3.0-or-later] 50/50 - Kareadita/Kavita (9543 stars)
+2026-01-05 20:58:58,304 - INFO - Collected 50 samples for GPL-3.0-or-later
+2026-01-05 20:58:58,304 - INFO - 
+============================================================
+2026-01-05 20:58:58,304 - INFO - Processing 4/47: BSD-3-Clause
+2026-01-05 20:58:58,304 - INFO - ============================================================
+2026-01-05 20:58:58,304 - INFO - Collecting samples for BSD-3-Clause (target: 50)
+2026-01-05 20:58:58,304 - INFO - Already have 50 samples for BSD-3-Clause, skipping
+2026-01-05 20:58:58,305 - INFO - Collected 50 samples for BSD-3-Clause
+2026-01-05 20:58:58,305 - INFO - 
+============================================================
+2026-01-05 20:58:58,305 - INFO - Processing 5/47: BSD-2-Clause
+2026-01-05 20:58:58,305 - INFO - ============================================================
+2026-01-05 20:58:58,305 - INFO - Collecting samples for BSD-2-Clause (target: 50)
+2026-01-05 20:58:58,305 - INFO - Already have 50 samples for BSD-2-Clause, skipping
+2026-01-05 20:58:58,305 - INFO - Collected 50 samples for BSD-2-Clause
+2026-01-05 20:58:58,305 - INFO - 
+============================================================
+2026-01-05 20:58:58,306 - INFO - Processing 6/47: GPL-2.0-or-later
+2026-01-05 20:58:58,306 - INFO - ============================================================
+2026-01-05 20:58:58,306 - INFO - Collecting samples for GPL-2.0-or-later (target: 50)
+2026-01-05 20:59:04,837 - INFO - [GPL-2.0-or-later] 1/50 - obsproject/obs-studio (69494 stars)
+2026-01-05 20:59:06,651 - INFO - Collected 0 samples for GPL-3.0-or-later
+2026-01-05 20:59:06,651 - INFO - 
+============================================================
+2026-01-05 20:59:06,651 - INFO - Processing 4/47: BSD-3-Clause
+2026-01-05 20:59:06,652 - INFO - ============================================================
+2026-01-05 20:59:06,652 - INFO - Collecting samples for BSD-3-Clause (target: 50)
+2026-01-05 20:59:06,652 - INFO - Already have 50 samples for BSD-3-Clause, skipping
+2026-01-05 20:59:06,652 - INFO - Collected 50 samples for BSD-3-Clause
+2026-01-05 20:59:06,652 - INFO - 
+============================================================
+2026-01-05 20:59:06,652 - INFO - Processing 5/47: BSD-2-Clause
+2026-01-05 20:59:06,652 - INFO - ============================================================
+2026-01-05 20:59:06,652 - INFO - Collecting samples for BSD-2-Clause (target: 50)
+2026-01-05 20:59:06,652 - INFO - Already have 50 samples for BSD-2-Clause, skipping
+2026-01-05 20:59:06,653 - INFO - Collected 50 samples for BSD-2-Clause
+2026-01-05 20:59:06,653 - INFO - 
+============================================================
+2026-01-05 20:59:06,653 - INFO - Processing 6/47: GPL-2.0-or-later
+2026-01-05 20:59:06,653 - INFO - ============================================================
+2026-01-05 20:59:06,653 - INFO - Collecting samples for GPL-2.0-or-later (target: 50)
+2026-01-05 20:59:07,086 - INFO - [GPL-2.0-or-later] 2/50 - ngosang/trackerslist (52485 stars)
+2026-01-05 20:59:11,562 - INFO - [GPL-2.0-or-later] 3/50 - jellyfin/jellyfin (47360 stars)
+2026-01-05 20:59:14,579 - INFO - [GPL-2.0-or-later] 4/50 - jgm/pandoc (41219 stars)
+2026-01-05 20:59:16,837 - INFO - [GPL-2.0-or-later] 5/50 - bailicangdu/vue2-elm (41190 stars)
+2026-01-05 20:59:21,333 - INFO - [GPL-2.0-or-later] 6/50 - mifi/lossless-cut (36810 stars)
+2026-01-05 20:59:22,841 - INFO - [GPL-2.0-or-later] 7/50 - 666ghj/BettaFish (34055 stars)
+2026-01-05 20:59:38,591 - INFO - [GPL-2.0-or-later] 8/50 - deskflow/deskflow (22843 stars)
+2026-01-05 20:59:40,861 - INFO - [GPL-2.0-or-later] 9/50 - openjdk/jdk (22317 stars)
+2026-01-05 20:59:54,351 - INFO - [GPL-2.0-or-later] 10/50 - id-Software/DOOM (17768 stars)
+2026-01-05 20:59:58,108 - INFO - [GPL-2.0-or-later] 11/50 - CopyTranslator/CopyTranslator (17525 stars)
+2026-01-05 21:00:02,653 - INFO - [GPL-2.0-or-later] 12/50 - reactos/reactos (16761 stars)
+2026-01-05 21:00:04,860 - INFO - [GPL-2.0-or-later] 13/50 - gnachman/iTerm2 (16738 stars)
+2026-01-05 21:00:10,857 - INFO - [GPL-2.0-or-later] 14/50 - systemd/systemd (15076 stars)
+2026-01-05 21:00:13,289 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/offensive-security/exploitdb/license
+2026-01-05 21:00:23,616 - INFO - [GPL-2.0-or-later] 15/50 - qgis/QGIS (13108 stars)
+2026-01-05 21:00:28,150 - INFO - [GPL-2.0-or-later] 16/50 - Automattic/wp-calypso (12587 stars)
+2026-01-05 21:00:34,875 - INFO - [GPL-2.0-or-later] 17/50 - typecho/typecho (12164 stars)
+2026-01-05 21:00:39,386 - INFO - [GPL-2.0-or-later] 18/50 - AutoHotkey/AutoHotkey (11717 stars)
+2026-01-05 21:00:46,117 - INFO - [GPL-2.0-or-later] 19/50 - gcc-mirror/gcc (10575 stars)
+2026-01-05 21:00:53,657 - INFO - [GPL-2.0-or-later] 20/50 - rofl0r/proxychains-ng (10420 stars)
+2026-01-05 21:00:55,890 - INFO - [GPL-2.0-or-later] 21/50 - TrinityCore/TrinityCore (10347 stars)
+2026-01-05 21:01:00,371 - INFO - [GPL-2.0-or-later] 22/50 - ckeditor/ckeditor5 (10343 stars)
+2026-01-05 21:01:14,653 - INFO - [GPL-2.0-or-later] 23/50 - Stellarium/stellarium (9297 stars)
+2026-01-05 21:01:16,900 - INFO - [GPL-2.0-or-later] 24/50 - seatgeek/fuzzywuzzy (9269 stars)
+2026-01-05 21:01:25,156 - INFO - [GPL-2.0-or-later] 25/50 - Stremio/stremio-web (8856 stars)
+2026-01-05 21:01:31,912 - INFO - [GPL-2.0-or-later] 26/50 - ejci/favico.js (8706 stars)
+2026-01-05 21:01:40,918 - INFO - [GPL-2.0-or-later] 27/50 - sitaramc/gitolite (8562 stars)
+2026-01-05 21:01:44,764 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/openrazer/openrazer/license
+2026-01-05 21:01:54,437 - INFO - [GPL-2.0-or-later] 28/50 - volatilityfoundation/volatility (7937 stars)
+2026-01-05 21:01:59,364 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/offensive-security/exploitdb/license
+2026-01-05 21:02:01,961 - INFO - [GPL-2.0-or-later] 29/50 - id-Software/Quake-III-Arena (7794 stars)
+2026-01-05 21:02:10,215 - INFO - [GPL-2.0-or-later] 30/50 - haad/proxychains (7621 stars)
+2026-01-05 21:02:11,732 - INFO - [GPL-2.0-or-later] 31/50 - greatscottgadgets/hackrf (7614 stars)
+2026-01-05 21:02:24,013 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/GSConnect/gnome-shell-extension-gsconnect/license
+2026-01-05 21:02:28,993 - INFO - [GPL-2.0-or-later] 32/50 - universal-ctags/ctags (7043 stars)
+2026-01-05 21:02:32,680 - INFO - [GPL-2.0-or-later] 33/50 - MariaDB/server (6880 stars)
+2026-01-05 21:02:47,530 - INFO - [GPL-2.0-or-later] 34/50 - aircrack-ng/aircrack-ng (6749 stars)
+2026-01-05 21:02:49,752 - INFO - [GPL-2.0-or-later] 35/50 - TigerVNC/tigervnc (6733 stars)
+2026-01-05 21:02:50,208 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/WordPress/wordpress-develop/license
+2026-01-05 21:03:09,263 - INFO - [GPL-2.0-or-later] 36/50 - andrewmd5/Borderless-Gaming (6233 stars)
+2026-01-05 21:03:15,217 - INFO - [GPL-2.0-or-later] 37/50 - azahar-emu/azahar (6143 stars)
+2026-01-05 21:03:21,227 - INFO - [GPL-2.0-or-later] 38/50 - Cisco-Talos/clamav (6077 stars)
+2026-01-05 21:03:30,247 - INFO - [GPL-2.0-or-later] 39/50 - lsyncd/lsyncd (5986 stars)
+2026-01-05 21:03:32,500 - INFO - [GPL-2.0-or-later] 40/50 - hishamhm/htop (5960 stars)
+2026-01-05 21:04:14,502 - INFO - [GPL-2.0-or-later] 41/50 - linuxmint/cinnamon (5199 stars)
+2026-01-05 21:04:19,006 - INFO - [GPL-2.0-or-later] 42/50 - Automattic/simplenote-electron (5159 stars)
+2026-01-05 21:04:31,760 - INFO - [GPL-2.0-or-later] 43/50 - nextcloud/android (5061 stars)
+2026-01-05 21:04:36,256 - INFO - [GPL-2.0-or-later] 44/50 - beancount/beancount (5048 stars)
+2026-01-05 21:05:04,032 - INFO - [GPL-2.0-or-later] 45/50 - sinelaw/fresh (4699 stars)
+2026-01-05 21:05:25,033 - INFO - [GPL-2.0-or-later] 46/50 - kay-is/react-from-zero (4607 stars)
+2026-01-05 21:05:59,535 - INFO - [GPL-2.0-or-later] 47/50 - PowerDNS/pdns (4209 stars)
+2026-01-05 21:06:08,277 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/openrazer/openrazer/license
+2026-01-05 21:06:19,802 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/offensive-security/exploitdb-bin-sploits/license
+2026-01-05 21:06:24,984 - INFO - [GPL-2.0-or-later] 48/50 - Vhonowslend/StreamFX-Public (4111 stars)
+2026-01-05 21:06:40,725 - INFO - [GPL-2.0-or-later] 49/50 - 86Box/86Box (3979 stars)
+2026-01-05 21:06:49,736 - INFO - [GPL-2.0-or-later] 50/50 - WP-API/WP-API (3933 stars)
+2026-01-05 21:06:49,737 - INFO - Collected 50 samples for GPL-2.0-or-later
+2026-01-05 21:06:49,737 - INFO - 
+============================================================
+2026-01-05 21:06:49,737 - INFO - Processing 7/47: ISC
+2026-01-05 21:06:49,738 - INFO - ============================================================
+2026-01-05 21:06:49,738 - INFO - Collecting samples for ISC (target: 50)
+2026-01-05 21:06:49,738 - INFO - Already have 50 samples for ISC, skipping
+2026-01-05 21:06:49,738 - INFO - Collected 50 samples for ISC
+2026-01-05 21:06:49,738 - INFO - 
+============================================================
+2026-01-05 21:06:49,738 - INFO - Processing 8/47: LGPL-2.1-or-later
+2026-01-05 21:06:49,738 - INFO - ============================================================
+2026-01-05 21:06:49,738 - INFO - Collecting samples for LGPL-2.1-or-later (target: 50)
+2026-01-05 21:06:55,603 - INFO - [LGPL-2.1-or-later] 1/50 - FreeCAD/FreeCAD (27899 stars)
+2026-01-05 21:06:59,349 - INFO - [LGPL-2.1-or-later] 2/50 - processing/p5.js (23306 stars)
+2026-01-05 21:07:05,323 - INFO - [LGPL-2.1-or-later] 3/50 - browsh-org/browsh (18194 stars)
+2026-01-05 21:07:12,094 - INFO - [LGPL-2.1-or-later] 4/50 - espressif/arduino-esp32 (16036 stars)
+2026-01-05 21:07:14,349 - INFO - [LGPL-2.1-or-later] 5/50 - NixOS/nix (15787 stars)
+2026-01-05 21:07:16,613 - INFO - [LGPL-2.1-or-later] 6/50 - languagetool-org/languagetool (13935 stars)
+2026-01-05 21:07:27,117 - INFO - [LGPL-2.1-or-later] 7/50 - dompdf/dompdf (11033 stars)
+2026-01-05 21:07:30,862 - INFO - [LGPL-2.1-or-later] 8/50 - paramiko/paramiko (9636 stars)
+2026-01-05 21:07:33,099 - INFO - [LGPL-2.1-or-later] 9/50 - checkstyle/checkstyle (8790 stars)
+2026-01-05 21:07:42,168 - INFO - [LGPL-2.1-or-later] 10/50 - BepInEx/BepInEx (7136 stars)
+2026-01-05 21:07:51,128 - INFO - [LGPL-2.1-or-later] 11/50 - rocq-prover/rocq (5318 stars)
+2026-01-05 21:08:01,654 - INFO - [LGPL-2.1-or-later] 12/50 - fcitx5-android/fcitx5-android (4725 stars)
+2026-01-05 21:08:07,140 - INFO - [LGPL-2.1-or-later] 13/50 - accord-net/framework (4553 stars)
+2026-01-05 21:08:24,820 - INFO - [LGPL-2.1-or-later] 14/50 - ezyang/htmlpurifier (3364 stars)
+2026-01-05 21:08:28,580 - INFO - [LGPL-2.1-or-later] 15/50 - crankyoldgit/IRremoteESP8266 (3336 stars)
+2026-01-05 21:08:35,336 - INFO - [LGPL-2.1-or-later] 16/50 - gpac/gpac (3174 stars)
+2026-01-05 21:08:42,072 - INFO - [LGPL-2.1-or-later] 17/50 - momosecurity/aswan (3049 stars)
+2026-01-05 21:09:49,611 - INFO - [LGPL-2.1-or-later] 18/50 - vpnhood/VpnHood (1986 stars)
+2026-01-05 21:10:17,402 - INFO - [LGPL-2.1-or-later] 19/50 - neoforged/NeoForge (1748 stars)
+2026-01-05 21:10:25,644 - INFO - [LGPL-2.1-or-later] 20/50 - libfann/fann (1710 stars)
+2026-01-05 21:10:41,762 - INFO - [LGPL-2.1-or-later] 21/50 - pixelb/ps_mem (1627 stars)
+2026-01-05 21:10:48,524 - INFO - [LGPL-2.1-or-later] 22/50 - moses-smt/mosesdecoder (1620 stars)
+2026-01-05 21:12:07,315 - INFO - [LGPL-2.1-or-later] 23/50 - kmuto/review (1385 stars)
+2026-01-05 21:12:14,065 - INFO - [LGPL-2.1-or-later] 24/50 - sourcey/libsourcey (1348 stars)
+2026-01-05 21:12:38,819 - INFO - [LGPL-2.1-or-later] 25/50 - gphoto/libgphoto2 (1223 stars)
+2026-01-05 21:12:49,454 - INFO - [LGPL-2.1-or-later] 26/50 - hyperrealm/libconfig (1194 stars)
+2026-01-05 21:13:53,088 - INFO - [LGPL-2.1-or-later] 27/50 - savoirfairelinux/num2words (926 stars)
+2026-01-05 21:14:45,231 - INFO - [LGPL-2.1-or-later] 28/50 - crowdagger/crowbook (803 stars)
+2026-01-05 21:14:55,705 - INFO - [LGPL-2.1-or-later] 29/50 - nnstreamer/nnstreamer (769 stars)
+2026-01-05 21:15:03,048 - INFO - [LGPL-2.1-or-later] 30/50 - soot-oss/SootUp (761 stars)
+2026-01-05 21:15:21,044 - INFO - [LGPL-2.1-or-later] 31/50 - cjheath/geoip (721 stars)
+2026-01-05 21:15:26,300 - INFO - [LGPL-2.1-or-later] 32/50 - python-zeroconf/python-zeroconf (702 stars)
+2026-01-05 21:15:53,324 - INFO - [LGPL-2.1-or-later] 33/50 - jgarzik/python-bitcoinrpc (664 stars)
+2026-01-05 21:16:09,842 - INFO - [LGPL-2.1-or-later] 34/50 - drowe67/codec2-dev (629 stars)
+2026-01-05 21:16:30,528 - INFO - [LGPL-2.1-or-later] 35/50 - freemansoft/jacob-project (602 stars)
+2026-01-05 21:17:03,498 - INFO - [LGPL-2.1-or-later] 36/50 - cdk/cdk (560 stars)
+2026-01-05 21:17:11,010 - INFO - [LGPL-2.1-or-later] 37/50 - 0install/0install (557 stars)
+2026-01-05 21:17:13,262 - INFO - [LGPL-2.1-or-later] 38/50 - jekyll/classifier-reborn (555 stars)
+2026-01-05 21:18:14,655 - INFO - [LGPL-2.1-or-later] 39/50 - sojamo/controlp5 (509 stars)
+2026-01-05 21:18:23,669 - INFO - [LGPL-2.1-or-later] 40/50 - hercules-team/augeas (509 stars)
+2026-01-05 21:18:28,191 - INFO - [LGPL-2.1-or-later] 41/50 - flacon/flacon (506 stars)
+2026-01-05 21:19:03,442 - INFO - [LGPL-2.1-or-later] 42/50 - gysmo38/mitsubishi2MQTT (479 stars)
+2026-01-05 21:19:20,713 - INFO - [LGPL-2.1-or-later] 43/50 - vipjeffreylee/QQrobot (467 stars)
+2026-01-05 21:19:46,937 - INFO - [LGPL-2.1-or-later] 44/50 - python-xlib/python-xlib (455 stars)
+2026-01-05 21:20:11,018 - INFO - [LGPL-2.1-or-later] 45/50 - obiwanjacobi/vst.net (441 stars)
+2026-01-05 21:20:55,970 - INFO - [LGPL-2.1-or-later] 46/50 - opencog/link-grammar (405 stars)
+2026-01-05 21:21:57,078 - INFO - [LGPL-2.1-or-later] 47/50 - speedment/jpa-streamer (373 stars)
+2026-01-05 21:22:31,560 - INFO - [LGPL-2.1-or-later] 48/50 - intel/ad-rss-lib (351 stars)
+2026-01-05 21:23:16,604 - INFO - [LGPL-2.1-or-later] 49/50 - Samsung/escargot (335 stars)
+2026-01-05 21:23:20,348 - INFO - [LGPL-2.1-or-later] 50/50 - rspeyer/soundtouch (333 stars)
+2026-01-05 21:23:20,349 - INFO - Collected 50 samples for LGPL-2.1-or-later
+2026-01-05 21:23:20,349 - INFO - 
+============================================================
+2026-01-05 21:23:20,349 - INFO - Processing 9/47: LGPL-3.0-or-later
+2026-01-05 21:23:20,349 - INFO - ============================================================
+2026-01-05 21:23:20,349 - INFO - Collecting samples for LGPL-3.0-or-later (target: 50)
+2026-01-05 21:23:29,167 - INFO - [LGPL-3.0-or-later] 1/50 - nautechsystems/nautilus_trader (17038 stars)
+2026-01-05 21:23:31,424 - INFO - [LGPL-3.0-or-later] 2/50 - wkhtmltopdf/wkhtmltopdf (14486 stars)
+2026-01-05 21:23:33,681 - INFO - [LGPL-3.0-or-later] 3/50 - abpframework/abp (14082 stars)
+2026-01-05 21:24:20,655 - INFO - [LGPL-3.0-or-later] 4/50 - PixiEditor/PixiEditor (6999 stars)
+2026-01-05 21:25:29,782 - INFO - [LGPL-3.0-or-later] 5/50 - tronprotocol/java-tron (4003 stars)
+2026-01-05 21:25:39,443 - INFO - [LGPL-3.0-or-later] 6/50 - latitude-dev/latitude-llm (3735 stars)
+2026-01-05 21:26:01,948 - INFO - [LGPL-3.0-or-later] 7/50 - grain-lang/grain (3402 stars)
+2026-01-05 21:26:25,214 - INFO - [LGPL-3.0-or-later] 8/50 - aui/artDialog (3140 stars)
+2026-01-05 21:26:31,212 - INFO - [LGPL-3.0-or-later] 9/50 - MaaXYZ/MaaFramework (3023 stars)
+2026-01-05 21:27:04,476 - INFO - [LGPL-3.0-or-later] 10/50 - aimeos/upscheme (2533 stars)
+2026-01-05 21:27:27,834 - INFO - [LGPL-3.0-or-later] 11/50 - IfcOpenShell/IfcOpenShell (2324 stars)
+2026-01-05 21:27:30,001 - INFO - [LGPL-3.0-or-later] 12/50 - Neutree/COMTool (2317 stars)
+2026-01-05 21:27:40,505 - INFO - [LGPL-3.0-or-later] 13/50 - lets-mica/mica (2236 stars)
+2026-01-05 21:27:51,108 - INFO - [LGPL-3.0-or-later] 14/50 - ethereum/ethereumj (2196 stars)
+2026-01-05 21:28:18,008 - INFO - [LGPL-3.0-or-later] 15/50 - moses-palmer/pynput (2073 stars)
+2026-01-05 21:28:45,032 - INFO - [LGPL-3.0-or-later] 16/50 - zsh2401/AutumnBox (1891 stars)
+2026-01-05 21:29:22,548 - INFO - [LGPL-3.0-or-later] 17/50 - VitalElement/AvalonStudio (1703 stars)
+2026-01-05 21:29:57,094 - INFO - [LGPL-3.0-or-later] 18/50 - fossasia/knittingpattern (1583 stars)
+2026-01-05 21:30:35,102 - INFO - [LGPL-3.0-or-later] 19/50 - kartograph/kartograph.js (1504 stars)
+2026-01-05 21:31:12,608 - INFO - [LGPL-3.0-or-later] 20/50 - liferay/alloy-editor (1412 stars)
+2026-01-05 21:32:49,539 - INFO - [LGPL-3.0-or-later] 21/50 - LSPosed/LSPlant (1181 stars)
+2026-01-05 21:34:07,041 - INFO - [LGPL-3.0-or-later] 22/50 - FEniCS/dolfinx (1033 stars)
+2026-01-05 21:35:14,557 - INFO - [LGPL-3.0-or-later] 23/50 - sidequestjs/sidequest (938 stars)
+2026-01-05 21:37:15,585 - INFO - [LGPL-3.0-or-later] 24/50 - Qihoo360/huststore (830 stars)
+2026-01-05 21:37:25,992 - INFO - [LGPL-3.0-or-later] 25/50 - sagoo-cloud/sagooiot (817 stars)
+2026-01-05 21:39:09,274 - INFO - [LGPL-3.0-or-later] 26/50 - qiguliuxing/dts-shop (726 stars)
+2026-01-05 21:39:46,783 - INFO - [LGPL-3.0-or-later] 27/50 - rsksmart/rskj (685 stars)
+2026-01-05 21:39:52,772 - INFO - [LGPL-3.0-or-later] 28/50 - OpenHFT/OpenHFT (678 stars)
+2026-01-05 21:40:05,534 - INFO - [LGPL-3.0-or-later] 29/50 - woboq/verdigris (670 stars)
+2026-01-05 21:40:39,293 - INFO - [LGPL-3.0-or-later] 30/50 - Benature/WordReview (643 stars)
+2026-01-05 21:40:46,798 - INFO - [LGPL-3.0-or-later] 31/50 - harfang3d/harfang3d (634 stars)
+2026-01-05 21:41:57,393 - INFO - [LGPL-3.0-or-later] 32/50 - omonimus1/geeks-for-geeks-solutions (599 stars)
+2026-01-05 21:42:25,900 - INFO - [LGPL-3.0-or-later] 33/50 - pa11y/pa11y-ci (577 stars)
+2026-01-05 21:42:59,674 - INFO - [LGPL-3.0-or-later] 34/50 - equinor/segyio (552 stars)
+2026-01-05 21:43:22,169 - INFO - [LGPL-3.0-or-later] 35/50 - moses-palmer/pystray (544 stars)
+2026-01-05 21:45:07,009 - INFO - [LGPL-3.0-or-later] 36/50 - SonarSource/sonarlint-visualstudio (490 stars)
+2026-01-05 21:45:15,268 - INFO - [LGPL-3.0-or-later] 37/50 - ethersphere/swarm (485 stars)
+2026-01-05 21:45:26,506 - INFO - [LGPL-3.0-or-later] 38/50 - appliedsec/pygeoip (481 stars)
+2026-01-05 21:45:51,270 - INFO - [LGPL-3.0-or-later] 39/50 - immunefi-team/forge-poc-templates (470 stars)
+2026-01-05 21:45:53,513 - INFO - [LGPL-3.0-or-later] 40/50 - cparker15/csv-to-json (469 stars)
+2026-01-05 21:46:24,271 - INFO - [LGPL-3.0-or-later] 41/50 - FoundryMC/Veil (457 stars)
+2026-01-05 21:47:14,544 - INFO - [LGPL-3.0-or-later] 42/50 - purescript-contrib/pulp (444 stars)
+2026-01-05 21:48:28,699 - INFO - [LGPL-3.0-or-later] 43/50 - NicoNex/echotron (415 stars)
+2026-01-05 21:48:33,225 - INFO - [LGPL-3.0-or-later] 44/50 - tosuapp/tosu (413 stars)
+2026-01-05 21:49:05,446 - INFO - [LGPL-3.0-or-later] 45/50 - architectury/architectury-api (404 stars)
+2026-01-05 21:50:51,232 - INFO - [LGPL-3.0-or-later] 46/50 - neithere/argh (379 stars)
+2026-01-05 21:51:02,500 - INFO - [LGPL-3.0-or-later] 47/50 - devbridge/BetterCMS (375 stars)
+2026-01-05 21:51:09,248 - INFO - [LGPL-3.0-or-later] 48/50 - aimeos/pagible (374 stars)
+2026-01-05 21:51:10,734 - INFO - [LGPL-3.0-or-later] 49/50 - klaytn/klaytn (373 stars)
+2026-01-05 21:51:16,745 - INFO - [LGPL-3.0-or-later] 50/50 - pytroll/pyresample (373 stars)
+2026-01-05 21:51:16,746 - INFO - Collected 50 samples for LGPL-3.0-or-later
+2026-01-05 21:51:16,746 - INFO - 
+============================================================
+2026-01-05 21:51:16,746 - INFO - Processing 10/47: OFL-1.1
+2026-01-05 21:51:16,747 - INFO - ============================================================
+2026-01-05 21:51:16,747 - INFO - Collecting samples for OFL-1.1 (target: 50)
+2026-01-05 21:51:16,747 - INFO - Already have 50 samples for OFL-1.1, skipping
+2026-01-05 21:51:16,747 - INFO - Collected 50 samples for OFL-1.1
+2026-01-05 21:51:16,747 - INFO - 
+============================================================
+2026-01-05 21:51:16,747 - INFO - Processing 11/47: GPL-3.0-only
+2026-01-05 21:51:16,747 - INFO - ============================================================
+2026-01-05 21:51:16,747 - INFO - Collecting samples for GPL-3.0-only (target: 50)
+2026-01-05 22:01:07,189 - INFO - Loaded 500 existing content hashes
+2026-01-05 22:01:07,190 - INFO - Starting collection for 47 licenses
+2026-01-05 22:01:07,190 - INFO - Target: 50 samples each
+2026-01-05 22:01:07,190 - INFO - 
+============================================================
+2026-01-05 22:01:07,190 - INFO - Processing 1/47: MIT
+2026-01-05 22:01:07,190 - INFO - ============================================================
+2026-01-05 22:01:07,190 - INFO - Collecting samples for MIT (target: 50)
+2026-01-05 22:01:07,190 - INFO - Already have 50 samples for MIT, skipping
+2026-01-05 22:01:07,190 - INFO - Collected 50 samples for MIT
+2026-01-05 22:01:07,190 - INFO - 
+============================================================
+2026-01-05 22:01:07,190 - INFO - Processing 2/47: Apache-2.0
+2026-01-05 22:01:07,190 - INFO - ============================================================
+2026-01-05 22:01:07,190 - INFO - Collecting samples for Apache-2.0 (target: 50)
+2026-01-05 22:01:07,191 - INFO - Already have 50 samples for Apache-2.0, skipping
+2026-01-05 22:01:07,191 - INFO - Collected 50 samples for Apache-2.0
+2026-01-05 22:01:07,191 - INFO - 
+============================================================
+2026-01-05 22:01:07,191 - INFO - Processing 3/47: GPL-3.0-or-later
+2026-01-05 22:01:07,191 - INFO - ============================================================
+2026-01-05 22:01:07,191 - INFO - Collecting samples for GPL-3.0-or-later (target: 50)
+2026-01-05 22:01:07,191 - INFO - Already have 50 samples for GPL-3.0-or-later, skipping
+2026-01-05 22:01:07,191 - INFO - Collected 50 samples for GPL-3.0-or-later
+2026-01-05 22:01:07,191 - INFO - 
+============================================================
+2026-01-05 22:01:07,191 - INFO - Processing 4/47: BSD-3-Clause
+2026-01-05 22:01:07,191 - INFO - ============================================================
+2026-01-05 22:01:07,191 - INFO - Collecting samples for BSD-3-Clause (target: 50)
+2026-01-05 22:01:07,192 - INFO - Already have 50 samples for BSD-3-Clause, skipping
+2026-01-05 22:01:07,192 - INFO - Collected 50 samples for BSD-3-Clause
+2026-01-05 22:01:07,192 - INFO - 
+============================================================
+2026-01-05 22:01:07,192 - INFO - Processing 5/47: BSD-2-Clause
+2026-01-05 22:01:07,192 - INFO - ============================================================
+2026-01-05 22:01:07,192 - INFO - Collecting samples for BSD-2-Clause (target: 50)
+2026-01-05 22:01:07,192 - INFO - Already have 50 samples for BSD-2-Clause, skipping
+2026-01-05 22:01:07,192 - INFO - Collected 50 samples for BSD-2-Clause
+2026-01-05 22:01:07,192 - INFO - 
+============================================================
+2026-01-05 22:01:07,193 - INFO - Processing 6/47: GPL-2.0-or-later
+2026-01-05 22:01:07,193 - INFO - ============================================================
+2026-01-05 22:01:07,193 - INFO - Collecting samples for GPL-2.0-or-later (target: 50)
+2026-01-05 22:01:07,193 - INFO - Already have 50 samples for GPL-2.0-or-later, skipping
+2026-01-05 22:01:07,193 - INFO - Collected 50 samples for GPL-2.0-or-later
+2026-01-05 22:01:07,193 - INFO - 
+============================================================
+2026-01-05 22:01:07,193 - INFO - Processing 7/47: ISC
+2026-01-05 22:01:07,193 - INFO - ============================================================
+2026-01-05 22:01:07,193 - INFO - Collecting samples for ISC (target: 50)
+2026-01-05 22:01:07,193 - INFO - Already have 50 samples for ISC, skipping
+2026-01-05 22:01:07,194 - INFO - Collected 50 samples for ISC
+2026-01-05 22:01:07,194 - INFO - 
+============================================================
+2026-01-05 22:01:07,194 - INFO - Processing 8/47: LGPL-2.1-or-later
+2026-01-05 22:01:07,194 - INFO - ============================================================
+2026-01-05 22:01:07,194 - INFO - Collecting samples for LGPL-2.1-or-later (target: 50)
+2026-01-05 22:01:07,194 - INFO - Already have 50 samples for LGPL-2.1-or-later, skipping
+2026-01-05 22:01:07,194 - INFO - Collected 50 samples for LGPL-2.1-or-later
+2026-01-05 22:01:07,194 - INFO - 
+============================================================
+2026-01-05 22:01:07,194 - INFO - Processing 9/47: LGPL-3.0-or-later
+2026-01-05 22:01:07,194 - INFO - ============================================================
+2026-01-05 22:01:07,195 - INFO - Collecting samples for LGPL-3.0-or-later (target: 50)
+2026-01-05 22:01:07,195 - INFO - Already have 50 samples for LGPL-3.0-or-later, skipping
+2026-01-05 22:01:07,195 - INFO - Collected 50 samples for LGPL-3.0-or-later
+2026-01-05 22:01:07,195 - INFO - 
+============================================================
+2026-01-05 22:01:07,195 - INFO - Processing 10/47: OFL-1.1
+2026-01-05 22:01:07,195 - INFO - ============================================================
+2026-01-05 22:01:07,195 - INFO - Collecting samples for OFL-1.1 (target: 50)
+2026-01-05 22:01:07,195 - INFO - Already have 50 samples for OFL-1.1, skipping
+2026-01-05 22:01:07,195 - INFO - Collected 50 samples for OFL-1.1
+2026-01-05 22:01:07,195 - INFO - 
+============================================================
+2026-01-05 22:01:07,195 - INFO - Skipping GPL-3.0-only - using GPL-3.0-or-later samples instead
+2026-01-05 22:01:07,196 - INFO - (GitHub doesn't distinguish -only from -or-later)
+2026-01-05 22:01:07,196 - INFO - ============================================================
+2026-01-05 22:01:07,196 - INFO - 
+============================================================
+2026-01-05 22:01:07,196 - INFO - Skipping GPL-2.0-only - using GPL-2.0-or-later samples instead
+2026-01-05 22:01:07,196 - INFO - (GitHub doesn't distinguish -only from -or-later)
+2026-01-05 22:01:07,196 - INFO - ============================================================
+2026-01-05 22:01:07,196 - INFO - 
+============================================================
+2026-01-05 22:01:07,196 - INFO - Skipping LGPL-2.1-only - using LGPL-2.1-or-later samples instead
+2026-01-05 22:01:07,196 - INFO - (GitHub doesn't distinguish -only from -or-later)
+2026-01-05 22:01:07,196 - INFO - ============================================================
+2026-01-05 22:01:07,196 - INFO - 
+============================================================
+2026-01-05 22:01:07,197 - INFO - Skipping LGPL-3.0-only - using LGPL-3.0-or-later samples instead
+2026-01-05 22:01:07,197 - INFO - (GitHub doesn't distinguish -only from -or-later)
+2026-01-05 22:01:07,197 - INFO - ============================================================
+2026-01-05 22:01:07,197 - INFO - 
+============================================================
+2026-01-05 22:01:07,197 - INFO - Processing 15/47: CC-BY-SA-4.0
+2026-01-05 22:01:07,197 - INFO - ============================================================
+2026-01-05 22:01:07,197 - INFO - Collecting samples for CC-BY-SA-4.0 (target: 50)
+2026-01-05 22:01:11,860 - INFO - [CC-BY-SA-4.0] 1/50 - jwasham/coding-interview-university (335640 stars)
+2026-01-05 22:01:14,095 - INFO - [CC-BY-SA-4.0] 2/50 - goldbergyoni/nodebestpractices (104893 stars)
+2026-01-05 22:01:25,373 - INFO - [CC-BY-SA-4.0] 3/50 - OWASP/CheatSheetSeries (31024 stars)
+2026-01-05 22:01:29,107 - INFO - [CC-BY-SA-4.0] 4/50 - dwmkerr/hacker-laws (26974 stars)
+2026-01-05 22:01:31,355 - INFO - [CC-BY-SA-4.0] 5/50 - imthenachoman/How-To-Secure-A-Linux-Server (23689 stars)
+2026-01-05 22:01:44,866 - INFO - [CC-BY-SA-4.0] 6/50 - dabeaz-course/python-mastery (12899 stars)
+2026-01-05 22:01:49,363 - INFO - [CC-BY-SA-4.0] 7/50 - OWASP/mastg (12636 stars)
+2026-01-05 22:02:05,848 - INFO - [CC-BY-SA-4.0] 8/50 - berzerk0/Probable-Wordlists (9167 stars)
+2026-01-05 22:02:19,379 - INFO - [CC-BY-SA-4.0] 9/50 - src-d/awesome-machine-learning-on-source-code (6498 stars)
+2026-01-05 22:02:25,364 - INFO - [CC-BY-SA-4.0] 10/50 - ddd-crew/ddd-starter-modelling-process (5541 stars)
+2026-01-05 22:02:27,634 - INFO - [CC-BY-SA-4.0] 11/50 - raspberrypi/documentation (5505 stars)
+2026-01-05 22:02:44,143 - INFO - [CC-BY-SA-4.0] 12/50 - tlbootcamp/tlroadmap (5119 stars)
+2026-01-05 22:03:13,386 - INFO - [CC-BY-SA-4.0] 13/50 - Overv/VulkanTutorial (3588 stars)
+2026-01-05 22:03:15,647 - INFO - [CC-BY-SA-4.0] 14/50 - NixOS/nix.dev (3533 stars)
+2026-01-05 22:03:52,540 - INFO - [CC-BY-SA-4.0] 15/50 - mojoaxel/awesome-regression-testing (2359 stars)
+2026-01-05 22:03:56,172 - INFO - [CC-BY-SA-4.0] 16/50 - OWASP/masvs (2305 stars)
+2026-01-05 22:03:56,629 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/yu-steven/openit/license
+2026-01-05 22:04:02,175 - INFO - [CC-BY-SA-4.0] 17/50 - web-standards/dictionary (2217 stars)
+2026-01-05 22:04:31,000 - INFO - [CC-BY-SA-4.0] 18/50 - braindefender/KLP-Lame-Keycaps (1826 stars)
+2026-01-05 22:04:54,281 - INFO - [CC-BY-SA-4.0] 19/50 - hadley/stats337 (1620 stars)
+2026-01-05 22:06:40,830 - INFO - [CC-BY-SA-4.0] 20/50 - RedHatOfficial/RedHatOfficial.github.io (892 stars)
+2026-01-05 22:07:01,069 - INFO - [CC-BY-SA-4.0] 21/50 - misakaio/chnroutes2 (807 stars)
+2026-01-05 22:07:34,842 - INFO - [CC-BY-SA-4.0] 22/50 - sentinel-hub/custom-scripts (691 stars)
+2026-01-05 22:07:38,572 - INFO - [CC-BY-SA-4.0] 23/50 - retro-esp32/RetroESP32 (686 stars)
+2026-01-05 22:07:49,117 - INFO - [CC-BY-SA-4.0] 24/50 - Miserlou/dnd-tldr (665 stars)
+2026-01-05 22:07:51,347 - INFO - [CC-BY-SA-4.0] 25/50 - gregkh/kernel-development (659 stars)
+2026-01-05 22:07:56,610 - INFO - [CC-BY-SA-4.0] 26/50 - Techtonica/curriculum (646 stars)
+2026-01-05 22:08:19,885 - INFO - [CC-BY-SA-4.0] 27/50 - deobald/vipassana-for-hackers (595 stars)
+2026-01-05 22:08:55,133 - INFO - [CC-BY-SA-4.0] 28/50 - KhronosGroup/syclacademy (522 stars)
+2026-01-05 22:09:00,401 - INFO - [CC-BY-SA-4.0] 29/50 - fal-ai/aura-sr (510 stars)
+2026-01-05 22:09:56,655 - INFO - [CC-BY-SA-4.0] 30/50 - rocky-linux/documentation (439 stars)
+2026-01-05 22:10:32,691 - INFO - [CC-BY-SA-4.0] 31/50 - StatProofBook/StatProofBook.github.io (397 stars)
+2026-01-05 22:10:46,946 - INFO - [CC-BY-SA-4.0] 32/50 - darhonbek/resume_templates (386 stars)
+2026-01-05 22:11:13,562 - INFO - [CC-BY-SA-4.0] 33/50 - StonedEdge/Retro-Lite-CM4 (368 stars)
+2026-01-05 22:11:29,310 - INFO - [CC-BY-SA-4.0] 34/50 - MaggieAppleton/react-metaphors-slides (361 stars)
+2026-01-05 22:11:56,324 - INFO - [CC-BY-SA-4.0] 35/50 - ElliotKillick/operating-system-design-review (336 stars)
+2026-01-05 22:12:43,602 - INFO - [CC-BY-SA-4.0] 36/50 - soupi/learn-haskell-blog-generator (308 stars)
+2026-01-05 22:12:45,081 - INFO - [CC-BY-SA-4.0] 37/50 - arduino/docs-content (307 stars)
+2026-01-05 22:12:59,350 - INFO - [CC-BY-SA-4.0] 38/50 - umutphp/famous-bugs (297 stars)
+2026-01-05 22:13:47,353 - INFO - [CC-BY-SA-4.0] 39/50 - tomodachi94/awesome-computercraft (268 stars)
+2026-01-05 22:14:53,887 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/cogsec-collaborative/AMITT/license
+2026-01-05 22:14:57,864 - INFO - [CC-BY-SA-4.0] 40/50 - udacity/CppND-Capstone-Snake-Game (238 stars)
+2026-01-05 22:15:29,392 - INFO - [CC-BY-SA-4.0] 41/50 - AI-FREE-Team/Traditional-Chinese-Handwriting-Dataset (223 stars)
+2026-01-05 22:15:56,378 - INFO - [CC-BY-SA-4.0] 42/50 - JimmyLing233/Github-Student-Certification-Guide (214 stars)
+2026-01-05 22:17:06,185 - INFO - [CC-BY-SA-4.0] 43/50 - solokeys/solo-hw (192 stars)
+2026-01-05 22:17:13,689 - INFO - [CC-BY-SA-4.0] 44/50 - pfalcon/awesome-micropython (188 stars)
+2026-01-05 22:17:15,918 - INFO - [CC-BY-SA-4.0] 45/50 - free-pdk/easy-pdk-programmer-hardware (187 stars)
+2026-01-05 22:18:21,553 - INFO - [CC-BY-SA-4.0] 46/50 - bebasid/KominFudge (173 stars)
+2026-01-05 22:18:35,063 - INFO - [CC-BY-SA-4.0] 47/50 - learnlatex/learnlatex.github.io (170 stars)
+2026-01-05 22:18:44,828 - INFO - [CC-BY-SA-4.0] 48/50 - armel/uv-k5-chirp-driver (167 stars)
+2026-01-05 22:18:52,302 - INFO - [CC-BY-SA-4.0] 49/50 - openglbook/openglbook.com (164 stars)
+2026-01-05 22:18:53,844 - INFO - [CC-BY-SA-4.0] 50/50 - SinsOfSeven/TexFx (164 stars)
+2026-01-05 22:18:53,844 - INFO - Collected 50 samples for CC-BY-SA-4.0
+2026-01-05 22:18:53,845 - INFO - 
+============================================================
+2026-01-05 22:18:53,845 - INFO - Processing 16/47: Unlicense
+2026-01-05 22:18:53,845 - INFO - ============================================================
+2026-01-05 22:18:53,845 - INFO - Collecting samples for Unlicense (target: 50)
+2026-01-05 22:19:00,004 - INFO - [Unlicense] 1/50 - yt-dlp/yt-dlp (140731 stars)
+2026-01-05 22:19:06,768 - INFO - [Unlicense] 2/50 - Anduin2017/HowToCook (96846 stars)
+2026-01-05 22:19:17,283 - INFO - [Unlicense] 3/50 - pqrs-org/Karabiner-Elements (21253 stars)
+2026-01-05 22:19:22,510 - INFO - [Unlicense] 4/50 - othneildrew/Best-README-Template (15758 stars)
+2026-01-05 22:19:27,028 - INFO - [Unlicense] 5/50 - dwyl/english-words (11852 stars)
+2026-01-05 22:20:18,511 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/amosgyamfi/open-swiftui-animations/license
+2026-01-05 22:20:57,074 - INFO - [Unlicense] 6/50 - jslint-org/jslint (3653 stars)
+2026-01-05 22:21:48,090 - INFO - [Unlicense] 7/50 - ata4/disunity (2710 stars)
+2026-01-05 22:23:12,981 - INFO - [Unlicense] 8/50 - mxcl/swift-sh (1880 stars)
+2026-01-05 22:24:52,015 - INFO - [Unlicense] 9/50 - fossasia/sciencehack-artwork (1489 stars)
+2026-01-05 22:27:03,726 - INFO - [Unlicense] 10/50 - Naunter/BT_BlockLists (1143 stars)
+2026-01-05 22:27:20,212 - INFO - [Unlicense] 11/50 - omrilotan/isbot (1111 stars)
+2026-01-05 22:27:51,749 - INFO - [Unlicense] 12/50 - paul-nameless/tg (1072 stars)
+2026-01-05 22:29:05,282 - INFO - [Unlicense] 13/50 - dbr/tvnamer (943 stars)
+2026-01-05 22:29:43,291 - INFO - [Unlicense] 14/50 - cl21/cl21 (920 stars)
+2026-01-05 22:30:44,824 - INFO - [Unlicense] 15/50 - cybertronai/imagenet18_old (845 stars)
+2026-01-05 22:32:36,646 - INFO - [Unlicense] 16/50 - fsprojects/FSharpx.Extras (701 stars)
+2026-01-05 22:37:45,537 - INFO - [Unlicense] 17/50 - robertkleffner/mariohtml5 (516 stars)
+2026-01-05 22:39:57,986 - INFO - [Unlicense] 18/50 - mermeroo/V2RAY-CLASH-BASE64-Subscription.Links (463 stars)
+2026-01-05 22:40:12,988 - INFO - [Unlicense] 19/50 - tylerneylon/termtris (460 stars)
+2026-01-05 22:41:40,798 - INFO - [Unlicense] 20/50 - SwiftOnSecurity/SwiftFilter (420 stars)
+2026-01-05 22:44:40,981 - INFO - [Unlicense] 21/50 - catprisbrey/Cats-Godot4-Modular-Souls-like-Template (369 stars)
+2026-01-05 22:44:58,240 - INFO - [Unlicense] 22/50 - ollelogdahl/ConsoleGameEngine (366 stars)
+2026-01-05 22:46:06,497 - INFO - [Unlicense] 23/50 - Broxxar/PixelArtPipeline (348 stars)
+2026-01-05 22:47:25,970 - INFO - [Unlicense] 24/50 - jedda/OSX-Monitoring-Tools (332 stars)
+2026-01-05 22:50:42,515 - INFO - [Unlicense] 25/50 - yihui/hugo-ivy (297 stars)
+2026-01-05 22:53:44,825 - INFO - Collected 25 samples for Unlicense
+2026-01-05 22:53:44,825 - INFO - 
+============================================================
+2026-01-05 22:53:44,825 - INFO - Processing 17/47: CC0-1.0
+2026-01-05 22:53:44,825 - INFO - ============================================================
+2026-01-05 22:53:44,825 - INFO - Collecting samples for CC0-1.0 (target: 50)
+2026-01-05 22:53:49,485 - INFO - [CC0-1.0] 1/50 - sindresorhus/awesome (427451 stars)
+2026-01-05 22:54:42,778 - INFO - [CC0-1.0] 2/50 - simple-icons/simple-icons (24115 stars)
+2026-01-05 22:55:08,275 - INFO - [CC0-1.0] 3/50 - aniftyco/awesome-tailwindcss (14801 stars)
+2026-01-05 22:55:17,277 - INFO - [CC0-1.0] 4/50 - neutraltone/awesome-stock-resources (13870 stars)
+2026-01-05 22:55:36,802 - INFO - [CC0-1.0] 5/50 - electron/minimal-repro (11504 stars)
+2026-01-05 22:56:43,461 - INFO - [CC0-1.0] 6/50 - json-api/json-api (7671 stars)
+2026-01-05 22:57:48,575 - INFO - [CC0-1.0] 7/50 - csstools/sanitize.css (5282 stars)
+2026-01-05 23:00:45,919 - INFO - [CC0-1.0] 8/50 - kba/awesome-ocr (3077 stars)
+2026-01-05 23:01:04,666 - INFO - [CC0-1.0] 9/50 - NixOS/nixos-hardware (2874 stars)
+2026-01-05 23:01:48,201 - INFO - [CC0-1.0] 10/50 - phodal/growth-in-action (2503 stars)
+2026-01-05 23:02:00,922 - INFO - [CC0-1.0] 11/50 - iipc/awesome-web-archiving (2430 stars)
+2026-01-05 23:02:51,970 - INFO - [CC0-1.0] 12/50 - johnjago/awesome-free-software (2183 stars)
+2026-01-05 23:03:25,744 - INFO - [CC0-1.0] 13/50 - github/platform-samples (2090 stars)
+2026-01-05 23:04:12,556 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/SizheAn/PanoHead/license
+2026-01-05 23:06:13,592 - INFO - [CC0-1.0] 14/50 - nayafia/microgrants (1654 stars)
+2026-01-05 23:07:22,630 - INFO - [CC0-1.0] 15/50 - burningtree/awesome-json (1507 stars)
+2026-01-05 23:08:11,128 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/mdn/web-speech-api/license
+2026-01-05 23:09:17,563 - INFO - [CC0-1.0] 16/50 - flame-engine/awesome-flame (1285 stars)
+2026-01-05 23:09:53,458 - INFO - [CC0-1.0] 17/50 - BlakeRMills/MetBrewer (1224 stars)
+2026-01-05 23:09:55,691 - INFO - [CC0-1.0] 18/50 - glauberfc/awesome-react-hooks (1222 stars)
+2026-01-05 23:09:56,189 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/mdn/webgl-examples/license
+2026-01-05 23:10:34,596 - INFO - [CC0-1.0] 19/50 - forcedotcom/postman-salesforce-apis (1164 stars)
+2026-01-05 23:11:16,612 - INFO - [CC0-1.0] 20/50 - zaquestion/lab (1121 stars)
+2026-01-05 23:11:33,173 - INFO - [CC0-1.0] 21/50 - ethereum/execution-specs (1091 stars)
+2026-01-05 23:12:24,135 - INFO - [CC0-1.0] 22/50 - irazasyed/awesome-cloudflare (1010 stars)
+2026-01-05 23:12:58,731 - INFO - [CC0-1.0] 23/50 - mdn/samples-server (967 stars)
+2026-01-05 23:14:02,602 - INFO - [CC0-1.0] 24/50 - BubuAnabelas/awesome-markdown (912 stars)
+2026-01-05 23:14:47,642 - INFO - [CC0-1.0] 25/50 - mayoff/uiimage-from-animated-gif (876 stars)
+2026-01-05 23:15:08,632 - INFO - [CC0-1.0] 26/50 - tbrugz/geodata-br (861 stars)
+2026-01-05 23:15:43,902 - INFO - [CC0-1.0] 27/50 - Trilarion/opensourcegames (842 stars)
+2026-01-05 23:16:30,441 - INFO - [CC0-1.0] 28/50 - greggman/better-unity-webgl-template (794 stars)
+2026-01-05 23:17:31,733 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/mdn/sw-test/license
+2026-01-05 23:17:43,932 - INFO - [CC0-1.0] 29/50 - RyanZim/awesome-npm-scripts (741 stars)
+2026-01-05 23:18:11,429 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/mdn/simple-web-worker/license
+2026-01-05 23:19:12,954 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/soywiz-archive/klock/license
+2026-01-05 23:19:49,990 - INFO - [CC0-1.0] 30/50 - Orange-Cyberdefense/awesome-industrial-protocols (650 stars)
+2026-01-05 23:20:40,361 - INFO - [CC0-1.0] 31/50 - PlayForm/Compress (621 stars)
+2026-01-05 23:22:43,406 - INFO - [CC0-1.0] 32/50 - gongminmin/awesome-aigc (567 stars)
+2026-01-05 23:24:24,217 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/xbeat/Machine-Learning/license
+2026-01-05 23:24:30,507 - INFO - [CC0-1.0] 33/50 - stylelint/awesome-stylelint (525 stars)
+2026-01-05 23:24:58,712 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/mdn/fetch-examples/license
+2026-01-05 23:25:02,765 - INFO - [CC0-1.0] 34/50 - github/innovationgraph (512 stars)
+2026-01-05 23:25:58,281 - INFO - [CC0-1.0] 35/50 - PurpleBooth/a-good-readme-template (492 stars)
+2026-01-05 23:26:16,039 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/mdn/web-dictaphone/license
+2026-01-05 23:26:26,034 - INFO - Collected 35 samples for CC0-1.0
+2026-01-05 23:26:26,034 - INFO - 
+============================================================
+2026-01-05 23:26:26,034 - INFO - Processing 18/47: MPL-2.0
+2026-01-05 23:26:26,035 - INFO - ============================================================
+2026-01-05 23:26:26,035 - INFO - Collecting samples for MPL-2.0 (target: 50)
+2026-01-05 23:26:32,668 - INFO - [MPL-2.0] 1/50 - syncthing/syncthing (78784 stars)
+2026-01-05 23:26:34,182 - INFO - [MPL-2.0] 2/50 - coqui-ai/TTS (44128 stars)
+2026-01-05 23:26:47,664 - INFO - [MPL-2.0] 3/50 - opentofu/opentofu (27496 stars)
+2026-01-05 23:26:52,190 - INFO - [MPL-2.0] 4/50 - terrastruct/d2 (22811 stars)
+2026-01-05 23:26:54,425 - INFO - [MPL-2.0] 5/50 - valeriansaliou/sonic (21085 stars)
+2026-01-05 23:26:56,679 - INFO - [MPL-2.0] 6/50 - vectordotdev/vector (21033 stars)
+2026-01-05 23:27:07,201 - INFO - [MPL-2.0] 7/50 - wtfutil/wtf (16600 stars)
+2026-01-05 23:27:31,214 - INFO - [MPL-2.0] 8/50 - hashicorp/terraform-provider-aws (10666 stars)
+2026-01-05 23:27:45,419 - INFO - [MPL-2.0] 9/50 - hashicorp/raft (8888 stars)
+2026-01-05 23:27:46,949 - INFO - [MPL-2.0] 10/50 - artilleryio/artillery (8846 stars)
+2026-01-05 23:27:55,991 - INFO - [MPL-2.0] 11/50 - doublespeakgames/adarkroom (7920 stars)
+2026-01-05 23:28:01,955 - INFO - [MPL-2.0] 12/50 - floccusaddon/floccus (7502 stars)
+2026-01-05 23:28:08,728 - INFO - [MPL-2.0] 13/50 - jsfiddle/togetherjs (7013 stars)
+2026-01-05 23:28:22,952 - INFO - [MPL-2.0] 14/50 - Famous/famous (6239 stars)
+2026-01-05 23:28:30,442 - INFO - [MPL-2.0] 15/50 - hashicorp/go-plugin (5814 stars)
+2026-01-05 23:28:32,020 - INFO - [MPL-2.0] 16/50 - hashicorp/hcl (5762 stars)
+2026-01-05 23:28:37,996 - INFO - [MPL-2.0] 17/50 - letsencrypt/boulder (5608 stars)
+2026-01-05 23:28:47,727 - INFO - [MPL-2.0] 18/50 - toeverything/blocksuite (5455 stars)
+2026-01-05 23:28:51,493 - INFO - [MPL-2.0] 19/50 - clientIO/joint (5165 stars)
+2026-01-05 23:28:53,083 - INFO - [MPL-2.0] 20/50 - openbao/openbao (5158 stars)
+2026-01-05 23:28:58,232 - INFO - [MPL-2.0] 21/50 - hashicorp/terraform-cdk (5087 stars)
+2026-01-05 23:29:03,450 - INFO - [MPL-2.0] 22/50 - hashicorp/golang-lru (4914 stars)
+2026-01-05 23:29:06,573 - INFO - [MPL-2.0] 23/50 - hashicorp/terraform-provider-azurerm (4879 stars)
+2026-01-05 23:29:07,993 - INFO - [MPL-2.0] 24/50 - hashicorp/consul-template (4828 stars)
+2026-01-05 23:29:16,996 - INFO - [MPL-2.0] 25/50 - XTLS/REALITY (4632 stars)
+2026-01-05 23:29:23,749 - INFO - [MPL-2.0] 26/50 - kanidm/kanidm (4395 stars)
+2026-01-05 23:29:49,205 - INFO - [MPL-2.0] 27/50 - status-im/status-legacy (4016 stars)
+2026-01-05 23:29:51,419 - INFO - [MPL-2.0] 28/50 - hashicorp/memberlist (3990 stars)
+2026-01-05 23:29:55,967 - INFO - [MPL-2.0] 29/50 - bilibili-helper/bilibili-helper-o (3911 stars)
+2026-01-05 23:30:35,009 - INFO - [MPL-2.0] 30/50 - rubinius/rubinius (3094 stars)
+2026-01-05 23:30:40,235 - INFO - [MPL-2.0] 31/50 - hashicorp/next-mdx-remote (3056 stars)
+2026-01-05 23:31:20,749 - INFO - [MPL-2.0] 32/50 - dwyl/learn-tdd (2769 stars)
+2026-01-05 23:31:40,985 - INFO - [MPL-2.0] 33/50 - hashicorp/go-multierror (2536 stars)
+2026-01-05 23:32:08,903 - INFO - [MPL-2.0] 34/50 - kwwwvagaa/NetWinformControl (2384 stars)
+2026-01-05 23:32:16,419 - INFO - [MPL-2.0] 35/50 - apilayer/restcountries (2268 stars)
+2026-01-05 23:32:22,403 - INFO - [MPL-2.0] 36/50 - sienori/Tab-Session-Manager (2216 stars)
+2026-01-05 23:32:50,151 - INFO - [MPL-2.0] 37/50 - phw198/OutlookGoogleCalendarSync (2011 stars)
+2026-01-05 23:33:17,799 - INFO - [MPL-2.0] 38/50 - Famous/famous-angular (1910 stars)
+2026-01-05 23:33:23,054 - INFO - [MPL-2.0] 39/50 - hashicorp-forge/hermes (1874 stars)
+2026-01-05 23:33:29,093 - INFO - [MPL-2.0] 40/50 - Azure/aztfexport (1852 stars)
+2026-01-05 23:33:33,525 - INFO - [MPL-2.0] 41/50 - trynova/nova (1842 stars)
+2026-01-05 23:33:41,774 - INFO - [MPL-2.0] 42/50 - hashicorp/go-getter (1788 stars)
+2026-01-05 23:34:23,800 - INFO - [MPL-2.0] 43/50 - jab/bidict (1570 stars)
+2026-01-05 23:35:24,618 - INFO - [MPL-2.0] 44/50 - runevision/Dither3D (1403 stars)
+2026-01-05 23:36:13,391 - INFO - [MPL-2.0] 45/50 - vercel/style-guide (1315 stars)
+2026-01-05 23:36:54,836 - INFO - [MPL-2.0] 46/50 - hashicorp/vault-helm (1220 stars)
+2026-01-05 23:36:58,603 - INFO - [MPL-2.0] 47/50 - pixelspark/sushitrain (1203 stars)
+2026-01-05 23:37:24,865 - INFO - [MPL-2.0] 48/50 - paragonie/halite (1152 stars)
+2026-01-05 23:37:39,833 - INFO - [MPL-2.0] 49/50 - hashicorp/terraform-mcp-server (1119 stars)
+2026-01-05 23:37:54,834 - INFO - [MPL-2.0] 50/50 - hashicorp/go-immutable-radix (1081 stars)
+2026-01-05 23:37:54,835 - INFO - Collected 50 samples for MPL-2.0
+2026-01-05 23:37:54,835 - INFO - 
+============================================================
+2026-01-05 23:37:54,835 - INFO - Processing 19/47: PostgreSQL
+2026-01-05 23:37:54,836 - INFO - ============================================================
+2026-01-05 23:37:54,836 - INFO - Collecting samples for PostgreSQL (target: 50)
+2026-01-05 23:37:59,962 - INFO - [PostgreSQL] 1/50 - timescale/pgai (5595 stars)
+2026-01-05 23:38:01,378 - INFO - [PostgreSQL] 2/50 - pgmq/pgmq (4309 stars)
+2026-01-05 23:38:03,617 - INFO - [PostgreSQL] 3/50 - darold/pgbadger (3903 stars)
+2026-01-05 23:38:05,118 - INFO - [PostgreSQL] 4/50 - npgsql/npgsql (3631 stars)
+2026-01-05 23:38:06,614 - INFO - [PostgreSQL] 5/50 - citusdata/pg_cron (3610 stars)
+2026-01-05 23:38:08,898 - INFO - [PostgreSQL] 6/50 - dalibo/pev2 (3292 stars)
+2026-01-05 23:38:11,121 - INFO - [PostgreSQL] 7/50 - dalibo/pg_activity (2957 stars)
+2026-01-05 23:38:12,637 - INFO - [PostgreSQL] 8/50 - timescale/pgvectorscale (2756 stars)
+2026-01-05 23:38:16,368 - INFO - [PostgreSQL] 9/50 - darold/pgFormatter (1889 stars)
+2026-01-05 23:38:17,881 - INFO - [PostgreSQL] 10/50 - npgsql/efcore.pg (1786 stars)
+2026-01-05 23:38:19,381 - INFO - [PostgreSQL] 11/50 - supabase/index_advisor (1697 stars)
+2026-01-05 23:38:21,652 - INFO - [PostgreSQL] 12/50 - supabase/postgres (1669 stars)
+2026-01-05 23:38:23,148 - INFO - [PostgreSQL] 13/50 - tcdi/plrust (1374 stars)
+2026-01-05 23:38:25,394 - INFO - [PostgreSQL] 14/50 - powa-team/powa (817 stars)
+2026-01-05 23:38:27,636 - INFO - [PostgreSQL] 15/50 - Segfault-Inc/Multicorn (703 stars)
+2026-01-05 23:38:29,903 - INFO - [PostgreSQL] 16/50 - yandex/pgmigrate (660 stars)
+2026-01-05 23:38:32,241 - INFO - [PostgreSQL] 17/50 - supabase/pg_crdt (639 stars)
+2026-01-05 23:38:33,662 - INFO - [PostgreSQL] 18/50 - paradedb/pg_analytics (528 stars)
+2026-01-05 23:38:35,912 - INFO - [PostgreSQL] 19/50 - gavinwahl/postgres-json-schema (505 stars)
+2026-01-05 23:38:38,172 - INFO - [PostgreSQL] 20/50 - Abstrct/Schemaverse (420 stars)
+2026-01-05 23:38:39,652 - INFO - [PostgreSQL] 21/50 - ChuckHend/pg_timeseries (405 stars)
+2026-01-05 23:38:41,902 - INFO - [PostgreSQL] 22/50 - adjust/parquet_fdw (385 stars)
+2026-01-05 23:38:45,641 - INFO - [PostgreSQL] 23/50 - darold/pgcluu (345 stars)
+2026-01-05 23:38:49,408 - INFO - [PostgreSQL] 24/50 - xocolatl/periods (307 stars)
+2026-01-05 23:38:51,663 - INFO - [PostgreSQL] 25/50 - yandex/ozo (231 stars)
+2026-01-05 23:38:53,898 - INFO - [PostgreSQL] 26/50 - dalibo/ldap2pg (230 stars)
+2026-01-05 23:38:55,398 - INFO - [PostgreSQL] 27/50 - CrunchyData/pg_incremental (216 stars)
+2026-01-05 23:38:57,647 - INFO - [PostgreSQL] 28/50 - pgsentinel/pgsentinel (187 stars)
+2026-01-05 23:38:59,937 - INFO - [PostgreSQL] 29/50 - OPMDG/check_pgactivity (179 stars)
+2026-01-05 23:39:02,157 - INFO - [PostgreSQL] 30/50 - RhodiumToad/ip4r (164 stars)
+2026-01-05 23:39:04,426 - INFO - [PostgreSQL] 31/50 - dverite/postgresql-functions (162 stars)
+2026-01-05 23:39:05,903 - INFO - [PostgreSQL] 32/50 - Brick-Abode/pldotnet (162 stars)
+2026-01-05 23:39:08,252 - INFO - [PostgreSQL] 33/50 - OPMDG/opm-core (146 stars)
+2026-01-05 23:39:09,663 - INFO - [PostgreSQL] 34/50 - timescale/pgspot (124 stars)
+2026-01-05 23:39:11,917 - INFO - [PostgreSQL] 35/50 - adjust/kafka_fdw (111 stars)
+2026-01-05 23:39:14,177 - INFO - [PostgreSQL] 36/50 - google/pg_page_verification (110 stars)
+2026-01-05 23:39:16,403 - INFO - [PostgreSQL] 37/50 - daamien/PostgreSQL-Dashboard (100 stars)
+2026-01-05 23:39:18,673 - INFO - [PostgreSQL] 38/50 - DrPostgres/pg_plan_guarantee (95 stars)
+2026-01-05 23:39:20,922 - INFO - [PostgreSQL] 39/50 - zombodb/postgres-parser (94 stars)
+2026-01-05 23:39:22,431 - INFO - [PostgreSQL] 40/50 - dverite/postgres-uuidv7-sql (93 stars)
+2026-01-05 23:39:24,682 - INFO - [PostgreSQL] 41/50 - tvondra/tdigest (93 stars)
+2026-01-05 23:39:26,208 - INFO - [PostgreSQL] 42/50 - pgEdge/snowflake (85 stars)
+2026-01-05 23:39:28,452 - INFO - [PostgreSQL] 43/50 - lzlabs/pg_dumpbinary (85 stars)
+2026-01-05 23:39:29,921 - INFO - [PostgreSQL] 44/50 - dalibo/explain.dalibo.com (76 stars)
+2026-01-05 23:39:32,261 - INFO - [PostgreSQL] 45/50 - powa-team/powa-archivist (71 stars)
+2026-01-05 23:39:33,650 - INFO - [PostgreSQL] 46/50 - npgsql/EntityFramework6.Npgsql (69 stars)
+2026-01-05 23:39:35,937 - INFO - [PostgreSQL] 47/50 - HexaCluster/credcheck (68 stars)
+2026-01-05 23:39:39,683 - INFO - [PostgreSQL] 48/50 - rjuju/pg_track_settings (53 stars)
+2026-01-05 23:39:42,679 - INFO - [PostgreSQL] 49/50 - theseus-rs/postgresql-binaries (47 stars)
+2026-01-05 23:39:45,675 - INFO - [PostgreSQL] 50/50 - pgEdge/lolor (44 stars)
+2026-01-05 23:39:45,676 - INFO - Collected 50 samples for PostgreSQL
+2026-01-05 23:39:45,676 - INFO - 
+============================================================
+2026-01-05 23:39:45,677 - INFO - Processing 20/47: Zlib
+2026-01-05 23:39:45,677 - INFO - ============================================================
+2026-01-05 23:39:45,677 - INFO - Collecting samples for Zlib (target: 50)
+2026-01-05 23:39:50,843 - INFO - [Zlib] 1/50 - portainer/portainer (36052 stars)
+2026-01-05 23:39:53,082 - INFO - [Zlib] 2/50 - raysan5/raylib (30112 stars)
+2026-01-05 23:39:55,335 - INFO - [Zlib] 3/50 - doitsujin/dxvk (16299 stars)
+2026-01-05 23:39:56,828 - INFO - [Zlib] 4/50 - nicbarker/clay (16252 stars)
+2026-01-05 23:39:59,083 - INFO - [Zlib] 5/50 - glfw/glfw (14549 stars)
+2026-01-05 23:40:00,583 - INFO - [Zlib] 6/50 - libsdl-org/SDL (14506 stars)
+2026-01-05 23:40:02,845 - INFO - [Zlib] 7/50 - SFML/SFML (11548 stars)
+2026-01-05 23:40:05,099 - INFO - [Zlib] 8/50 - odin-lang/Odin (9518 stars)
+2026-01-05 23:40:07,328 - INFO - [Zlib] 9/50 - floooh/sokol (9412 stars)
+2026-01-05 23:40:09,603 - INFO - [Zlib] 10/50 - progschj/ThreadPool (8644 stars)
+2026-01-05 23:40:11,900 - INFO - [Zlib] 11/50 - gibbed/SteamAchievementManager (7613 stars)
+2026-01-05 23:40:13,340 - INFO - [Zlib] 12/50 - recastnavigation/recastnavigation (7468 stars)
+2026-01-05 23:40:15,575 - INFO - [Zlib] 13/50 - michaeltyson/TPKeyboardAvoiding (5802 stars)
+2026-01-05 23:40:17,852 - INFO - [Zlib] 14/50 - leethomason/tinyxml2 (5679 stars)
+2026-01-05 23:40:20,083 - INFO - [Zlib] 15/50 - memononen/nanovg (5544 stars)
+2026-01-05 23:40:22,335 - INFO - [Zlib] 16/50 - nanopb/nanopb (5149 stars)
+2026-01-05 23:40:24,596 - INFO - [Zlib] 17/50 - kardianos/service (4757 stars)
+2026-01-05 23:40:26,839 - INFO - [Zlib] 18/50 - raysan5/raygui (4577 stars)
+2026-01-05 23:40:29,112 - INFO - [Zlib] 19/50 - asmjit/asmjit (4397 stars)
+2026-01-05 23:40:31,339 - INFO - [Zlib] 20/50 - isec-tugraz/meltdown (4162 stars)
+2026-01-05 23:40:32,860 - INFO - [Zlib] 21/50 - armory3d/armory (3244 stars)
+2026-01-05 23:40:35,115 - INFO - [Zlib] 22/50 - aardappel/treesheets (2932 stars)
+2026-01-05 23:40:37,369 - INFO - [Zlib] 23/50 - pwmt/zathura (2864 stars)
+2026-01-05 23:40:38,857 - INFO - [Zlib] 24/50 - pmndrs/postprocessing (2677 stars)
+2026-01-05 23:40:43,382 - INFO - [Zlib] 25/50 - gree/unity-webview (2547 stars)
+2026-01-05 23:40:45,598 - INFO - [Zlib] 26/50 - orlp/pdqsort (2461 stars)
+2026-01-05 23:40:47,902 - INFO - [Zlib] 27/50 - sbstp/kubie (2410 stars)
+2026-01-05 23:40:49,356 - INFO - [Zlib] 28/50 - ErsatzTV/ErsatzTV (2402 stars)
+2026-01-05 23:40:51,600 - INFO - [Zlib] 29/50 - gen2brain/raylib-go (2307 stars)
+2026-01-05 23:40:53,100 - INFO - [Zlib] 30/50 - zotify-dev/zotify (2293 stars)
+2026-01-05 23:40:55,375 - INFO - [Zlib] 31/50 - lvandeve/lodepng (2274 stars)
+2026-01-05 23:40:57,615 - INFO - [Zlib] 32/50 - codeplea/genann (2225 stars)
+2026-01-05 23:40:59,869 - INFO - [Zlib] 33/50 - kimci86/bkcrack (2050 stars)
+2026-01-05 23:41:01,359 - INFO - [Zlib] 34/50 - ZigEmbeddedGroup/microzig (1985 stars)
+2026-01-05 23:41:03,595 - INFO - [Zlib] 35/50 - libharu/libharu (1933 stars)
+2026-01-05 23:41:08,113 - INFO - [Zlib] 36/50 - dougbinks/enkiTS (1920 stars)
+2026-01-05 23:41:10,377 - INFO - [Zlib] 37/50 - memononen/nanosvg (1914 stars)
+2026-01-05 23:41:12,629 - INFO - [Zlib] 38/50 - zlib-ng/zlib-ng (1914 stars)
+2026-01-05 23:41:14,116 - INFO - [Zlib] 39/50 - chrisbenincasa/tunarr (1882 stars)
+2026-01-05 23:41:16,370 - INFO - [Zlib] 40/50 - blend2d/blend2d (1863 stars)
+2026-01-05 23:41:18,608 - INFO - [Zlib] 41/50 - codeplea/tinyexpr (1835 stars)
+2026-01-05 23:41:20,968 - INFO - [Zlib] 42/50 - cmuratori/meow_hash (1798 stars)
+2026-01-05 23:41:23,112 - INFO - [Zlib] 43/50 - hugoam/two (1721 stars)
+2026-01-05 23:41:26,871 - INFO - [Zlib] 44/50 - DanielChappuis/reactphysics3d (1695 stars)
+2026-01-05 23:41:29,125 - INFO - [Zlib] 45/50 - orx/orx (1661 stars)
+2026-01-05 23:41:31,352 - INFO - [Zlib] 46/50 - mdqinc/SDL_GameControllerDB (1622 stars)
+2026-01-05 23:41:32,873 - INFO - [Zlib] 47/50 - ColleagueRiley/RGFW (1595 stars)
+2026-01-05 23:41:34,377 - INFO - [Zlib] 48/50 - Kode/Kha (1593 stars)
+2026-01-05 23:41:35,874 - INFO - [Zlib] 49/50 - foonathan/memory (1584 stars)
+2026-01-05 23:41:38,141 - INFO - [Zlib] 50/50 - GValiente/butano (1498 stars)
+2026-01-05 23:41:38,142 - INFO - Collected 50 samples for Zlib
+2026-01-05 23:41:38,142 - INFO - 
+============================================================
+2026-01-05 23:41:38,142 - INFO - Processing 21/47: 0BSD
+2026-01-05 23:41:38,142 - INFO - ============================================================
+2026-01-05 23:41:38,143 - INFO - Collecting samples for 0BSD (target: 50)
+2026-01-05 23:41:43,022 - INFO - [0BSD] 1/50 - lucia-auth/lucia (10431 stars)
+2026-01-05 23:41:44,534 - INFO - [0BSD] 2/50 - smoltcp-rs/smoltcp (4312 stars)
+2026-01-05 23:41:46,771 - INFO - [0BSD] 3/50 - obsidianmd/obsidian-sample-plugin (3705 stars)
+2026-01-05 23:41:48,282 - INFO - [0BSD] 4/50 - gatsbyjs/gatsby-starter-blog (3530 stars)
+2026-01-05 23:41:50,526 - INFO - [0BSD] 5/50 - landley/toybox (3000 stars)
+2026-01-05 23:41:52,019 - INFO - [0BSD] 6/50 - daliansky/XiaoMi-Pro-Hackintosh (2655 stars)
+2026-01-05 23:41:53,531 - INFO - [0BSD] 7/50 - mjansson/rpmalloc (2393 stars)
+2026-01-05 23:41:57,295 - INFO - [0BSD] 8/50 - GlasgowEmbedded/glasgow (2109 stars)
+2026-01-05 23:41:58,803 - INFO - [0BSD] 9/50 - hannob/snallygaster (2098 stars)
+2026-01-05 23:42:01,026 - INFO - [0BSD] 10/50 - devinus/poison (2032 stars)
+2026-01-05 23:42:02,519 - INFO - [0BSD] 11/50 - whitequark/unfork (1483 stars)
+2026-01-05 23:42:04,780 - INFO - [0BSD] 12/50 - LekoArts/gatsby-starter-portfolio-cara (1455 stars)
+2026-01-05 23:42:07,059 - INFO - [0BSD] 13/50 - acidicoala/Koalageddon (1410 stars)
+2026-01-05 23:42:09,432 - INFO - [0BSD] 14/50 - gatsbyjs/gatsby-starter-default (1406 stars)
+2026-01-05 23:42:11,404 - INFO - [0BSD] 15/50 - microsoft/tslib (1322 stars)
+2026-01-05 23:42:13,414 - INFO - [0BSD] 16/50 - eko/docker-symfony (1280 stars)
+2026-01-05 23:42:15,687 - INFO - [0BSD] 17/50 - llir/llvm (1271 stars)
+2026-01-05 23:42:19,437 - INFO - [0BSD] 18/50 - tavianator/bfs (1185 stars)
+2026-01-05 23:42:23,188 - INFO - [0BSD] 19/50 - ProcursusTeam/Procursus (965 stars)
+2026-01-05 23:42:24,702 - INFO - [0BSD] 20/50 - judofyr/spice (932 stars)
+2026-01-05 23:42:27,807 - INFO - [0BSD] 21/50 - craftcms/happy-lager (730 stars)
+2026-01-05 23:42:29,949 - INFO - [0BSD] 22/50 - rhash/RHash (684 stars)
+2026-01-05 23:42:34,448 - INFO - [0BSD] 23/50 - stm32-rs/stm32f4xx-hal (669 stars)
+2026-01-05 23:42:44,948 - INFO - [0BSD] 24/50 - justincormack/nsenter1 (539 stars)
+2026-01-05 23:42:47,206 - INFO - [0BSD] 25/50 - dipeshdulal/clean-gin (518 stars)
+2026-01-05 23:42:48,695 - INFO - [0BSD] 26/50 - kotauskas/interprocess (509 stars)
+2026-01-05 23:42:50,941 - INFO - [0BSD] 27/50 - namazso/MagicSigner (506 stars)
+2026-01-05 23:42:52,461 - INFO - [0BSD] 28/50 - mirth-lang/mirth (482 stars)
+2026-01-05 23:42:54,700 - INFO - [0BSD] 29/50 - velipso/sndfilter (481 stars)
+2026-01-05 23:42:59,211 - INFO - [0BSD] 30/50 - gingerBill/titania (443 stars)
+2026-01-05 23:43:02,220 - INFO - [0BSD] 31/50 - xdsopl/robot36 (429 stars)
+2026-01-05 23:43:03,688 - INFO - [0BSD] 32/50 - GoogleCloudPlatform/cloud-code-samples (425 stars)
+2026-01-05 23:43:05,963 - INFO - [0BSD] 33/50 - jonas-schievink/rubble (405 stars)
+2026-01-05 23:43:08,214 - INFO - [0BSD] 34/50 - mary-ext/atcute (404 stars)
+2026-01-05 23:43:09,770 - INFO - [0BSD] 35/50 - Zian25/UniTools-Termux (396 stars)
+2026-01-05 23:43:11,950 - INFO - [0BSD] 36/50 - acidicoala/UplayR2Unlocker (383 stars)
+2026-01-05 23:43:13,445 - INFO - [0BSD] 37/50 - tc-hib/go-winres (383 stars)
+2026-01-05 23:43:14,967 - INFO - [0BSD] 38/50 - latextemplates/scientific-thesis-template (382 stars)
+2026-01-05 23:43:18,705 - INFO - [0BSD] 39/50 - mareek/UUIDNext (351 stars)
+2026-01-05 23:43:20,956 - INFO - [0BSD] 40/50 - leahneukirchen/nitro (350 stars)
+2026-01-05 23:43:24,710 - INFO - [0BSD] 41/50 - netspooky/xx (345 stars)
+2026-01-05 23:43:28,456 - INFO - [0BSD] 42/50 - turquoise-hexagon/cherry (338 stars)
+2026-01-05 23:43:29,951 - INFO - [0BSD] 43/50 - bdd/runitor (330 stars)
+2026-01-05 23:43:32,218 - INFO - [0BSD] 44/50 - rayliverified/FlutterGames (326 stars)
+2026-01-05 23:43:35,229 - INFO - [0BSD] 45/50 - gatsbyjs/gatsby-starter-shopify (315 stars)
+2026-01-05 23:43:37,458 - INFO - [0BSD] 46/50 - arlac77/svelte-websocket-store (294 stars)
+2026-01-05 23:43:39,724 - INFO - [0BSD] 47/50 - zoomkoding/zoomkoding-gatsby-blog (294 stars)
+2026-01-05 23:43:41,223 - INFO - [0BSD] 48/50 - rsepassi/zigcoro (292 stars)
+2026-01-05 23:43:45,716 - INFO - [0BSD] 49/50 - slingamn/mureq (286 stars)
+2026-01-05 23:43:50,223 - INFO - [0BSD] 50/50 - stm32-rs/stm32h7xx-hal (275 stars)
+2026-01-05 23:43:50,224 - INFO - Collected 50 samples for 0BSD
+2026-01-05 23:43:50,225 - INFO - 
+============================================================
+2026-01-05 23:43:50,225 - INFO - Processing 22/47: AGPL-3.0-or-later
+2026-01-05 23:43:50,225 - INFO - ============================================================
+2026-01-05 23:43:50,225 - INFO - Collecting samples for AGPL-3.0-or-later (target: 50)
+2026-01-05 23:43:56,723 - INFO - [AGPL-3.0-or-later] 1/50 - AUTOMATIC1111/stable-diffusion-webui (159690 stars)
+2026-01-05 23:43:58,260 - INFO - [AGPL-3.0-or-later] 2/50 - DigitalPlatDev/FreeDomain (137557 stars)
+2026-01-05 23:44:01,984 - INFO - [AGPL-3.0-or-later] 3/50 - immich-app/immich (88383 stars)
+2026-01-05 23:44:05,025 - INFO - [AGPL-3.0-or-later] 4/50 - firecrawl/firecrawl (73145 stars)
+2026-01-05 23:44:10,980 - INFO - [AGPL-3.0-or-later] 5/50 - openinterpreter/open-interpreter (61455 stars)
+2026-01-05 23:44:34,983 - INFO - [AGPL-3.0-or-later] 6/50 - makeplane/plane (42837 stars)
+2026-01-05 23:44:43,241 - INFO - [AGPL-3.0-or-later] 7/50 - logseq/logseq (40134 stars)
+2026-01-05 23:44:47,953 - INFO - [AGPL-3.0-or-later] 8/50 - imputnet/cobalt (37999 stars)
+2026-01-05 23:44:52,328 - INFO - [AGPL-3.0-or-later] 9/50 - RSSNext/Folo (36557 stars)
+2026-01-05 23:44:53,771 - INFO - [AGPL-3.0-or-later] 10/50 - spacedriveapp/spacedrive (36468 stars)
+2026-01-05 23:45:10,968 - INFO - [AGPL-3.0-or-later] 11/50 - grafana/k6 (29572 stars)
+2026-01-05 23:45:12,477 - INFO - [AGPL-3.0-or-later] 12/50 - feder-cr/Jobs_Applier_AI_Agent_AIHawk (29225 stars)
+2026-01-05 23:45:14,094 - INFO - [AGPL-3.0-or-later] 13/50 - Ebazhanov/linkedin-skill-assessments-quizzes (28655 stars)
+2026-01-05 23:45:21,492 - INFO - [AGPL-3.0-or-later] 14/50 - gitroomhq/postiz-app (25858 stars)
+2026-01-05 23:45:36,480 - INFO - [AGPL-3.0-or-later] 15/50 - trufflesecurity/trufflehog (24014 stars)
+2026-01-05 23:45:37,988 - INFO - [AGPL-3.0-or-later] 16/50 - monicahq/monica (24011 stars)
+2026-01-05 23:46:13,279 - INFO - [AGPL-3.0-or-later] 17/50 - gravitational/teleport (19625 stars)
+2026-01-05 23:47:03,706 - INFO - [AGPL-3.0-or-later] 18/50 - AstrBotDevs/AstrBot (14760 stars)
+2026-01-05 23:47:16,430 - INFO - [AGPL-3.0-or-later] 19/50 - netease-youdao/QAnything (13810 stars)
+2026-01-05 23:47:18,701 - INFO - [AGPL-3.0-or-later] 20/50 - FreshRSS/FreshRSS (13579 stars)
+2026-01-05 23:47:21,713 - INFO - [AGPL-3.0-or-later] 21/50 - midday-ai/midday (13519 stars)
+2026-01-05 23:47:30,718 - INFO - [AGPL-3.0-or-later] 22/50 - Canner/WrenAI (13396 stars)
+2026-01-05 23:47:38,961 - INFO - [AGPL-3.0-or-later] 23/50 - sunnyyoung/WeChatTweak (13210 stars)
+2026-01-05 23:47:40,465 - INFO - [AGPL-3.0-or-later] 24/50 - getpelican/pelican (13168 stars)
+2026-01-05 23:47:44,950 - INFO - [AGPL-3.0-or-later] 25/50 - FujiwaraChoki/MoneyPrinterV2 (12944 stars)
+2026-01-05 23:47:53,229 - INFO - [AGPL-3.0-or-later] 26/50 - noodle-run/noodle (12348 stars)
+2026-01-05 23:48:05,261 - INFO - [AGPL-3.0-or-later] 27/50 - lllyasviel/stable-diffusion-webui-forge (12024 stars)
+2026-01-05 23:48:23,260 - INFO - [AGPL-3.0-or-later] 28/50 - zaidmukaddam/scira (11287 stars)
+2026-01-05 23:48:54,021 - INFO - [AGPL-3.0-or-later] 29/50 - signalapp/Signal-Server (10285 stars)
+2026-01-05 23:49:02,250 - INFO - [AGPL-3.0-or-later] 30/50 - faisalman/ua-parser-js (10005 stars)
+2026-01-05 23:49:10,506 - INFO - [AGPL-3.0-or-later] 31/50 - bunkerity/bunkerweb (9671 stars)
+2026-01-05 23:49:50,911 - INFO - [AGPL-3.0-or-later] 32/50 - getanteon/anteon (8541 stars)
+2026-01-05 23:50:01,312 - INFO - [AGPL-3.0-or-later] 33/50 - sub-store-org/Sub-Store (8392 stars)
+2026-01-05 23:50:22,467 - INFO - [AGPL-3.0-or-later] 34/50 - openedx/edx-platform (7973 stars)
+2026-01-05 23:50:32,968 - INFO - [AGPL-3.0-or-later] 35/50 - solidtime-io/solidtime (7795 stars)
+2026-01-05 23:50:42,703 - INFO - [AGPL-3.0-or-later] 36/50 - mmulet/term.everything (7537 stars)
+2026-01-05 23:50:50,276 - INFO - [AGPL-3.0-or-later] 37/50 - ghostfolio/ghostfolio (7355 stars)
+2026-01-05 23:51:09,727 - INFO - [AGPL-3.0-or-later] 38/50 - imgly/background-removal-js (6882 stars)
+2026-01-05 23:51:13,486 - INFO - [AGPL-3.0-or-later] 39/50 - DIYgod/RSSHub-Radar (6848 stars)
+2026-01-05 23:51:20,425 - INFO - [AGPL-3.0-or-later] 40/50 - hedgedoc/hedgedoc (6823 stars)
+2026-01-05 23:51:36,174 - INFO - [AGPL-3.0-or-later] 41/50 - funstory-ai/BabelDOC (6495 stars)
+2026-01-05 23:52:03,903 - INFO - [AGPL-3.0-or-later] 42/50 - ONLYOFFICE/DocumentServer (6097 stars)
+2026-01-05 23:52:25,621 - INFO - [AGPL-3.0-or-later] 43/50 - Gozargah/Marzban (5941 stars)
+2026-01-05 23:52:54,876 - INFO - [AGPL-3.0-or-later] 44/50 - smtg-ai/claude-squad (5525 stars)
+2026-01-05 23:53:05,400 - INFO - [AGPL-3.0-or-later] 45/50 - outerbase/studio (5414 stars)
+2026-01-05 23:53:36,864 - INFO - [AGPL-3.0-or-later] 46/50 - kootenpv/whereami (5140 stars)
+2026-01-05 23:53:44,301 - INFO - [AGPL-3.0-or-later] 47/50 - schollz/find (5086 stars)
+2026-01-05 23:54:07,538 - INFO - [AGPL-3.0-or-later] 48/50 - tagspaces/tagspaces (4820 stars)
+2026-01-05 23:54:12,058 - INFO - [AGPL-3.0-or-later] 49/50 - triwinds/ns-emu-tools (4783 stars)
+2026-01-05 23:54:21,039 - INFO - [AGPL-3.0-or-later] 50/50 - scratchfoundation/scratch-gui (4737 stars)
+2026-01-05 23:54:21,040 - INFO - Collected 50 samples for AGPL-3.0-or-later
+2026-01-05 23:54:21,040 - INFO - 
+============================================================
+2026-01-05 23:54:21,040 - INFO - Skipping AGPL-3.0-only - using AGPL-3.0-or-later samples instead
+2026-01-05 23:54:21,040 - INFO - (GitHub doesn't distinguish -only from -or-later)
+2026-01-05 23:54:21,040 - INFO - ============================================================
+2026-01-05 23:54:21,040 - INFO - 
+============================================================
+2026-01-05 23:54:21,041 - INFO - Processing 24/47: Python-2.0
+2026-01-05 23:54:21,041 - INFO - ============================================================
+2026-01-05 23:54:21,041 - INFO - Collecting samples for Python-2.0 (target: 50)
+2026-01-05 23:54:22,264 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Apython-2.0+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-05 23:54:22,264 - WARNING - No more repos found for Python-2.0 at page 1
+2026-01-05 23:54:22,265 - INFO - Collected 0 samples for Python-2.0
+2026-01-05 23:54:22,265 - INFO - 
+============================================================
+2026-01-05 23:54:22,265 - INFO - Processing 25/47: MS-PL
+2026-01-05 23:54:22,265 - INFO - ============================================================
+2026-01-05 23:54:22,265 - INFO - Collecting samples for MS-PL (target: 50)
+2026-01-05 23:54:28,962 - INFO - [MS-PL] 1/50 - NickeManarin/ScreenToGif (26158 stars)
+2026-01-05 23:54:30,462 - INFO - [MS-PL] 2/50 - microsoft/Windows-driver-samples (7603 stars)
+2026-01-05 23:54:33,721 - INFO - [MS-PL] 3/50 - randyrants/sharpkeys (6756 stars)
+2026-01-05 23:54:35,731 - INFO - [MS-PL] 4/50 - Code52/carnac (4469 stars)
+2026-01-05 23:54:37,248 - INFO - [MS-PL] 5/50 - MvvmCross/MvvmCross (3911 stars)
+2026-01-05 23:54:48,480 - INFO - [MS-PL] 6/50 - PixelVision8/PixelVision8 (1747 stars)
+2026-01-05 23:54:55,255 - INFO - [MS-PL] 7/50 - arkane-systems/mousejiggler (1327 stars)
+2026-01-05 23:54:59,814 - INFO - [MS-PL] 8/50 - StyleCop/StyleCop (1217 stars)
+2026-01-05 23:55:02,006 - INFO - [MS-PL] 9/50 - GregFinzer/Compare-Net-Objects (1133 stars)
+2026-01-05 23:55:06,525 - INFO - [MS-PL] 10/50 - xenolightning/AudioSwitcher_v1 (1023 stars)
+2026-01-05 23:55:08,786 - INFO - [MS-PL] 11/50 - kevin-montrose/Sigil (991 stars)
+2026-01-05 23:55:10,278 - INFO - [MS-PL] 12/50 - GhostPack/PSPKIAudit (910 stars)
+2026-01-05 23:55:17,031 - INFO - [MS-PL] 13/50 - jcurl/RJCP.DLL.SerialPortStream (711 stars)
+2026-01-05 23:55:36,529 - INFO - [MS-PL] 14/50 - amibar/SmartThreadPool (512 stars)
+2026-01-05 23:55:54,535 - INFO - [MS-PL] 15/50 - Inrixia/TidaLuna (443 stars)
+2026-01-05 23:55:56,794 - INFO - [MS-PL] 16/50 - DotNet4Neo4j/Neo4jClient (431 stars)
+2026-01-05 23:56:10,296 - INFO - [MS-PL] 17/50 - RicoSuter/MyToolkit (334 stars)
+2026-01-05 23:56:11,790 - INFO - [MS-PL] 18/50 - netsquare/BrowserBruter (334 stars)
+2026-01-05 23:56:16,287 - INFO - [MS-PL] 19/50 - sdrapkin/SecurityDriven.TinyORM (306 stars)
+2026-01-05 23:56:20,845 - INFO - [MS-PL] 20/50 - roadkillwiki/roadkill (301 stars)
+2026-01-05 23:56:34,315 - INFO - [MS-PL] 21/50 - NullDesk/ticketdesk (260 stars)
+2026-01-05 23:56:43,308 - INFO - [MS-PL] 22/50 - yarseyah/sentinel (232 stars)
+2026-01-05 23:56:45,548 - INFO - [MS-PL] 23/50 - Crypt32/Asn1Editor.WPF (232 stars)
+2026-01-05 23:56:49,312 - INFO - [MS-PL] 24/50 - eXpandFramework/eXpand (222 stars)
+2026-01-05 23:56:58,328 - INFO - [MS-PL] 25/50 - JakeGinnivan/WebApi.Hal (210 stars)
+2026-01-05 23:57:11,833 - INFO - [MS-PL] 26/50 - Lisp-Stat/lisp-stat (177 stars)
+2026-01-05 23:57:27,608 - INFO - [MS-PL] 27/50 - kfstorm/DoubanFM (152 stars)
+2026-01-05 23:57:56,063 - INFO - [MS-PL] 28/50 - tugberkugurlu/GenericRepository (117 stars)
+2026-01-05 23:57:58,320 - INFO - [MS-PL] 29/50 - kamchatka-volcano/figcone (116 stars)
+2026-01-05 23:58:18,331 - INFO - [MS-PL] 30/50 - nxrighthere/NetDynamics (108 stars)
+2026-01-05 23:58:40,849 - INFO - [MS-PL] 31/50 - MikeShepard/SQLPSX (96 stars)
+2026-01-05 23:58:49,847 - INFO - [MS-PL] 32/50 - kamchatka-volcano/cmdlime (87 stars)
+2026-01-05 23:58:56,588 - INFO - [MS-PL] 33/50 - fossabot/myAut2Exe (84 stars)
+2026-01-05 23:59:01,105 - INFO - [MS-PL] 34/50 - cerebrate/wabash (81 stars)
+2026-01-05 23:59:12,487 - INFO - [MS-PL] 35/50 - damieng/Linq.Translations (77 stars)
+2026-01-05 23:59:16,093 - INFO - [MS-PL] 36/50 - RKNF404/chromium-hardening-guide (76 stars)
+2026-01-05 23:59:34,110 - INFO - [MS-PL] 37/50 - Kinnara/WPToolkit (66 stars)
+2026-01-06 00:00:01,574 - INFO - [MS-PL] 38/50 - taspeotis/DeltaCompressionDotNet (56 stars)
+2026-01-06 00:00:08,314 - INFO - [MS-PL] 39/50 - mtranter/CypherNet (54 stars)
+2026-01-06 00:00:21,816 - INFO - [MS-PL] 40/50 - ffilardi/AxaptaAPI (50 stars)
+2026-01-06 00:00:39,820 - INFO - [MS-PL] 41/50 - 0x0ade/FNADroid (46 stars)
+2026-01-06 00:00:53,307 - INFO - [MS-PL] 42/50 - keithalewis/xll12 (45 stars)
+2026-01-06 00:01:35,164 - INFO - [MS-PL] 43/50 - jamescl604/MSFSVoiceAttackPlugin (39 stars)
+2026-01-06 00:01:51,950 - INFO - [MS-PL] 44/50 - matafonoff/J1850-VPW-Arduino-Transceiver-Library (38 stars)
+2026-01-06 00:02:32,338 - INFO - [MS-PL] 45/50 - managedfusion/managedfusion-rewriter (32 stars)
+2026-01-06 00:02:36,837 - INFO - [MS-PL] 46/50 - fan130/mssql-ssis-community-samples (31 stars)
+2026-01-06 00:02:52,594 - INFO - [MS-PL] 47/50 - Zero-Tang/SimpleWhpDemo (29 stars)
+2026-01-06 00:02:58,594 - INFO - [MS-PL] 48/50 - WCOMAB/SqlServerSlackAPI (29 stars)
+2026-01-06 00:03:31,596 - INFO - [MS-PL] 49/50 - klumsy/PowerShellJS (25 stars)
+2026-01-06 00:03:49,612 - INFO - [MS-PL] 50/50 - loarabia/ManagedMediaHelpers (23 stars)
+2026-01-06 00:03:49,613 - INFO - Collected 50 samples for MS-PL
+2026-01-06 00:03:49,614 - INFO - 
+============================================================
+2026-01-06 00:03:49,614 - INFO - Processing 26/47: MIT-0
+2026-01-06 00:03:49,614 - INFO - ============================================================
+2026-01-06 00:03:49,614 - INFO - Collecting samples for MIT-0 (target: 50)
+2026-01-06 00:03:55,525 - INFO - [MIT-0] 1/50 - reactive-streams/reactive-streams-jvm (4864 stars)
+2026-01-06 00:03:57,806 - INFO - [MIT-0] 2/50 - adamerose/PandasGUI (3261 stars)
+2026-01-06 00:04:00,042 - INFO - [MIT-0] 3/50 - aws-powertools/powertools-lambda-python (3211 stars)
+2026-01-06 00:04:02,365 - INFO - [MIT-0] 4/50 - mkleehammer/pyodbc (3054 stars)
+2026-01-06 00:04:04,531 - INFO - [MIT-0] 5/50 - angularsen/UnitsNet (2917 stars)
+2026-01-06 00:04:06,061 - INFO - [MIT-0] 6/50 - awslabs/amazon-eks-ami (2620 stars)
+2026-01-06 00:04:07,561 - INFO - [MIT-0] 7/50 - awsdocs/aws-lambda-developer-guide (2620 stars)
+2026-01-06 00:04:09,034 - INFO - [MIT-0] 8/50 - aws-cloudformation/cfn-lint (2601 stars)
+2026-01-06 00:04:10,553 - INFO - [MIT-0] 9/50 - mitmproxy/pdoc (2442 stars)
+2026-01-06 00:04:12,071 - INFO - [MIT-0] 10/50 - aws-samples/aws-serverless-airline-booking (2303 stars)
+2026-01-06 00:04:13,552 - INFO - [MIT-0] 11/50 - aws-samples/amazon-bedrock-workshop (2054 stars)
+2026-01-06 00:04:15,068 - INFO - [MIT-0] 12/50 - aws-powertools/powertools-lambda-typescript (1761 stars)
+2026-01-06 00:04:17,318 - INFO - [MIT-0] 13/50 - aws-samples/aws-glue-samples (1532 stars)
+2026-01-06 00:04:35,322 - INFO - [MIT-0] 14/50 - marler8997/zigup (1087 stars)
+2026-01-06 00:04:36,807 - INFO - [MIT-0] 15/50 - csstools/postcss-plugins (1025 stars)
+2026-01-06 00:04:41,378 - INFO - [MIT-0] 16/50 - segmentio/asm (907 stars)
+2026-01-06 00:04:46,597 - INFO - [MIT-0] 17/50 - jivadevoe/UIAlertView-Blocks (874 stars)
+2026-01-06 00:04:48,074 - INFO - [MIT-0] 18/50 - aws/aws-app-mesh-examples (868 stars)
+2026-01-06 00:04:55,563 - INFO - [MIT-0] 19/50 - Doraku/DefaultEcs (740 stars)
+2026-01-06 00:05:05,318 - INFO - [MIT-0] 20/50 - gfxholo/iconic (636 stars)
+2026-01-06 00:05:12,828 - INFO - [MIT-0] 21/50 - aws-samples/aws-serverless-workshop-innovator-island (574 stars)
+2026-01-06 00:05:15,081 - INFO - [MIT-0] 22/50 - edubart/sokol_gp (565 stars)
+2026-01-06 00:05:18,086 - INFO - [MIT-0] 23/50 - csstools/cssdb (543 stars)
+2026-01-06 00:05:27,845 - INFO - [MIT-0] 24/50 - amazon-archives/aws-waf-sample (511 stars)
+2026-01-06 00:05:42,097 - INFO - [MIT-0] 25/50 - amazon-archives/data-pipeline-samples (470 stars)
+2026-01-06 00:05:44,339 - INFO - [MIT-0] 26/50 - SpartanJ/SOIL2 (453 stars)
+2026-01-06 00:06:03,129 - INFO - [MIT-0] 27/50 - awslabs/lambda-refarch-mapreduce (426 stars)
+2026-01-06 00:06:11,362 - INFO - [MIT-0] 28/50 - juliomalegria/python-craigslist (395 stars)
+2026-01-06 00:06:15,864 - INFO - [MIT-0] 29/50 - aws-samples/amazon-elasticsearch-lambda-samples (386 stars)
+2026-01-06 00:06:26,895 - INFO - [MIT-0] 30/50 - aws-samples/php-examples-for-aws-lambda (364 stars)
+2026-01-06 00:06:33,664 - INFO - [MIT-0] 31/50 - aws-deepracer-community/deepracer-for-cloud (348 stars)
+2026-01-06 00:07:04,059 - INFO - [MIT-0] 32/50 - grai-io/grai-core (313 stars)
+2026-01-06 00:07:20,569 - INFO - [MIT-0] 33/50 - fauna-labs/fwitter (297 stars)
+2026-01-06 00:07:39,330 - INFO - [MIT-0] 34/50 - aws-samples/codepipeline-nested-cfn (269 stars)
+2026-01-06 00:07:45,323 - INFO - [MIT-0] 35/50 - aws-samples/anthropic-on-aws (260 stars)
+2026-01-06 00:07:51,315 - INFO - [MIT-0] 36/50 - v2v3v4/BigWorld-Engine-14.4.1 (257 stars)
+2026-01-06 00:07:57,349 - INFO - [MIT-0] 37/50 - janaagaard75/expo-and-typescript (256 stars)
+2026-01-06 00:08:09,334 - INFO - [MIT-0] 38/50 - neurodata/hyppo (241 stars)
+2026-01-06 00:08:48,338 - INFO - [MIT-0] 39/50 - vorlac/godot-roguelite (204 stars)
+2026-01-06 00:09:01,990 - INFO - [MIT-0] 40/50 - corretto/corretto-8-docker (195 stars)
+2026-01-06 00:09:10,865 - INFO - [MIT-0] 41/50 - jibsen/parg (191 stars)
+2026-01-06 00:09:49,886 - INFO - [MIT-0] 42/50 - amazon-archives/amazon-kinesis-data-visualization-sample (171 stars)
+2026-01-06 00:10:06,622 - INFO - [MIT-0] 43/50 - aws-deepracer-community/deepracer-analysis (168 stars)
+2026-01-06 00:10:20,122 - INFO - [MIT-0] 44/50 - Doraku/DefaultDocumentation (163 stars)
+2026-01-06 00:10:29,122 - INFO - [MIT-0] 45/50 - kimushun1101/typst-jaconf (160 stars)
+2026-01-06 00:10:47,130 - INFO - [MIT-0] 46/50 - 1player/host-spawn (157 stars)
+2026-01-06 00:11:02,904 - INFO - [MIT-0] 47/50 - Exzap/ZArchive (151 stars)
+2026-01-06 00:11:06,660 - INFO - [MIT-0] 48/50 - marmitoTH/Godot-Sonic-Physics (150 stars)
+2026-01-06 00:11:14,907 - INFO - [MIT-0] 49/50 - a8m/kinesis-producer (150 stars)
+2026-01-06 00:11:38,972 - INFO - [MIT-0] 50/50 - jhuddle/ponys (142 stars)
+2026-01-06 00:11:38,973 - INFO - Collected 50 samples for MIT-0
+2026-01-06 00:11:38,973 - INFO - 
+============================================================
+2026-01-06 00:11:38,973 - INFO - Processing 27/47: BSD-1-Clause
+2026-01-06 00:11:38,973 - INFO - ============================================================
+2026-01-06 00:11:38,973 - INFO - Collecting samples for BSD-1-Clause (target: 50)
+2026-01-06 00:24:51,912 - INFO - Collected 0 samples for BSD-1-Clause
+2026-01-06 00:24:51,912 - INFO - 
+============================================================
+2026-01-06 00:24:51,912 - INFO - Processing 28/47: CC-BY-4.0
+2026-01-06 00:24:51,912 - INFO - ============================================================
+2026-01-06 00:24:51,912 - INFO - Collecting samples for CC-BY-4.0 (target: 50)
+2026-01-06 00:24:57,317 - INFO - [CC-BY-4.0] 1/50 - EbookFoundation/free-programming-books (380021 stars)
+2026-01-06 00:25:01,792 - INFO - [CC-BY-4.0] 2/50 - mtdvio/every-programmer-should-know (97356 stars)
+2026-01-06 00:25:03,353 - INFO - [CC-BY-4.0] 3/50 - microsoft/autogen (53178 stars)
+2026-01-06 00:25:07,794 - INFO - [CC-BY-4.0] 4/50 - jamiebuilds/the-super-tiny-compiler (28444 stars)
+2026-01-06 00:25:25,031 - INFO - [CC-BY-4.0] 5/50 - github/opensource.guide (15116 stars)
+2026-01-06 00:25:27,284 - INFO - [CC-BY-4.0] 6/50 - lnishan/awesome-competitive-programming (13669 stars)
+2026-01-06 00:25:31,040 - INFO - [CC-BY-4.0] 7/50 - dotnet/AspNetCore.Docs (13047 stars)
+2026-01-06 00:25:32,560 - INFO - [CC-BY-4.0] 8/50 - microsoft/language-server-protocol (12441 stars)
+2026-01-06 00:25:36,293 - INFO - [CC-BY-4.0] 9/50 - zakirullin/cognitive-load (11861 stars)
+2026-01-06 00:25:37,870 - INFO - [CC-BY-4.0] 10/50 - reactjs/react.dev (11632 stars)
+2026-01-06 00:25:48,316 - INFO - [CC-BY-4.0] 11/50 - godotengine/awesome-godot (9143 stars)
+2026-01-06 00:26:00,782 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/frenck/awesome-home-assistant/license
+2026-01-06 00:26:10,045 - INFO - [CC-BY-4.0] 12/50 - Fyrd/caniuse (5806 stars)
+2026-01-06 00:26:18,353 - INFO - [CC-BY-4.0] 13/50 - expressjs/expressjs.com (5333 stars)
+2026-01-06 00:26:26,565 - INFO - [CC-BY-4.0] 14/50 - farizdotid/DAFTAR-API-LOKAL-INDONESIA (5090 stars)
+2026-01-06 00:26:32,581 - INFO - [CC-BY-4.0] 15/50 - dotnet/docs (4617 stars)
+2026-01-06 00:26:35,562 - INFO - [CC-BY-4.0] 16/50 - riscv/riscv-isa-manual (4433 stars)
+2026-01-06 00:26:43,086 - INFO - [CC-BY-4.0] 17/50 - Yacht-sh/Yacht (3833 stars)
+2026-01-06 00:26:45,329 - INFO - [CC-BY-4.0] 18/50 - thomasnordquist/MQTT-Explorer (3712 stars)
+2026-01-06 00:26:51,338 - INFO - [CC-BY-4.0] 19/50 - openmainframeproject/cobol-programming-course (3427 stars)
+2026-01-06 00:26:55,070 - INFO - [CC-BY-4.0] 20/50 - krzjoa/awesome-python-data-science (3288 stars)
+2026-01-06 00:27:26,583 - INFO - [CC-BY-4.0] 21/50 - microsoft/live-share (2363 stars)
+2026-01-06 00:27:38,589 - INFO - [CC-BY-4.0] 22/50 - Gabriella439/post-rfc (2202 stars)
+2026-01-06 00:27:57,349 - INFO - [CC-BY-4.0] 23/50 - ray-project/llm-applications (1846 stars)
+2026-01-06 00:28:51,319 - INFO - [CC-BY-4.0] 24/50 - MicrosoftEdge/MSEdgeExplainers (1421 stars)
+2026-01-06 00:29:22,818 - INFO - [CC-BY-4.0] 25/50 - OpenLogicProject/OpenLogic (1245 stars)
+2026-01-06 00:29:42,245 - INFO - [CC-BY-4.0] 26/50 - artsy/README (1133 stars)
+2026-01-06 00:29:52,743 - INFO - [CC-BY-4.0] 27/50 - microsoft/vscode-codicons (1053 stars)
+2026-01-06 00:29:58,017 - INFO - [CC-BY-4.0] 28/50 - google/dreambooth (1011 stars)
+2026-01-06 00:30:34,052 - INFO - [CC-BY-4.0] 29/50 - open-telemetry/opentelemetry.io (825 stars)
+2026-01-06 00:31:29,533 - INFO - [CC-BY-4.0] 30/50 - basilfx/TRADFRI-Hacking (733 stars)
+2026-01-06 00:31:43,033 - INFO - [CC-BY-4.0] 31/50 - bluetata/concise-excel-vba (692 stars)
+2026-01-06 00:32:08,558 - INFO - [CC-BY-4.0] 32/50 - MLOps-Courses/mlops-coding-course (622 stars)
+2026-01-06 00:32:20,571 - INFO - [CC-BY-4.0] 33/50 - IPGP/scientific_python_cheat_sheet (589 stars)
+2026-01-06 00:32:27,310 - INFO - [CC-BY-4.0] 34/50 - sindresorhus/typescript-definition-style-guide (579 stars)
+2026-01-06 00:32:37,192 - INFO - [CC-BY-4.0] 35/50 - kr-stn/awesome-sentinel (570 stars)
+2026-01-06 00:32:44,565 - INFO - [CC-BY-4.0] 36/50 - ndl-lab/ndlocr_cli (565 stars)
+2026-01-06 00:32:49,123 - INFO - [CC-BY-4.0] 37/50 - lib-hfut/lib-hfut (563 stars)
+2026-01-06 00:33:34,050 - INFO - [CC-BY-4.0] 38/50 - citation-file-format/citation-file-format (519 stars)
+2026-01-06 00:33:40,047 - INFO - [CC-BY-4.0] 39/50 - Godot-Languages-Support/godot-lang-support (513 stars)
+2026-01-06 00:33:41,570 - INFO - [CC-BY-4.0] 40/50 - subidit/rover-resume (503 stars)
+2026-01-06 00:33:52,799 - INFO - [CC-BY-4.0] 41/50 - MicrosoftDocs/VBA-Docs (492 stars)
+2026-01-06 00:34:14,572 - INFO - [CC-BY-4.0] 42/50 - worldmodels/worldmodels.github.io (468 stars)
+2026-01-06 00:36:48,722 - INFO - [CC-BY-4.0] 43/50 - bids-standard/bids-specification (338 stars)
+2026-01-06 00:37:15,648 - INFO - [CC-BY-4.0] 44/50 - openbmc/docs (321 stars)
+2026-01-06 00:37:17,146 - INFO - [CC-BY-4.0] 45/50 - 1chooo/portfolio (320 stars)
+2026-01-06 00:37:22,452 - INFO - [CC-BY-4.0] 46/50 - AmberWat/NegativeSpaceFont (314 stars)
+2026-01-06 00:38:11,878 - INFO - [CC-BY-4.0] 47/50 - Azure/kubeflow-labs (291 stars)
+2026-01-06 00:38:41,891 - INFO - [CC-BY-4.0] 48/50 - beagleboard/pocketbeagle (282 stars)
+2026-01-06 00:38:50,871 - INFO - [CC-BY-4.0] 49/50 - scu-zjz/IMDLBenCo (277 stars)
+2026-01-06 00:38:55,368 - INFO - [CC-BY-4.0] 50/50 - yandex-cloud/docs (275 stars)
+2026-01-06 00:38:55,370 - INFO - Collected 50 samples for CC-BY-4.0
+2026-01-06 00:38:55,370 - INFO - 
+============================================================
+2026-01-06 00:38:55,370 - INFO - Processing 29/47: Artistic-2.0
+2026-01-06 00:38:55,370 - INFO - ============================================================
+2026-01-06 00:38:55,370 - INFO - Collecting samples for Artistic-2.0 (target: 50)
+2026-01-06 00:39:01,827 - INFO - [Artistic-2.0] 1/50 - DuGuQiuBai/Java (14007 stars)
+2026-01-06 00:39:04,076 - INFO - [Artistic-2.0] 2/50 - paralax/awesome-honeypots (10013 stars)
+2026-01-06 00:39:06,330 - INFO - [Artistic-2.0] 3/50 - emojicode/emojicode (3398 stars)
+2026-01-06 00:39:08,575 - INFO - [Artistic-2.0] 4/50 - zhaipro/easy12306 (2914 stars)
+2026-01-06 00:39:10,104 - INFO - [Artistic-2.0] 5/50 - mojolicious/mojo (2722 stars)
+2026-01-06 00:39:26,594 - INFO - [Artistic-2.0] 6/50 - saiwu-bigkoo/Android-PictureTagView (610 stars)
+2026-01-06 00:39:31,129 - INFO - [Artistic-2.0] 7/50 - austinksmith/Hamsters.js (597 stars)
+2026-01-06 00:39:33,336 - INFO - [Artistic-2.0] 8/50 - mummer4/mummer (543 stars)
+2026-01-06 00:39:39,421 - INFO - [Artistic-2.0] 9/50 - plk/biber (372 stars)
+2026-01-06 00:39:41,600 - INFO - [Artistic-2.0] 10/50 - do-know/Crypt-LE (370 stars)
+2026-01-06 00:39:43,858 - INFO - [Artistic-2.0] 11/50 - programmeres/excel-boot (366 stars)
+2026-01-06 00:39:54,357 - INFO - [Artistic-2.0] 12/50 - milcktoast/particulate-medusae (325 stars)
+2026-01-06 00:39:56,622 - INFO - [Artistic-2.0] 13/50 - nearform/nscale (322 stars)
+2026-01-06 00:40:01,850 - INFO - [Artistic-2.0] 14/50 - sofakid/Skoarcery (300 stars)
+2026-01-06 00:40:08,596 - INFO - [Artistic-2.0] 15/50 - aziztitu/AndroidPhotoshopColorPicker (250 stars)
+2026-01-06 00:40:10,861 - INFO - [Artistic-2.0] 16/50 - paralax/awesome-internet-scanning (235 stars)
+2026-01-06 00:40:14,611 - INFO - [Artistic-2.0] 17/50 - scheshan/DotNetClub (230 stars)
+2026-01-06 00:40:16,846 - INFO - [Artistic-2.0] 18/50 - seblindfors/ConsolePort (223 stars)
+2026-01-06 00:40:19,102 - INFO - [Artistic-2.0] 19/50 - lstein/Net-ISP-Balance (219 stars)
+2026-01-06 00:40:22,848 - INFO - [Artistic-2.0] 20/50 - JJ/top-github-users-data (205 stars)
+2026-01-06 00:40:25,124 - INFO - [Artistic-2.0] 21/50 - r3p3r/nixawk-awesome-windows-exploitation (198 stars)
+2026-01-06 00:40:29,619 - INFO - [Artistic-2.0] 22/50 - EvanAnderson/ts_block (185 stars)
+2026-01-06 00:40:33,369 - INFO - [Artistic-2.0] 23/50 - aliyun/aliyun-emapreduce-datasources (168 stars)
+2026-01-06 00:40:35,613 - INFO - [Artistic-2.0] 24/50 - PhantomThief/simple-failover-java (162 stars)
+2026-01-06 00:40:43,891 - INFO - [Artistic-2.0] 25/50 - PhantomThief/buffer-trigger (156 stars)
+2026-01-06 00:40:48,422 - INFO - [Artistic-2.0] 26/50 - cruizperez/MicrobeAnnotator (150 stars)
+2026-01-06 00:41:01,872 - INFO - [Artistic-2.0] 27/50 - lunadream/XWall (132 stars)
+2026-01-06 00:41:04,124 - INFO - [Artistic-2.0] 28/50 - GcsSloop/SUtil (131 stars)
+2026-01-06 00:41:06,363 - INFO - [Artistic-2.0] 29/50 - Raku/old-design-docs (127 stars)
+2026-01-06 00:41:15,390 - INFO - [Artistic-2.0] 30/50 - Perl/docker-perl (122 stars)
+2026-01-06 00:41:17,639 - INFO - [Artistic-2.0] 31/50 - copasi/COPASI (121 stars)
+2026-01-06 00:41:28,887 - INFO - [Artistic-2.0] 32/50 - bvieth/powsimR (107 stars)
+2026-01-06 00:41:31,164 - INFO - [Artistic-2.0] 33/50 - grrrr/nsgt (105 stars)
+2026-01-06 00:41:33,394 - INFO - [Artistic-2.0] 34/50 - metaperl/python-oop (103 stars)
+2026-01-06 00:41:37,901 - INFO - [Artistic-2.0] 35/50 - joeybaker/docker-syncthing (101 stars)
+2026-01-06 00:41:41,643 - INFO - [Artistic-2.0] 36/50 - pachterlab/voyager (100 stars)
+2026-01-06 00:41:47,649 - INFO - [Artistic-2.0] 37/50 - leoaviana/ConsolePortLK (94 stars)
+2026-01-06 00:41:51,397 - INFO - [Artistic-2.0] 38/50 - degoes-consulting/lambdaconf-2015 (90 stars)
+2026-01-06 00:41:53,648 - INFO - [Artistic-2.0] 39/50 - tjwei/awesome-tw-foss (90 stars)
+2026-01-06 00:42:00,406 - INFO - [Artistic-2.0] 40/50 - pixmicat/pixmicat (88 stars)
+2026-01-06 00:42:02,758 - INFO - [Artistic-2.0] 41/50 - Bioconductor/bioconductor_docker (88 stars)
+2026-01-06 00:42:04,916 - INFO - [Artistic-2.0] 42/50 - fonnesbeck/pytenn2014_tutorial (85 stars)
+2026-01-06 00:42:09,391 - INFO - [Artistic-2.0] 43/50 - angular-tools/ng-jsoneditor (83 stars)
+2026-01-06 00:42:21,433 - INFO - [Artistic-2.0] 44/50 - malisper/Clamp (75 stars)
+2026-01-06 00:42:23,661 - INFO - [Artistic-2.0] 45/50 - jpaulm/cppfbp (74 stars)
+2026-01-06 00:42:37,923 - INFO - [Artistic-2.0] 46/50 - geraldhumphries/df-guitar-tabs (72 stars)
+2026-01-06 00:42:40,167 - INFO - [Artistic-2.0] 47/50 - elucent/scheme2d (69 stars)
+2026-01-06 00:42:42,401 - INFO - [Artistic-2.0] 48/50 - arielf/cuts (68 stars)
+2026-01-06 00:42:44,671 - INFO - [Artistic-2.0] 49/50 - hyphaltip/genome-scripts (66 stars)
+2026-01-06 00:42:55,904 - INFO - [Artistic-2.0] 50/50 - thormagnusson/scoring (63 stars)
+2026-01-06 00:42:55,904 - INFO - Collected 50 samples for Artistic-2.0
+2026-01-06 00:42:55,905 - INFO - 
+============================================================
+2026-01-06 00:42:55,905 - INFO - Processing 30/47: EPL-2.0
+2026-01-06 00:42:55,905 - INFO - ============================================================
+2026-01-06 00:42:55,905 - INFO - Collecting samples for EPL-2.0 (target: 50)
+2026-01-06 00:43:02,020 - INFO - [EPL-2.0] 1/50 - hcengineering/platform (24046 stars)
+2026-01-06 00:43:08,843 - INFO - [EPL-2.0] 2/50 - junit-team/junit-framework (6937 stars)
+2026-01-06 00:43:15,519 - INFO - [EPL-2.0] 3/50 - lin-ycv/EverythingPowerToys (3176 stars)
+2026-01-06 00:43:39,536 - INFO - [EPL-2.0] 4/50 - eclipse-milo/milo (1325 stars)
+2026-01-06 00:43:56,057 - INFO - [EPL-2.0] 5/50 - eclipse-jkube/jkube (845 stars)
+2026-01-06 00:44:42,559 - INFO - [EPL-2.0] 6/50 - eclipse-kura/kura (556 stars)
+2026-01-06 00:45:23,828 - INFO - [EPL-2.0] 7/50 - BentoBoxWorld/BentoBox (384 stars)
+2026-01-06 00:47:29,538 - INFO - [EPL-2.0] 8/50 - EclipseMenu/EclipseMenu (209 stars)
+2026-01-06 00:47:33,293 - INFO - [EPL-2.0] 9/50 - eclipse-sw360/sw360 (205 stars)
+2026-01-06 00:48:55,097 - INFO - [EPL-2.0] 10/50 - Smile-SA/magento2-module-debug-toolbar (146 stars)
+2026-01-06 00:50:27,987 - INFO - [EPL-2.0] 11/50 - eclipse-ee4j/jakartaee-tutorial (101 stars)
+2026-01-06 00:53:38,133 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/jaspermayone-archive/discord-bot/license
+2026-01-06 00:54:44,973 - INFO - [EPL-2.0] 12/50 - kwladyka/form-validator-cljs (55 stars)
+2026-01-06 00:55:26,983 - INFO - [EPL-2.0] 13/50 - eclipse-glsp/glsp-examples (51 stars)
+2026-01-06 01:01:08,972 - INFO - [EPL-2.0] 14/50 - oslabs-beta/KafkaTrace (30 stars)
+2026-01-06 01:03:15,442 - INFO - [EPL-2.0] 15/50 - kawasima/json-spec (26 stars)
+2026-01-06 01:04:34,847 - INFO - [EPL-2.0] 16/50 - kennytilton/mxtodomvc (24 stars)
+2026-01-06 01:07:34,064 - INFO - [EPL-2.0] 17/50 - equinor/isar (19 stars)
+2026-01-06 01:07:52,055 - INFO - [EPL-2.0] 18/50 - agentarea/agentarea (19 stars)
+2026-01-06 01:12:14,968 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/GeorgeApos/pyassess/license
+2026-01-06 01:13:09,128 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/eclipse-basyx/basyx-databridge/license
+2026-01-06 01:13:28,955 - INFO - [EPL-2.0] 19/50 - Obsidian-Development/helia (13 stars)
+2026-01-06 01:15:19,901 - INFO - [EPL-2.0] 20/50 - ahatem/eclipse-themes-plugin (12 stars)
+2026-01-06 01:15:53,658 - INFO - Collected 20 samples for EPL-2.0
+2026-01-06 01:15:53,659 - INFO - 
+============================================================
+2026-01-06 01:15:53,659 - INFO - Processing 31/47: CDDL-1.0
+2026-01-06 01:15:53,659 - INFO - ============================================================
+2026-01-06 01:15:53,659 - INFO - Collecting samples for CDDL-1.0 (target: 50)
+2026-01-06 01:15:55,122 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Acddl-1.0+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-06 01:15:55,122 - WARNING - No more repos found for CDDL-1.0 at page 1
+2026-01-06 01:15:55,123 - INFO - Collected 0 samples for CDDL-1.0
+2026-01-06 01:15:55,123 - INFO - 
+============================================================
+2026-01-06 01:15:55,123 - INFO - Processing 32/47: AFL-3.0
+2026-01-06 01:15:55,123 - INFO - ============================================================
+2026-01-06 01:15:55,123 - INFO - Collecting samples for AFL-3.0 (target: 50)
+2026-01-06 01:16:00,419 - INFO - [AFL-3.0] 1/50 - ps2homebrew/Open-PS2-Loader (2687 stars)
+2026-01-06 01:16:01,917 - INFO - [AFL-3.0] 2/50 - pypa/bandersnatch (518 stars)
+2026-01-06 01:16:04,182 - INFO - [AFL-3.0] 3/50 - olegkoval/magento2-regenerate_url_rewrites (439 stars)
+2026-01-06 01:16:06,429 - INFO - [AFL-3.0] 4/50 - arthurnn/memcached (436 stars)
+2026-01-06 01:16:08,699 - INFO - [AFL-3.0] 5/50 - cbwang505/CVE-2019-0708-EXP-Windows (320 stars)
+2026-01-06 01:16:13,193 - INFO - [AFL-3.0] 6/50 - jreinke/magento-admin-theme (223 stars)
+2026-01-06 01:16:15,435 - INFO - [AFL-3.0] 7/50 - rickgaiser/neutrino (217 stars)
+2026-01-06 01:16:31,186 - INFO - [AFL-3.0] 8/50 - aresio/simpful (142 stars)
+2026-01-06 01:16:33,429 - INFO - [AFL-3.0] 9/50 - Strategery-Inc/Magento-InfiniteScroll (122 stars)
+2026-01-06 01:16:50,709 - INFO - [AFL-3.0] 10/50 - leap-ec/LEAP (101 stars)
+2026-01-06 01:16:53,712 - INFO - [AFL-3.0] 11/50 - smartdatasoft/smartblog (95 stars)
+2026-01-06 01:16:57,497 - INFO - [AFL-3.0] 12/50 - PrestaSafe/prettyblocks (88 stars)
+2026-01-06 01:17:01,265 - INFO - [AFL-3.0] 13/50 - fls-bioinformatics-core/genomics (83 stars)
+2026-01-06 01:17:09,560 - INFO - [AFL-3.0] 14/50 - Entropy-xcy/bitnet158 (70 stars)
+2026-01-06 01:17:13,967 - INFO - [AFL-3.0] 15/50 - PrestaShop/community-theme-16 (66 stars)
+2026-01-06 01:17:17,765 - INFO - [AFL-3.0] 16/50 - Veriteworks/CookieFix (65 stars)
+2026-01-06 01:17:41,716 - INFO - [AFL-3.0] 17/50 - sacdallago/biotrainer (47 stars)
+2026-01-06 01:17:44,011 - INFO - [AFL-3.0] 18/50 - ci-richard-mcelhinney/nhaystack (46 stars)
+2026-01-06 01:17:58,317 - INFO - [AFL-3.0] 19/50 - SvenGDK/Open-PS2-Loader (40 stars)
+2026-01-06 01:18:04,985 - INFO - [AFL-3.0] 20/50 - TeamEver/everpsblog (38 stars)
+2026-01-06 01:18:18,505 - INFO - [AFL-3.0] 21/50 - galaxyproject/usegalaxy-playbook (33 stars)
+2026-01-06 01:18:27,559 - INFO - [AFL-3.0] 22/50 - ifilot/opengl-cpp-course (29 stars)
+2026-01-06 01:18:55,276 - INFO - [AFL-3.0] 23/50 - EterfreeA/ThreadPool (18 stars)
+2026-01-06 01:19:05,027 - INFO - [AFL-3.0] 24/50 - Kaudaj/prestashop-maker (17 stars)
+2026-01-06 01:19:10,269 - INFO - [AFL-3.0] 25/50 - TeamEver/everblock (17 stars)
+2026-01-06 01:19:35,662 - INFO - [AFL-3.0] 26/50 - TeamEver/everpsquotation (14 stars)
+2026-01-06 01:19:40,151 - INFO - [AFL-3.0] 27/50 - jhejlik/Mageek_OpenmageTheme (13 stars)
+2026-01-06 01:20:08,687 - INFO - [AFL-3.0] 28/50 - BuzzTech-API/API_ADS_6SEMESTE_2025.1 (11 stars)
+2026-01-06 01:20:10,937 - INFO - [AFL-3.0] 29/50 - vittorioromeo/Experiments (11 stars)
+2026-01-06 01:20:40,715 - WARNING - No more repos found for AFL-3.0 at page 3
+2026-01-06 01:20:40,716 - INFO - Collected 29 samples for AFL-3.0
+2026-01-06 01:20:40,716 - INFO - 
+============================================================
+2026-01-06 01:20:40,716 - INFO - Processing 33/47: CPL-1.0
+2026-01-06 01:20:40,716 - INFO - ============================================================
+2026-01-06 01:20:40,716 - INFO - Collecting samples for CPL-1.0 (target: 50)
+2026-01-06 01:20:42,187 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Acpl-1.0+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-06 01:20:42,188 - WARNING - No more repos found for CPL-1.0 at page 1
+2026-01-06 01:20:42,189 - INFO - Collected 0 samples for CPL-1.0
+2026-01-06 01:20:42,189 - INFO - 
+============================================================
+2026-01-06 01:20:42,189 - INFO - Processing 34/47: OSL-3.0
+2026-01-06 01:20:42,189 - INFO - ============================================================
+2026-01-06 01:20:42,189 - INFO - Collecting samples for OSL-3.0 (target: 50)
+2026-01-06 01:20:48,152 - INFO - [OSL-3.0] 1/50 - uvdesk/community-skeleton (17062 stars)
+2026-01-06 01:20:50,423 - INFO - [OSL-3.0] 2/50 - magento/magento2 (12023 stars)
+2026-01-06 01:20:54,917 - INFO - [OSL-3.0] 3/50 - sysprog21/lkmpg (8297 stars)
+2026-01-06 01:20:56,409 - INFO - [OSL-3.0] 4/50 - Aliucord/Aliucord (4504 stars)
+2026-01-06 01:21:01,665 - INFO - [OSL-3.0] 5/50 - LeanerCloud/AutoSpotting (2366 stars)
+2026-01-06 01:21:03,167 - INFO - [OSL-3.0] 6/50 - formio/formio (2254 stars)
+2026-01-06 01:21:09,170 - INFO - [OSL-3.0] 7/50 - spipu/html2pdf (1758 stars)
+2026-01-06 01:21:11,444 - INFO - [OSL-3.0] 8/50 - cweiske/jsonmapper (1573 stars)
+2026-01-06 01:21:15,147 - INFO - [OSL-3.0] 9/50 - riolubruh/YABDP4Nitro (1103 stars)
+2026-01-06 01:21:18,904 - INFO - [OSL-3.0] 10/50 - appserver-io/appserver (964 stars)
+2026-01-06 01:21:20,419 - INFO - [OSL-3.0] 11/50 - OpenMage/magento-lts (914 stars)
+2026-01-06 01:21:29,418 - INFO - [OSL-3.0] 12/50 - anantdgoel/ProjectFib (746 stars)
+2026-01-06 01:21:31,654 - INFO - [OSL-3.0] 13/50 - CitizensDev/Citizens2 (697 stars)
+2026-01-06 01:21:37,687 - INFO - [OSL-3.0] 14/50 - OpenMage/magento-mirror (680 stars)
+2026-01-06 01:21:41,483 - INFO - [OSL-3.0] 15/50 - scandipwa/scandipwa (555 stars)
+2026-01-06 01:21:47,450 - INFO - [OSL-3.0] 16/50 - magesuite/magepack (437 stars)
+2026-01-06 01:22:06,181 - INFO - [OSL-3.0] 17/50 - scandiweb/satoshi-hyva (284 stars)
+2026-01-06 01:22:16,746 - INFO - [OSL-3.0] 18/50 - minical/minical (234 stars)
+2026-01-06 01:22:18,935 - INFO - [OSL-3.0] 19/50 - halfgaar/FlashMQ (234 stars)
+2026-01-06 01:22:26,444 - INFO - [OSL-3.0] 20/50 - davidalger/capistrano-magento2 (224 stars)
+2026-01-06 01:22:30,956 - INFO - [OSL-3.0] 21/50 - PrestaShop/PrestaShop-webservice-lib (215 stars)
+2026-01-06 01:22:36,954 - INFO - [OSL-3.0] 22/50 - slicknode/slicknode (209 stars)
+2026-01-06 01:22:40,715 - INFO - [OSL-3.0] 23/50 - yireo/Yireo_Webp2 (206 stars)
+2026-01-06 01:23:00,227 - INFO - [OSL-3.0] 24/50 - Xtraball/Siberian (168 stars)
+2026-01-06 01:23:11,480 - INFO - [OSL-3.0] 25/50 - semaio/Magento2-ConfigImportExport (161 stars)
+2026-01-06 01:23:28,787 - INFO - [OSL-3.0] 26/50 - magento-hackathon/Hackathon_MageMonitoring (131 stars)
+2026-01-06 01:23:33,229 - INFO - [OSL-3.0] 27/50 - innocms/innocms (122 stars)
+2026-01-06 01:23:48,238 - INFO - [OSL-3.0] 28/50 - ergonode/backend (106 stars)
+2026-01-06 01:23:50,484 - INFO - [OSL-3.0] 29/50 - powercord-org/powercord-backend (103 stars)
+2026-01-06 01:23:57,241 - INFO - [OSL-3.0] 30/50 - scandipwa/magento-docker (102 stars)
+2026-01-06 01:23:59,495 - INFO - [OSL-3.0] 31/50 - experius/Magento-2-Module-Experius-WysiwygDownloads (102 stars)
+2026-01-06 01:24:28,451 - INFO - [OSL-3.0] 32/50 - lightspeedretail/webstore (86 stars)
+2026-01-06 01:24:34,516 - INFO - [OSL-3.0] 33/50 - EcomDev/EcomDev_LayoutCompiler (84 stars)
+2026-01-06 01:26:36,771 - INFO - [OSL-3.0] 34/50 - rafaelstz/magento2-quicklink (50 stars)
+2026-01-06 01:26:48,007 - INFO - [OSL-3.0] 35/50 - quoll/mulgara (47 stars)
+2026-01-06 01:26:51,941 - INFO - [OSL-3.0] 36/50 - ClickerMonkey/TrieHard (47 stars)
+2026-01-06 01:27:08,296 - INFO - [OSL-3.0] 37/50 - Elastic-Suite/gally (43 stars)
+2026-01-06 01:27:49,533 - INFO - [OSL-3.0] 38/50 - witrin/magento-gifts (37 stars)
+2026-01-06 01:28:07,348 - INFO - [OSL-3.0] 39/50 - walkwizus/magento2-module-meilisearch (35 stars)
+2026-01-06 01:28:28,427 - INFO - [OSL-3.0] 40/50 - JosephLeedy/magento2-module-custom-fees (34 stars)
+2026-01-06 01:28:32,113 - INFO - [OSL-3.0] 41/50 - nullishamy/kate (34 stars)
+2026-01-06 01:29:02,863 - INFO - [OSL-3.0] 42/50 - hidonet/magento2-language-tr_tr (32 stars)
+2026-01-06 01:29:13,381 - INFO - [OSL-3.0] 43/50 - Crunch/Crunch-2 (31 stars)
+2026-01-06 01:29:40,424 - INFO - [OSL-3.0] 44/50 - MultiSafepay/Magento2Msp (29 stars)
+2026-01-06 01:29:44,897 - INFO - [OSL-3.0] 45/50 - DreamingRaven/python-fhez (29 stars)
+2026-01-06 01:29:51,644 - INFO - [OSL-3.0] 46/50 - Nosto/nosto-magento (27 stars)
+2026-01-06 01:30:20,873 - INFO - [OSL-3.0] 47/50 - jjafuller/DarkRoomW (24 stars)
+2026-01-06 01:30:50,164 - INFO - [OSL-3.0] 48/50 - ItsVipra/ProToots (23 stars)
+2026-01-06 01:31:00,672 - INFO - [OSL-3.0] 49/50 - melodi-lab/gmtk (23 stars)
+2026-01-06 01:32:39,129 - INFO - [OSL-3.0] 50/50 - integry/livecart (18 stars)
+2026-01-06 01:32:39,130 - INFO - Collected 50 samples for OSL-3.0
+2026-01-06 01:32:39,130 - INFO - 
+============================================================
+2026-01-06 01:32:39,131 - INFO - Processing 35/47: WTFPL
+2026-01-06 01:32:39,131 - INFO - ============================================================
+2026-01-06 01:32:39,131 - INFO - Collecting samples for WTFPL (target: 50)
+2026-01-06 01:32:44,670 - INFO - [WTFPL] 1/50 - denysdovhan/wtfjs (37559 stars)
+2026-01-06 01:32:46,859 - INFO - [WTFPL] 2/50 - satwikkansal/wtfpython (36849 stars)
+2026-01-06 01:32:49,104 - INFO - [WTFPL] 3/50 - ziadoz/awesome-php (32268 stars)
+2026-01-06 01:33:00,364 - INFO - [WTFPL] 4/50 - leisurelicht/wtfpython-cn (12758 stars)
+2026-01-06 01:33:01,864 - INFO - [WTFPL] 5/50 - doocs/md (11361 stars)
+2026-01-06 01:33:05,607 - INFO - [WTFPL] 6/50 - aemkei/jsfuck (8547 stars)
+2026-01-06 01:33:07,865 - INFO - [WTFPL] 7/50 - bestony/logoly (7903 stars)
+2026-01-06 01:33:12,368 - INFO - [WTFPL] 8/50 - masonr/yet-another-bench-script (6080 stars)
+2026-01-06 01:33:16,857 - INFO - [WTFPL] 9/50 - ThoughtfulDev/EagleEye (4979 stars)
+2026-01-06 01:33:19,103 - INFO - [WTFPL] 10/50 - inputsh/awesome-linux (4835 stars)
+2026-01-06 01:33:26,630 - INFO - [WTFPL] 11/50 - HotBitmapGG/bilibili-android-client (4490 stars)
+2026-01-06 01:33:32,624 - INFO - [WTFPL] 12/50 - Bo0oM/fuzz.txt (3258 stars)
+2026-01-06 01:33:37,132 - INFO - [WTFPL] 13/50 - tomdionysus/foaas (3064 stars)
+2026-01-06 01:33:40,878 - INFO - [WTFPL] 14/50 - onedr0p/home-ops (2685 stars)
+2026-01-06 01:33:45,391 - INFO - [WTFPL] 15/50 - satazor/js-spark-md5 (2598 stars)
+2026-01-06 01:33:58,145 - INFO - [WTFPL] 16/50 - paco0x/amm-arbitrageur (2001 stars)
+2026-01-06 01:34:02,653 - INFO - [WTFPL] 17/50 - JideGuru/FlutterSocialAppUIKit (1984 stars)
+2026-01-06 01:34:06,387 - INFO - [WTFPL] 18/50 - mashirozx/Pixiv-Nginx (1952 stars)
+2026-01-06 01:34:08,632 - INFO - [WTFPL] 19/50 - soulwire/fit.js (1884 stars)
+2026-01-06 01:34:10,136 - INFO - [WTFPL] 20/50 - devxoul/Toaster (1859 stars)
+2026-01-06 01:34:16,927 - INFO - [WTFPL] 21/50 - zmwangx/rust-ffmpeg (1769 stars)
+2026-01-06 01:34:23,642 - INFO - [WTFPL] 22/50 - vx3r/wg-gen-web (1703 stars)
+2026-01-06 01:34:31,914 - INFO - [WTFPL] 23/50 - starsliao/TenSunS (1581 stars)
+2026-01-06 01:34:37,908 - INFO - [WTFPL] 24/50 - brianleroux/wtfjs (1430 stars)
+2026-01-06 01:34:44,662 - INFO - [WTFPL] 25/50 - lixuancn/LaneWeChat (1384 stars)
+2026-01-06 01:34:47,657 - INFO - [WTFPL] 26/50 - captn3m0/google-sre-ebook (1346 stars)
+2026-01-06 01:34:52,175 - INFO - [WTFPL] 27/50 - mroth/unindexed (1328 stars)
+2026-01-06 01:34:56,688 - INFO - [WTFPL] 28/50 - KrumpetPirate/AAXtoMP3 (1271 stars)
+2026-01-06 01:34:58,918 - INFO - [WTFPL] 29/50 - sighook/pixload (1267 stars)
+2026-01-06 01:35:09,406 - INFO - [WTFPL] 30/50 - gbprod/yanky.nvim (1185 stars)
+2026-01-06 01:35:10,907 - INFO - [WTFPL] 31/50 - samhocevar/portable-file-dialogs (1184 stars)
+2026-01-06 01:35:13,174 - INFO - [WTFPL] 32/50 - scallyw4g/bonsai (1145 stars)
+2026-01-06 01:35:24,425 - INFO - [WTFPL] 33/50 - datenwolf/linmath.h (1017 stars)
+2026-01-06 01:35:28,926 - INFO - [WTFPL] 34/50 - clemfromspace/scrapy-selenium (958 stars)
+2026-01-06 01:35:43,176 - INFO - [WTFPL] 35/50 - kroitor/gjk.c (889 stars)
+2026-01-06 01:35:54,450 - INFO - [WTFPL] 36/50 - chxj1992/kline (805 stars)
+2026-01-06 01:36:01,212 - INFO - [WTFPL] 37/50 - thieman/dagobah (766 stars)
+2026-01-06 01:36:25,568 - INFO - [WTFPL] 38/50 - oleganza/CoreBitcoin (726 stars)
+2026-01-06 01:36:36,071 - INFO - [WTFPL] 39/50 - xunki/RemoteDesktopManage (672 stars)
+2026-01-06 01:36:37,576 - INFO - [WTFPL] 40/50 - phlinhng/v2ray-tcp-tls-web (665 stars)
+2026-01-06 01:36:42,067 - INFO - [WTFPL] 41/50 - xijo/reverse_markdown (660 stars)
+2026-01-06 01:36:54,067 - INFO - [WTFPL] 42/50 - aartaka/pretty.c (633 stars)
+2026-01-06 01:36:56,327 - INFO - [WTFPL] 43/50 - paul/progress_bar (631 stars)
+2026-01-06 01:37:05,335 - INFO - [WTFPL] 44/50 - wesbos/javascript-drones (615 stars)
+2026-01-06 01:37:34,587 - INFO - [WTFPL] 45/50 - porsager/flems (538 stars)
+2026-01-06 01:37:59,358 - INFO - [WTFPL] 46/50 - ishanvyas22/awesome-open-source-systems (495 stars)
+2026-01-06 01:38:23,362 - INFO - [WTFPL] 47/50 - nodusclient/gaslight (438 stars)
+2026-01-06 01:38:31,620 - INFO - [WTFPL] 48/50 - pancakeswap/pancake-farm (427 stars)
+2026-01-06 01:38:36,875 - INFO - [WTFPL] 49/50 - Mafyuh/iac (414 stars)
+2026-01-06 01:38:54,129 - INFO - [WTFPL] 50/50 - aemkei/fishbone.js (400 stars)
+2026-01-06 01:38:54,130 - INFO - Collected 50 samples for WTFPL
+2026-01-06 01:38:54,130 - INFO - 
+============================================================
+2026-01-06 01:38:54,130 - INFO - Processing 36/47: MPL-1.1
+2026-01-06 01:38:54,130 - INFO - ============================================================
+2026-01-06 01:38:54,130 - INFO - Collecting samples for MPL-1.1 (target: 50)
+2026-01-06 01:52:04,334 - INFO - Collected 0 samples for MPL-1.1
+2026-01-06 01:52:04,334 - INFO - 
+============================================================
+2026-01-06 01:52:04,335 - INFO - Processing 37/47: CC-BY-3.0
+2026-01-06 01:52:04,335 - INFO - ============================================================
+2026-01-06 01:52:04,335 - INFO - Collecting samples for CC-BY-3.0 (target: 50)
+2026-01-06 01:52:33,344 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/frenck/awesome-home-assistant/license
+2026-01-06 02:02:48,506 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/HuantWang/SUPERSONIC/license
+2026-01-06 02:04:42,341 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/archguard/book/license
+2026-01-06 02:05:18,147 - INFO - Collected 0 samples for CC-BY-3.0
+2026-01-06 02:05:18,147 - INFO - 
+============================================================
+2026-01-06 02:05:18,147 - INFO - Processing 38/47: EUPL-1.2
+2026-01-06 02:05:18,147 - INFO - ============================================================
+2026-01-06 02:05:18,147 - INFO - Collecting samples for EUPL-1.2 (target: 50)
+2026-01-06 02:05:24,226 - INFO - [EUPL-1.2] 1/50 - eza-community/eza (19265 stars)
+2026-01-06 02:05:25,707 - INFO - [EUPL-1.2] 2/50 - wled/WLED (17285 stars)
+2026-01-06 02:05:27,945 - INFO - [EUPL-1.2] 3/50 - ogham/dog (6579 stars)
+2026-01-06 02:05:32,452 - INFO - [EUPL-1.2] 4/50 - zone-eu/wildduck (2060 stars)
+2026-01-06 02:05:38,452 - INFO - [EUPL-1.2] 5/50 - gdraheim/docker-systemctl-replacement (1539 stars)
+2026-01-06 02:05:39,948 - INFO - [EUPL-1.2] 6/50 - gempy-project/gempy (1212 stars)
+2026-01-06 02:05:47,453 - INFO - [EUPL-1.2] 7/50 - pagopa/io-app (680 stars)
+2026-01-06 02:05:49,714 - INFO - [EUPL-1.2] 8/50 - zone-eu/zone-mta (655 stars)
+2026-01-06 02:06:02,542 - INFO - [EUPL-1.2] 9/50 - xournalpp/xournalpp_mobile (463 stars)
+2026-01-06 02:06:09,997 - INFO - [EUPL-1.2] 10/50 - v0lta/PyTorch-Wavelet-Toolbox (402 stars)
+2026-01-06 02:06:11,483 - INFO - [EUPL-1.2] 11/50 - Set-OutlookSignatures/Set-OutlookSignatures (383 stars)
+2026-01-06 02:06:18,999 - INFO - [EUPL-1.2] 12/50 - svt/encore (310 stars)
+2026-01-06 02:06:42,244 - INFO - [EUPL-1.2] 13/50 - EUSurvey/EUSURVEY (200 stars)
+2026-01-06 02:06:48,244 - INFO - [EUPL-1.2] 14/50 - CamilleScholtz/swmpc (189 stars)
+2026-01-06 02:06:52,059 - INFO - [EUPL-1.2] 15/50 - polito/students-app (183 stars)
+2026-01-06 02:07:09,251 - INFO - [EUPL-1.2] 16/50 - ec-jrc/lisflood-code (152 stars)
+2026-01-06 02:07:13,776 - INFO - [EUPL-1.2] 17/50 - THLfi/koronavilkku-android (150 stars)
+2026-01-06 02:07:22,759 - INFO - [EUPL-1.2] 18/50 - slovensko-digital/autogram (139 stars)
+2026-01-06 02:07:55,051 - INFO - [EUPL-1.2] 19/50 - silkeh/docker-clang (108 stars)
+2026-01-06 02:08:19,028 - INFO - [EUPL-1.2] 20/50 - gematik/E-Rezept-App-Android (86 stars)
+2026-01-06 02:08:21,296 - INFO - [EUPL-1.2] 21/50 - xfhg/intercept (85 stars)
+2026-01-06 02:08:34,055 - INFO - [EUPL-1.2] 22/50 - Seelengrab/Supposition.jl (82 stars)
+2026-01-06 02:08:42,524 - INFO - [EUPL-1.2] 23/50 - eblocker/eblocker (81 stars)
+2026-01-06 02:09:17,792 - INFO - [EUPL-1.2] 24/50 - europeana/keycloak-theme (72 stars)
+2026-01-06 02:09:32,813 - INFO - [EUPL-1.2] 25/50 - searchmarkers/mark-my-search (66 stars)
+2026-01-06 02:09:43,286 - INFO - [EUPL-1.2] 26/50 - DedeHai/WLED-ESPNow-Remote (63 stars)
+2026-01-06 02:09:49,303 - INFO - [EUPL-1.2] 27/50 - nlsfi/HASlib (60 stars)
+2026-01-06 02:09:49,781 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/ThijsRay/podimo/license
+2026-01-06 02:10:23,089 - INFO - [EUPL-1.2] 28/50 - spyrales/gouvdown (53 stars)
+2026-01-06 02:10:46,479 - INFO - [EUPL-1.2] 29/50 - entur/schema2proto (48 stars)
+2026-01-06 02:10:51,579 - INFO - [EUPL-1.2] 30/50 - v0lta/Jax-Wavelet-Toolbox (48 stars)
+2026-01-06 02:10:59,851 - INFO - [EUPL-1.2] 31/50 - silkeh/pdns_api.sh (48 stars)
+2026-01-06 02:11:26,101 - INFO - [EUPL-1.2] 32/50 - europeana/corelib (44 stars)
+2026-01-06 02:11:31,331 - INFO - [EUPL-1.2] 33/50 - Kaskadee/rpaextract (43 stars)
+2026-01-06 02:11:46,352 - INFO - [EUPL-1.2] 34/50 - OptimistikSAS/OIBus (41 stars)
+2026-01-06 02:11:54,560 - INFO - [EUPL-1.2] 35/50 - Governikus/eidas-middleware (40 stars)
+2026-01-06 02:12:34,316 - INFO - [EUPL-1.2] 36/50 - MinBZK/poc-machine-law (35 stars)
+2026-01-06 02:12:38,072 - INFO - [EUPL-1.2] 37/50 - entur/sdk (35 stars)
+2026-01-06 02:12:40,310 - INFO - [EUPL-1.2] 38/50 - slovensko-digital/slovensko-sk-api (35 stars)
+2026-01-06 02:12:57,603 - INFO - [EUPL-1.2] 39/50 - ec-jrc/re3gistry (33 stars)
+2026-01-06 02:13:00,570 - INFO - [EUPL-1.2] 40/50 - Amsterdam/design-system (33 stars)
+2026-01-06 02:13:56,108 - INFO - [EUPL-1.2] 41/50 - ec-jrc/pyPoseidon (27 stars)
+2026-01-06 02:14:11,096 - INFO - [EUPL-1.2] 42/50 - tmfg/digitraffic (26 stars)
+2026-01-06 02:14:39,635 - INFO - [EUPL-1.2] 43/50 - italia/spid-shibboleth-proxy-docker (24 stars)
+2026-01-06 02:14:55,379 - INFO - [EUPL-1.2] 44/50 - ctt-gob-es/oaw (23 stars)
+2026-01-06 02:15:10,722 - INFO - [EUPL-1.2] 45/50 - alkem-io/client-web (23 stars)
+2026-01-06 02:15:55,835 - INFO - [EUPL-1.2] 46/50 - LostInZoom/cartagen (21 stars)
+2026-01-06 02:16:09,246 - INFO - [EUPL-1.2] 47/50 - cointracer/cointracer-desktop (21 stars)
+2026-01-06 02:16:20,503 - INFO - [EUPL-1.2] 48/50 - GruberMarkus/Export-RecipientPermissions (20 stars)
+2026-01-06 02:16:33,279 - INFO - [EUPL-1.2] 49/50 - dej611/spid-react-button (20 stars)
+2026-01-06 02:17:10,035 - INFO - [EUPL-1.2] 50/50 - pldn/LDWizard (18 stars)
+2026-01-06 02:17:10,036 - INFO - Collected 50 samples for EUPL-1.2
+2026-01-06 02:17:10,036 - INFO - 
+============================================================
+2026-01-06 02:17:10,037 - INFO - Processing 39/47: ODbL-1.0
+2026-01-06 02:17:10,037 - INFO - ============================================================
+2026-01-06 02:17:10,037 - INFO - Collecting samples for ODbL-1.0 (target: 50)
+2026-01-06 02:17:15,487 - INFO - [ODbL-1.0] 1/50 - dr5hn/countries-states-cities-database (9124 stars)
+2026-01-06 02:17:17,713 - INFO - [ODbL-1.0] 2/50 - mledoze/countries (6161 stars)
+2026-01-06 02:17:20,003 - INFO - [ODbL-1.0] 3/50 - tinyworldmap/tiny-world-map (1416 stars)
+2026-01-06 02:17:25,986 - INFO - [ODbL-1.0] 4/50 - mostafa-kheibary/tehran-metro-data (207 stars)
+2026-01-06 02:17:29,742 - INFO - [ODbL-1.0] 5/50 - vc1492a/Hey-Waldo (176 stars)
+2026-01-06 02:17:33,537 - INFO - [ODbL-1.0] 6/50 - trainline-eu/stations (128 stars)
+2026-01-06 02:17:43,237 - INFO - [ODbL-1.0] 7/50 - LucMarechal/Soft-Robotics-Materials-Database (97 stars)
+2026-01-06 02:18:08,746 - INFO - [ODbL-1.0] 8/50 - paezha/idealista18 (53 stars)
+2026-01-06 02:18:21,515 - INFO - [ODbL-1.0] 9/50 - jazmichaelking/mastodon-near-me (44 stars)
+2026-01-06 02:18:47,014 - INFO - [ODbL-1.0] 10/50 - perericr/night-trains-map (21 stars)
+2026-01-06 02:18:49,265 - INFO - [ODbL-1.0] 11/50 - thejeshgn/blocked (19 stars)
+2026-01-06 02:18:54,529 - INFO - [ODbL-1.0] 12/50 - ramajoballester/UC3M-LP (18 stars)
+2026-01-06 02:19:34,899 - WARNING - No more repos found for ODbL-1.0 at page 2
+2026-01-06 02:19:34,900 - INFO - Collected 12 samples for ODbL-1.0
+2026-01-06 02:19:34,901 - INFO - 
+============================================================
+2026-01-06 02:19:34,901 - INFO - Processing 40/47: BSL-1.0
+2026-01-06 02:19:34,901 - INFO - ============================================================
+2026-01-06 02:19:34,901 - INFO - Collecting samples for BSL-1.0 (target: 50)
+2026-01-06 02:19:40,211 - INFO - [BSL-1.0] 1/50 - catchorg/Catch2 (20082 stars)
+2026-01-06 02:20:16,967 - INFO - [BSL-1.0] 2/50 - boostorg/hana (1824 stars)
+2026-01-06 02:21:05,749 - INFO - [BSL-1.0] 3/50 - ldionne/dyno (1031 stars)
+2026-01-06 02:21:43,783 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/dlang/druntime/license
+2026-01-06 02:22:37,324 - INFO - [BSL-1.0] 4/50 - haptork/easyLambda (494 stars)
+2026-01-06 02:22:53,824 - INFO - [BSL-1.0] 5/50 - kongaskristjan/fire-hpp (453 stars)
+2026-01-06 02:23:16,641 - INFO - [BSL-1.0] 6/50 - Overv/OOGL (412 stars)
+2026-01-06 02:23:23,403 - INFO - [BSL-1.0] 7/50 - kainjow/Mustache (388 stars)
+2026-01-06 02:23:36,899 - INFO - [BSL-1.0] 8/50 - MrSmith33/vox (363 stars)
+2026-01-06 02:23:59,418 - INFO - [BSL-1.0] 9/50 - cole-trapnell-lab/cufflinks (320 stars)
+2026-01-06 02:24:09,179 - INFO - [BSL-1.0] 10/50 - ericniebler/meta (312 stars)
+2026-01-06 02:24:11,439 - INFO - [BSL-1.0] 11/50 - tdp2110/crafting-interpreters-rs (306 stars)
+2026-01-06 02:24:23,425 - INFO - [BSL-1.0] 12/50 - mabrarov/asio_samples (295 stars)
+2026-01-06 02:24:48,209 - INFO - [BSL-1.0] 13/50 - stdcpp-audio/libstdaudio (274 stars)
+2026-01-06 02:25:03,943 - INFO - [BSL-1.0] 14/50 - foonathan/array (257 stars)
+2026-01-06 02:25:06,213 - INFO - [BSL-1.0] 15/50 - crossbario/autobahn-cpp (255 stars)
+2026-01-06 02:26:15,966 - INFO - [BSL-1.0] 16/50 - lu-zero/bmdtools (201 stars)
+2026-01-06 02:26:36,216 - INFO - [BSL-1.0] 17/50 - Team-Silver-Sphere/SquadJS (190 stars)
+2026-01-06 02:26:55,329 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/mrexodia/zig-cross/license
+2026-01-06 02:27:24,664 - INFO - [BSL-1.0] 18/50 - jfalcou/spy (157 stars)
+2026-01-06 02:28:03,669 - INFO - [BSL-1.0] 19/50 - boostorg/callable_traits (137 stars)
+2026-01-06 02:28:10,437 - INFO - [BSL-1.0] 20/50 - vitaut/_._ (134 stars)
+2026-01-06 02:28:25,417 - INFO - [BSL-1.0] 21/50 - MrSmith33/voxelman (129 stars)
+2026-01-06 02:29:10,465 - INFO - [BSL-1.0] 22/50 - ldionne/mpl11 (116 stars)
+2026-01-06 02:29:15,713 - INFO - [BSL-1.0] 23/50 - gecko0307/electronvolt (114 stars)
+2026-01-06 02:29:26,216 - INFO - [BSL-1.0] 24/50 - Geri-Borbas/Clipper (112 stars)
+2026-01-06 02:29:46,476 - INFO - [BSL-1.0] 25/50 - viboes/std-make (108 stars)
+2026-01-06 02:30:35,606 - INFO - [BSL-1.0] 26/50 - Ethan-Tseng/Neural_Nano-Optics (97 stars)
+2026-01-06 02:30:56,588 - INFO - [BSL-1.0] 27/50 - DaehwanKimLab/tophat (92 stars)
+2026-01-06 02:31:00,343 - INFO - [BSL-1.0] 28/50 - cruisercoder/cppstddb (92 stars)
+2026-01-06 02:32:42,594 - INFO - [BSL-1.0] 29/50 - ocaml-community/ocamlscript (76 stars)
+2026-01-06 02:32:56,108 - INFO - [BSL-1.0] 30/50 - gecko0307/dmech (74 stars)
+2026-01-06 02:32:58,353 - INFO - [BSL-1.0] 31/50 - gentryx/libflatarray (74 stars)
+2026-01-06 02:35:22,858 - INFO - [BSL-1.0] 32/50 - sschaetz/aura (57 stars)
+2026-01-06 02:35:31,117 - INFO - [BSL-1.0] 33/50 - jfalcou/kumi (57 stars)
+2026-01-06 02:35:58,121 - INFO - [BSL-1.0] 34/50 - ckormanyos/wide-decimal (54 stars)
+2026-01-06 02:36:07,124 - INFO - [BSL-1.0] 35/50 - STEllAR-GROUP/octotiger (53 stars)
+2026-01-06 02:37:30,699 - INFO - [BSL-1.0] 36/50 - myGiter/autosar-framework (47 stars)
+2026-01-06 02:37:31,139 - ERROR - API request failed: 404 Client Error: Not Found for url: https://api.github.com/repos/IRobot1/clipper2-ts/license
+2026-01-06 02:37:52,124 - INFO - [BSL-1.0] 37/50 - beached/json_to_cpp (46 stars)
+2026-01-06 02:38:07,135 - INFO - [BSL-1.0] 38/50 - pyrtsa/poly (45 stars)
+2026-01-06 02:38:42,742 - INFO - [BSL-1.0] 39/50 - Coollab-Art/imgui_gradient (44 stars)
+2026-01-06 02:40:36,561 - INFO - [BSL-1.0] 40/50 - ThinkerJack/jui (38 stars)
+2026-01-06 02:40:43,200 - INFO - [BSL-1.0] 41/50 - PolyplexEngine/libpp (37 stars)
+2026-01-06 02:41:12,981 - INFO - [BSL-1.0] 42/50 - jfalcou/raberu (36 stars)
+2026-01-06 02:41:45,987 - INFO - [BSL-1.0] 43/50 - Inochi2D/numem (34 stars)
+2026-01-06 02:42:21,254 - INFO - [BSL-1.0] 44/50 - jmdavis/dxml (33 stars)
+2026-01-06 02:42:31,077 - INFO - [BSL-1.0] 45/50 - DLangGamedev/bindbc-wgpu (32 stars)
+2026-01-06 02:43:16,778 - INFO - [BSL-1.0] 46/50 - pkeir/ctfft (31 stars)
+2026-01-06 02:43:43,790 - INFO - [BSL-1.0] 47/50 - Johnnoe2618/large-linear-algebra (30 stars)
+2026-01-06 02:45:03,227 - INFO - [BSL-1.0] 48/50 - gecko0307/cook2 (27 stars)
+2026-01-06 02:45:24,200 - INFO - [BSL-1.0] 49/50 - doug-moen/openscad2 (27 stars)
+2026-01-06 02:45:42,958 - INFO - [BSL-1.0] 50/50 - bitwizeshift/Delegate (26 stars)
+2026-01-06 02:45:42,959 - INFO - Collected 50 samples for BSL-1.0
+2026-01-06 02:45:42,959 - INFO - 
+============================================================
+2026-01-06 02:45:42,959 - INFO - Processing 41/47: OpenSSL
+2026-01-06 02:45:42,959 - INFO - ============================================================
+2026-01-06 02:45:42,959 - INFO - Collecting samples for OpenSSL (target: 50)
+2026-01-06 02:45:44,216 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Aopenssl+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-06 02:45:44,217 - WARNING - No more repos found for OpenSSL at page 1
+2026-01-06 02:45:44,218 - INFO - Collected 0 samples for OpenSSL
+2026-01-06 02:45:44,218 - INFO - 
+============================================================
+2026-01-06 02:45:44,218 - INFO - Processing 42/47: PHP-3.0
+2026-01-06 02:45:44,218 - INFO - ============================================================
+2026-01-06 02:45:44,218 - INFO - Collecting samples for PHP-3.0 (target: 50)
+2026-01-06 02:45:45,700 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Aphp-3.0+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-06 02:45:45,700 - WARNING - No more repos found for PHP-3.0 at page 1
+2026-01-06 02:45:45,701 - INFO - Collected 0 samples for PHP-3.0
+2026-01-06 02:45:45,701 - INFO - 
+============================================================
+2026-01-06 02:45:45,701 - INFO - Processing 43/47: BUSL-1.1
+2026-01-06 02:45:45,701 - INFO - ============================================================
+2026-01-06 02:45:45,702 - INFO - Collecting samples for BUSL-1.1 (target: 50)
+2026-01-06 02:45:47,369 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Abusl-1.1+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-06 02:45:47,369 - WARNING - No more repos found for BUSL-1.1 at page 1
+2026-01-06 02:45:47,370 - INFO - Collected 0 samples for BUSL-1.1
+2026-01-06 02:45:47,370 - INFO - 
+============================================================
+2026-01-06 02:45:47,370 - INFO - Processing 44/47: SSPL-1.0
+2026-01-06 02:45:47,371 - INFO - ============================================================
+2026-01-06 02:45:47,371 - INFO - Collecting samples for SSPL-1.0 (target: 50)
+2026-01-06 02:45:48,725 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Asspl-1.0+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-06 02:45:48,725 - WARNING - No more repos found for SSPL-1.0 at page 1
+2026-01-06 02:45:48,726 - INFO - Collected 0 samples for SSPL-1.0
+2026-01-06 02:45:48,726 - INFO - 
+============================================================
+2026-01-06 02:45:48,726 - INFO - Processing 45/47: BlueOak-1.0.0
+2026-01-06 02:45:48,727 - INFO - ============================================================
+2026-01-06 02:45:48,727 - INFO - Collecting samples for BlueOak-1.0.0 (target: 50)
+2026-01-06 02:45:52,711 - INFO - [BlueOak-1.0.0] 1/50 - isaacs/rimraf (5827 stars)
+2026-01-06 02:45:55,723 - INFO - [BlueOak-1.0.0] 2/50 - isaacs/minimatch (3446 stars)
+2026-01-06 02:47:06,165 - WARNING - No more repos found for BlueOak-1.0.0 at page 2
+2026-01-06 02:47:06,166 - INFO - Collected 2 samples for BlueOak-1.0.0
+2026-01-06 02:47:06,166 - INFO - 
+============================================================
+2026-01-06 02:47:06,166 - INFO - Processing 46/47: MulanPSL-2.0
+2026-01-06 02:47:06,166 - INFO - ============================================================
+2026-01-06 02:47:06,166 - INFO - Collecting samples for MulanPSL-2.0 (target: 50)
+2026-01-06 02:47:11,738 - INFO - [MulanPSL-2.0] 1/50 - OpenXiangShan/XiangShan (6831 stars)
+2026-01-06 02:47:13,233 - INFO - [MulanPSL-2.0] 2/50 - oceanbase/miniob (4314 stars)
+2026-01-06 02:47:14,731 - INFO - [MulanPSL-2.0] 3/50 - OpenNJet/OpenNJet (1155 stars)
+2026-01-06 02:47:16,254 - INFO - [MulanPSL-2.0] 4/50 - THU-DSP-LAB/ventus-gpgpu (859 stars)
+2026-01-06 02:47:18,491 - INFO - [MulanPSL-2.0] 5/50 - opengauss-mirror/openGauss-server (758 stars)
+2026-01-06 02:47:20,827 - INFO - [MulanPSL-2.0] 6/50 - javaLuo/react-admin (561 stars)
+2026-01-06 02:47:28,263 - INFO - [MulanPSL-2.0] 7/50 - SJTU-IPADS/OS-Course-Lab (478 stars)
+2026-01-06 02:47:30,529 - INFO - [MulanPSL-2.0] 8/50 - junkai-li/NetCoreKevin (410 stars)
+2026-01-06 02:47:38,763 - INFO - [MulanPSL-2.0] 9/50 - PKUHPC/OpenSCOW (311 stars)
+2026-01-06 02:47:48,501 - INFO - [MulanPSL-2.0] 10/50 - RV-BOSC/OpenNoC (215 stars)
+2026-01-06 02:47:52,999 - INFO - [MulanPSL-2.0] 11/50 - tobeflyboy/springboot-freemarker (194 stars)
+2026-01-06 02:47:55,242 - INFO - [MulanPSL-2.0] 12/50 - 9527qingfeng/hantang-nihaixia-follower (187 stars)
+2026-01-06 02:48:02,755 - INFO - [MulanPSL-2.0] 13/50 - OpenXiangShan/difftest (166 stars)
+2026-01-06 02:48:20,769 - INFO - [MulanPSL-2.0] 14/50 - hust-open-atom-club/robustone-online (116 stars)
+2026-01-06 02:48:32,026 - INFO - [MulanPSL-2.0] 15/50 - EM-GeekLab/LLMOne (86 stars)
+2026-01-06 02:48:35,016 - INFO - [MulanPSL-2.0] 16/50 - openHiTLS/openHiTLS (80 stars)
+2026-01-06 02:49:22,297 - INFO - [MulanPSL-2.0] 17/50 - falcon-infra/falconfs (50 stars)
+2026-01-06 02:49:36,567 - INFO - [MulanPSL-2.0] 18/50 - FlowerBlackG/OneTJ (42 stars)
+2026-01-06 02:50:30,573 - INFO - [MulanPSL-2.0] 19/50 - hehehero/ai-answer-assistant (28 stars)
+2026-01-06 02:50:59,064 - INFO - [MulanPSL-2.0] 20/50 - OpenXiangShan/Deterload (24 stars)
+2026-01-06 02:51:26,801 - INFO - [MulanPSL-2.0] 21/50 - open-cangjie/hello-cangjie (20 stars)
+2026-01-06 02:52:26,840 - INFO - [MulanPSL-2.0] 22/50 - lj-cug/OpenGeoModeller (17 stars)
+2026-01-06 02:52:50,095 - INFO - [MulanPSL-2.0] 23/50 - In2Sec/DiveFuzz (14 stars)
+2026-01-06 02:53:05,851 - INFO - [MulanPSL-2.0] 24/50 - mrcao20/McQuickBoot (13 stars)
+2026-01-06 02:53:07,375 - INFO - [MulanPSL-2.0] 25/50 - retroSoC/retroSoC (13 stars)
+2026-01-06 02:53:17,112 - INFO - [MulanPSL-2.0] 26/50 - isnthzy/lightsss-chiplab (13 stars)
+2026-01-06 02:54:38,271 - WARNING - No more repos found for MulanPSL-2.0 at page 4
+2026-01-06 02:54:38,272 - INFO - Collected 26 samples for MulanPSL-2.0
+2026-01-06 02:54:38,272 - INFO - 
+============================================================
+2026-01-06 02:54:38,272 - INFO - Processing 47/47: CDDL-1.1
+2026-01-06 02:54:38,272 - INFO - ============================================================
+2026-01-06 02:54:38,272 - INFO - Collecting samples for CDDL-1.1 (target: 50)
+2026-01-06 02:54:39,772 - ERROR - API request failed: 422 Client Error: Unprocessable Entity for url: https://api.github.com/search/repositories?q=license%3Acddl-1.0+stars%3A%3E%3D10+fork%3Afalse&sort=stars&order=desc&page=1&per_page=100
+2026-01-06 02:54:39,772 - WARNING - No more repos found for CDDL-1.1 at page 1
+2026-01-06 02:54:39,773 - INFO - Collected 0 samples for CDDL-1.1
+2026-01-06 02:54:39,773 - INFO - 
+============================================================
+2026-01-06 02:54:39,773 - INFO - COLLECTION COMPLETE
+2026-01-06 02:54:39,773 - INFO - Total samples collected: 1349
+2026-01-06 02:54:39,773 - INFO - Skipped 5 -only variants (using -or-later instead):
+2026-01-06 02:54:39,773 - INFO -   GPL-3.0-only -> GPL-3.0-or-later
+2026-01-06 02:54:39,773 - INFO -   GPL-2.0-only -> GPL-2.0-or-later
+2026-01-06 02:54:39,774 - INFO -   LGPL-2.1-only -> LGPL-2.1-or-later
+2026-01-06 02:54:39,774 - INFO -   LGPL-3.0-only -> LGPL-3.0-or-later
+2026-01-06 02:54:39,774 - INFO -   AGPL-3.0-only -> AGPL-3.0-or-later
+2026-01-06 02:54:39,774 - INFO - ============================================================

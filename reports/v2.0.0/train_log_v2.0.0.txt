@@ -1,0 +1,42 @@
+2026-01-15 01:41:20,529 - spdx_trainer - INFO - ============================================================
+2026-01-15 01:41:20,529 - spdx_trainer - INFO - SPDX License Classifier Training
+2026-01-15 01:41:20,529 - spdx_trainer - INFO - Model Version: v2.0.0
+2026-01-15 01:41:20,529 - spdx_trainer - INFO - Timestamp: 2026-01-15T01:41:20.529967
+2026-01-15 01:41:20,530 - spdx_trainer - INFO - ============================================================
+2026-01-15 01:41:20,530 - spdx_trainer - INFO - Loading training data from C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\data\processed\train_v2.csv...
+2026-01-15 01:41:20,530 - spdx_trainer - INFO - Loading validation data from C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\data\processed\val_v2.csv...
+2026-01-15 01:41:20,689 - spdx_trainer - INFO - Training samples: 1319
+2026-01-15 01:41:20,689 - spdx_trainer - INFO - Validation samples: 283
+2026-01-15 01:41:20,689 - spdx_trainer - INFO - Number of classes: 42
+2026-01-15 01:41:20,689 - spdx_trainer - INFO - Training with default hyperparameters...
+2026-01-15 01:41:24,089 - spdx_trainer - INFO - Evaluating on validation set...
+2026-01-15 01:41:25,351 - spdx_trainer - INFO - Validation accuracy: 0.9682
+2026-01-15 01:41:25,351 - spdx_trainer - INFO - Validation F1 (macro): 0.9630
+2026-01-15 01:41:25,351 - spdx_trainer - INFO - Evaluating model calibration...
+2026-01-15 01:41:26,586 - spdx_trainer - INFO - Expected Calibration Error (ECE): 0.2710
+2026-01-15 01:41:26,586 - spdx_trainer - INFO - ECE target: 0.05
+2026-01-15 01:41:27,141 - spdx_trainer - INFO - Saved reliability diagram to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\reports\reliability_diagram.png
+2026-01-15 01:41:27,141 - spdx_trainer - INFO - ECE (0.2710) > target (0.05), calibration recommended
+2026-01-15 01:41:27,141 - spdx_trainer - INFO - Trying both Platt scaling and Temperature scaling...
+2026-01-15 01:41:27,142 - spdx_trainer - INFO - Attempting Platt scaling (sigmoid)...
+2026-01-15 01:41:28,488 - spdx_trainer - INFO -   Platt scaling ECE: 0.2430
+2026-01-15 01:41:28,488 - spdx_trainer - INFO - Attempting Temperature scaling...
+2026-01-15 01:41:30,932 - spdx_trainer - INFO -   Temperature scaling ECE: 0.0301 (T=0.4226)
+2026-01-15 01:41:30,932 - spdx_trainer - INFO - Selected temperature scaling (best ECE: 0.0301)
+2026-01-15 01:41:30,932 - spdx_trainer - INFO - ECE improvement: 0.2409 (88.9% reduction)
+2026-01-15 01:41:30,932 - spdx_trainer - INFO - [OK] Calibration successful: ECE now meets target (0.0301 <= 0.05)
+2026-01-15 01:41:30,932 - spdx_trainer - INFO - Calibrating ensemble thresholds on validation set...
+2026-01-15 01:41:37,807 - spdx_trainer - INFO - Calibrated rule_threshold: 0.98
+2026-01-15 01:41:37,807 - spdx_trainer - INFO - Calibrated ml_threshold: 0.85
+2026-01-15 01:41:37,807 - spdx_trainer - INFO - Calibrated unknown_threshold: 0.42
+2026-01-15 01:41:37,808 - spdx_trainer - INFO - Saving model to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v2.0.0...
+2026-01-15 01:41:37,860 - spdx_trainer - INFO - Saved calibrator to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v2.0.0\calibrator.joblib
+2026-01-15 01:41:37,861 - spdx_trainer - INFO - Saved metrics to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\models\v2.0.0\metrics.json
+2026-01-15 01:41:37,861 - spdx_trainer - INFO - Saved validation report to C:\Users\hasse\OneDrive\Desktop\ML\spdx-classifier\reports\val_report_v2.0.0.json
+2026-01-15 01:41:37,861 - spdx_trainer - INFO - ============================================================
+2026-01-15 01:41:37,862 - spdx_trainer - INFO - Training Complete!
+2026-01-15 01:41:37,862 - spdx_trainer - INFO - Elapsed time: 17.3s
+2026-01-15 01:41:37,862 - spdx_trainer - INFO - Validation accuracy: 0.9682
+2026-01-15 01:41:37,862 - spdx_trainer - INFO - Validation F1 (macro): 0.9630
+2026-01-15 01:41:37,862 - spdx_trainer - INFO - ============================================================
+2026-01-15 01:41:37,862 - spdx_trainer - INFO - [PASS] Targets met: accuracy >= 85%, F1 >= 0.80

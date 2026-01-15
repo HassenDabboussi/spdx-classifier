@@ -8,6 +8,8 @@ Usage:
 import sys
 import argparse
 
+from src.config import MODEL_VERSION
+
 
 def main():
     """Main entry point for spdx_classifier CLI."""
@@ -58,8 +60,8 @@ def main():
     )
     predict_parser.add_argument(
         "--model", "-m",
-        default="v1.1.0",
-        help="Model version to use (default: v1.1.0)",
+        default=MODEL_VERSION,
+        help=f"Model version to use (default: {MODEL_VERSION})",
     )
     predict_parser.add_argument(
         "--no-progress",

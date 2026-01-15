@@ -213,6 +213,8 @@ def compute_dataset_statistics(samples: List[Dict]) -> Dict:
             source_counts["spdx_official"] += 1
         elif "scancode_db" in s["file_path"]:
             source_counts["scancode_db"] += 1
+        elif "github_collected" in s["file_path"]:
+            source_counts["github_collected"] += 1
         elif "github_samples" in s["file_path"]:
             source_counts["github_samples"] += 1
         elif "augmented" in s.get("augmentation", ""):

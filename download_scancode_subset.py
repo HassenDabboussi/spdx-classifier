@@ -2,7 +2,7 @@ import os
 import requests
 
 INDEX_URL = "https://scancode-licensedb.aboutcode.org/index.json"
-TARGET_SPDX_FILE = "data/top_30_spdx.txt"
+TARGET_SPDX_FILE = "data/target_licenses.txt"  # Updated for v2.0.0 (47 licenses)
 OUT_DIR = "data/raw/licenses/scancode_db/"
 
 os.makedirs(OUT_DIR, exist_ok=True)

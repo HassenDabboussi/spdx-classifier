@@ -18,6 +18,7 @@ import chardet
 from src.config import (
     SPDX_OFFICIAL_DIR,
     SCANCODE_DB_DIR,
+    GITHUB_COLLECTED_DIR,
     LICENSES_MANIFEST_FILE,
     load_target_licenses,
 )
@@ -73,41 +74,89 @@ def load_scancode_license_mapping() -> Dict[str, str]:
     """
     # Comprehensive mapping based on ScanCode key patterns
     mapping = {
+        # MIT variants
         "mit": "MIT",
+        "mit-0": "MIT-0",
+        
+        # Apache
         "apache-2.0": "Apache-2.0",
+        
+        # GPL family
         "gpl-2.0": "GPL-2.0-only",
         "gpl-2.0-plus": "GPL-2.0-or-later",
         "gpl-3.0": "GPL-3.0-only",
         "gpl-3.0-plus": "GPL-3.0-or-later",
+        
+        # LGPL family
         "lgpl-2.1": "LGPL-2.1-only",
         "lgpl-2.1-plus": "LGPL-2.1-or-later",
         "lgpl-3.0": "LGPL-3.0-only",
         "lgpl-3.0-plus": "LGPL-3.0-or-later",
+        
+        # AGPL
         "agpl-3.0": "AGPL-3.0-only",
         "agpl-3.0-plus": "AGPL-3.0-or-later",
+        
+        # BSD family
+        "bsd-1-clause": "BSD-1-Clause",
         "bsd-2-clause": "BSD-2-Clause",
         "bsd-simplified": "BSD-2-Clause",
         "bsd-3-clause": "BSD-3-Clause",
         "bsd-new": "BSD-3-Clause",
         "bsd-3-clause-clear": "BSD-3-Clause-Clear",
-        "0bsd": "0BSD",
+        "bsd-zero": "0BSD",
+        
+        # ISC
         "isc": "ISC",
+        
+        # Mozilla family
+        "mpl-1.1": "MPL-1.1",
         "mpl-2.0": "MPL-2.0",
+        
+        # Eclipse
         "epl-2.0": "EPL-2.0",
+        
+        # Creative Commons
         "cc0-1.0": "CC0-1.0",
+        "cc-by-3.0": "CC-BY-3.0",
+        "cc-by-4.0": "CC-BY-4.0",
         "cc-by-sa-4.0": "CC-BY-SA-4.0",
+        
+        # Unlicense / Public Domain
         "unlicense": "Unlicense",
+        "wtfpl-2.0": "WTFPL",
+        
+        # Python
         "python": "Python-2.0",
         "python-2.0": "Python-2.0",
+        
+        # Other permissive
         "zlib": "Zlib",
         "bsl-1.0": "BSL-1.0",
         "boost-1.0": "BSL-1.0",
+        "postgresql": "PostgreSQL",
+        "blueoak-1.0.0": "BlueOak-1.0.0",
+        "mulanpsl-2.0": "MulanPSL-2.0",
+        
+        # Weak copyleft
         "eupl-1.2": "EUPL-1.2",
         "osl-3.0": "OSL-3.0",
-        "artistic-2.0": "Artistic-2.0",  # Not in target list but common
-        "cddl-1.0": "CDDL-1.0",  # Not in target list but common
-        "odbl-1.0": "ODbL-1.0",  # Not in target list but common
-        "openssl-ssleay": "OpenSSL",  # Not in target list but exists in SPDX
+        "afl-3.0": "AFL-3.0",
+        "cpl-1.0": "CPL-1.0",
+        "cddl-1.0": "CDDL-1.0",
+        "cddl-1.1": "CDDL-1.1",
+        
+        # Other
+        "artistic-2.0": "Artistic-2.0",
+        "odbl-1.0": "ODbL-1.0",
+        "openssl-ssleay": "OpenSSL",
+        "ofl-1.1": "OFL-1.1",
+        "ms-pl": "MS-PL",
+        "php-3.0": "PHP-3.0",
+        
+        # Source available
+        "bsl-1.1": "BUSL-1.1",
+        "mongodb-sspl-1.0": "SSPL-1.0",
     }
     return mapping
 
@@ -250,11 +299,66 @@ def build_manifest() -> List[Dict]:
     )
     all_entries.extend(scancode_entries)
     
+    # Scan GitHub collected samples (v2.0.0)
+    if GITHUB_COLLECTED_DIR.exists():
+        logger.info("=" * 60)
+        logger.info("Scanning GitHub collected licenses")
+        logger.info("=" * 60)
+        github_entries = scan_github_collected_directory(GITHUB_COLLECTED_DIR)
+        all_entries.extend(github_entries)
+    else:
+        logger.info("No GitHub collected samples found (run github_collector.py first)")
+    
     # Re-number file_ids sequentially
     for idx, entry in enumerate(all_entries, start=1):
         entry["file_id"] = idx
     
     return all_entries
+
+
+def scan_github_collected_directory(base_dir: Path) -> List[Dict]:
+    """
+    Scan GitHub collected license samples organized by SPDX ID.
+    
+    Structure: github_collected/<SPDX-ID>/<repo>_<hash>.txt
+    
+    Args:
+        base_dir: Base directory containing SPDX subdirectories
+        
+    Returns:
+        List of manifest entries
+    """
+    entries = []
+    
+    if not base_dir.exists():
+        return entries
+    
+    for spdx_dir in base_dir.iterdir():
+        if not spdx_dir.is_dir():
+            continue
+        
+        spdx_id = spdx_dir.name  # Directory name is SPDX ID
+        
+        for license_file in spdx_dir.glob("*.txt"):
+            file_size = license_file.stat().st_size
+            sha256 = compute_sha256(license_file)
+            encoding = detect_encoding(license_file)
+            
+            entry = {
+                "file_id": len(entries) + 1,
+                "spdx_id": spdx_id,
+                "source": "github_collected",
+                "file_path": str(license_file.relative_to(Path.cwd())),
+                "filename": license_file.name,
+                "encoding": encoding,
+                "file_size": file_size,
+                "sha256": sha256,
+                "collected_date": datetime.now().strftime("%Y-%m-%d"),
+            }
+            entries.append(entry)
+    
+    logger.info(f"Found {len(entries)} GitHub collected license files")
+    return entries
 
 
 def save_manifest(manifest_entries: List[Dict], output_file: Path):

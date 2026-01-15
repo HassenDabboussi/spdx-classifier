@@ -1,0 +1,112 @@
+{
+  "total_samples": 283,
+  "total_errors": 12,
+  "error_rate": 0.04240282685512368,
+  "errors_by_category": {
+    "cross_family": 8,
+    "unknown_prediction": 4
+  },
+  "top_confusion_pairs": [
+    {
+      "true_label": "CDDL-1.0",
+      "predicted_label": "CDDL-1.1",
+      "count": 5,
+      "examples": [
+        5,
+        42,
+        200,
+        240,
+        266
+      ]
+    },
+    {
+      "true_label": "CDDL-1.1",
+      "predicted_label": "CDDL-1.0",
+      "count": 2,
+      "examples": [
+        38,
+        69
+      ]
+    },
+    {
+      "true_label": "CDDL-1.1",
+      "predicted_label": "UNKNOWN",
+      "count": 2,
+      "examples": [
+        185,
+        249
+      ]
+    },
+    {
+      "true_label": "CPL-1.0",
+      "predicted_label": "UNKNOWN",
+      "count": 1,
+      "examples": [
+        111
+      ]
+    },
+    {
+      "true_label": "LGPL-3.0-or-later",
+      "predicted_label": "MIT",
+      "count": 1,
+      "examples": [
+        182
+      ]
+    },
+    {
+      "true_label": "MPL-1.1",
+      "predicted_label": "UNKNOWN",
+      "count": 1,
+      "examples": [
+        260
+      ]
+    }
+  ],
+  "error_rate_by_class": {
+    "WTFPL": 0.0,
+    "GPL-3.0-or-later": 0.0,
+    "CC-BY-4.0": 0.0,
+    "AGPL-3.0-or-later": 0.0,
+    "CDDL-1.0": 0.8333333333333334,
+    "Unlicense": 0.0,
+    "SSPL-1.0": 0.0,
+    "BSD-2-Clause": 0.0,
+    "0BSD": 0.0,
+    "ODbL-1.0": 0.0,
+    "PHP-3.0": 0.0,
+    "PostgreSQL": 0.0,
+    "BUSL-1.1": 0.0,
+    "OFL-1.1": 0.0,
+    "Artistic-2.0": 0.0,
+    "OSL-3.0": 0.0,
+    "CC0-1.0": 0.0,
+    "Apache-2.0": 0.0,
+    "ISC": 0.0,
+    "GPL-2.0-or-later": 0.0,
+    "OpenSSL": 0.0,
+    "MulanPSL-2.0": 0.0,
+    "MS-PL": 0.0,
+    "BSD-3-Clause": 0.0,
+    "Zlib": 0.0,
+    "CDDL-1.1": 0.6666666666666666,
+    "MIT-0": 0.0,
+    "LGPL-2.1-or-later": 0.0,
+    "MPL-2.0": 0.0,
+    "LGPL-3.0-or-later": 0.16666666666666666,
+    "Python-2.0": 0.0,
+    "CC-BY-SA-4.0": 0.0,
+    "BSD-1-Clause": 0.0,
+    "EUPL-1.2": 0.0,
+    "BSL-1.0": 0.0,
+    "MIT": 0.0,
+    "MPL-1.1": 0.16666666666666666,
+    "AFL-3.0": 0.0,
+    "CPL-1.0": 0.16666666666666666,
+    "BlueOak-1.0.0": 0.0,
+    "EPL-2.0": 0.0,
+    "CC-BY-3.0": 0.0
+  },
+  "mean_confidence_correct": 0.7394347332316268,
+  "mean_confidence_incorrect": 0.4415704917961259,
+  "misclassified_count": 12
+}
