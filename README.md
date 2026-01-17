@@ -34,7 +34,7 @@ A machine learning-powered tool for automatically classifying software license t
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/spdx-classifier.git
+   git clone https://github.com/HassenDabboussi/spdx-classifier.git
    cd spdx-classifier
    ```
 
