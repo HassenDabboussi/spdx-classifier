@@ -261,9 +261,12 @@ class TestExactMatching:
             assert "GPL-2.0-only" in result.all_matches
             assert "GPL-2.0-or-later" in result.all_matches
     
-    def test_all_27_canonical_texts_match(self):
-        """Test that all 27 canonical license texts match correctly."""
+    def test_all_canonical_texts_match(self):
+        """Test that all canonical license texts match correctly."""
         matcher = RuleMatcher()
+        
+        # Count expected matches (number of license IDs with canonical texts)
+        expected_count = len(matcher.canonical_texts)
         
         matched_count = 0
         for spdx_id, texts in matcher.canonical_texts.items():
@@ -277,8 +280,8 @@ class TestExactMatching:
                     elif result.all_matches and spdx_id in result.all_matches:
                         matched_count += 1
         
-        # All 27 licenses should match correctly
-        assert matched_count == 27, f"Expected 27 matches, got {matched_count}"
+        # All canonical licenses should match correctly
+        assert matched_count == expected_count, f"Expected {expected_count} matches, got {matched_count}"
 
 
 class TestMatchOrchestration:

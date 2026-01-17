@@ -1,0 +1,49 @@
+{
+  "total_samples": 560,
+  "unique_licenses": 27,
+  "samples_per_license": {
+    "AGPL-3.0-only": 24,
+    "Apache-2.0": 24,
+    "Artistic-2.0": 24,
+    "BSD-2-Clause": 24,
+    "BSD-3-Clause": 24,
+    "BSL-1.0": 24,
+    "CC0-1.0": 12,
+    "CDDL-1.0": 24,
+    "EPL-2.0": 24,
+    "EUPL-1.2": 24,
+    "GPL-2.0-only": 24,
+    "GPL-3.0-only": 24,
+    "ISC": 24,
+    "LGPL-2.1-only": 23,
+    "LGPL-3.0-only": 24,
+    "MIT": 24,
+    "MPL-2.0": 12,
+    "ODbL-1.0": 24,
+    "OpenSSL": 23,
+    "Python-2.0": 22,
+    "Unlicense": 24,
+    "Zlib": 24,
+    "AGPL-3.0-or-later": 12,
+    "GPL-2.0-or-later": 12,
+    "GPL-3.0-or-later": 12,
+    "LGPL-2.1-or-later": 12,
+    "LGPL-3.0-or-later": 12
+  },
+  "text_length_stats": {
+    "min": 169,
+    "max": 42959,
+    "mean": 11954.728571428572,
+    "median": 8717
+  },
+  "word_count_stats": {
+    "min": 26,
+    "max": 6878,
+    "mean": 1926.5125,
+    "median": 1369
+  },
+  "source_distribution": {
+    "spdx_official": 262,
+    "scancode_db": 298
+  }
+}

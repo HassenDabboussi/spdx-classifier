@@ -1,0 +1,25 @@
+{
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 5000,
+    "min_df": 2,
+    "max_df": 0.95,
+    "strip_accents": "unicode",
+    "analyzer": "word",
+    "lowercase": true,
+    "stop_words": null,
+    "sublinear_tf": true
+  },
+  "classifier_params": {
+    "solver": "lbfgs",
+    "max_iter": 5000,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "C": 1.0
+  },
+  "n_classes": 42,
+  "n_features": 5000
+}

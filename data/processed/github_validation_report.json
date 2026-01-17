@@ -1,0 +1,203 @@
+{
+  "timestamp": "2026-01-14T23:17:26.254257",
+  "total_files": 1349,
+  "valid_files": 1337,
+  "rejected_files": 12,
+  "duplicates_removed": 12,
+  "by_license": {
+    "0BSD": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 1
+    },
+    "AFL-3.0": {
+      "total": 29,
+      "valid": 29,
+      "rejected": 0,
+      "warnings": 2
+    },
+    "AGPL-3.0-or-later": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 49
+    },
+    "Apache-2.0": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 46
+    },
+    "Artistic-2.0": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 1
+    },
+    "BlueOak-1.0.0": {
+      "total": 2,
+      "valid": 2,
+      "rejected": 0,
+      "warnings": 0
+    },
+    "BSD-2-Clause": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 0
+    },
+    "BSD-3-Clause": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 0
+    },
+    "BSL-1.0": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 4
+    },
+    "CC-BY-4.0": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 50
+    },
+    "CC-BY-SA-4.0": {
+      "total": 50,
+      "valid": 48,
+      "rejected": 2,
+      "warnings": 47
+    },
+    "CC0-1.0": {
+      "total": 35,
+      "valid": 35,
+      "rejected": 0,
+      "warnings": 19
+    },
+    "EPL-2.0": {
+      "total": 20,
+      "valid": 20,
+      "rejected": 0,
+      "warnings": 5
+    },
+    "EUPL-1.2": {
+      "total": 50,
+      "valid": 49,
+      "rejected": 1,
+      "warnings": 49
+    },
+    "GPL-2.0-or-later": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 49
+    },
+    "GPL-3.0-or-later": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 50
+    },
+    "ISC": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 0
+    },
+    "LGPL-2.1-or-later": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 50
+    },
+    "LGPL-3.0-or-later": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 23
+    },
+    "MIT": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 1
+    },
+    "MIT-0": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 0
+    },
+    "MPL-2.0": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 50
+    },
+    "MS-PL": {
+      "total": 50,
+      "valid": 42,
+      "rejected": 8,
+      "warnings": 1
+    },
+    "MulanPSL-2.0": {
+      "total": 26,
+      "valid": 26,
+      "rejected": 0,
+      "warnings": 0
+    },
+    "ODbL-1.0": {
+      "total": 12,
+      "valid": 11,
+      "rejected": 1,
+      "warnings": 0
+    },
+    "OFL-1.1": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 50
+    },
+    "OSL-3.0": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 4
+    },
+    "PostgreSQL": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 0
+    },
+    "Unlicense": {
+      "total": 25,
+      "valid": 25,
+      "rejected": 0,
+      "warnings": 2
+    },
+    "WTFPL": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 2
+    },
+    "Zlib": {
+      "total": 50,
+      "valid": 50,
+      "rejected": 0,
+      "warnings": 1
+    }
+  },
+  "rejection_reasons": {
+    "Duplicate": 12
+  },
+  "warnings_summary": {
+    "Possible concatenated licenses": 482,
+    "Contains potential license separator lines": 182,
+    "Low keyword count": 2
+  }
+}

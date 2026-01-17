@@ -1,0 +1,503 @@
+{
+  "schema_version": "2.0",
+  "description": "Keyword patterns for rule-based license matching. Each pattern is a regex that identifies characteristic phrases. v2.0: Added 20 new license patterns for 42-class support.",
+  "licenses": [
+    {
+      "spdx_id": "MIT",
+      "patterns": [
+        "permission is hereby granted, free of charge",
+        "the above copyright notice and this permission notice shall be included",
+        "without warranty of any kind, express or implied",
+        "in no event shall the authors or copyright holders be liable"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "Apache-2.0",
+      "patterns": [
+        "apache license,?\\s+version 2\\.0",
+        "licensed under the apache license",
+        "you may obtain a copy of the license at",
+        "unless required by applicable law or agreed to in writing",
+        "distributed on an \"as is\" basis"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "GPL-3.0-only",
+      "patterns": [
+        "gnu general public license.*version 3(?!.*(?:or\\s*\\(at your option\\)|any later version|or later))",
+        "version 3 of the gnu general public license(?!.*(?:or later|any later))",
+        "gpl-3\\.0-only",
+        "spdx-license-identifier:\\s*gpl-3\\.0-only"
+      ],
+      "weight": 1.2,
+      "negative_patterns": [
+        "or\\s*\\(at your option\\)\\s*any later version",
+        "version 3,? or any later version",
+        "either version 3.*or.*later"
+      ]
+    },
+    {
+      "spdx_id": "GPL-3.0-or-later",
+      "patterns": [
+        "gnu general public license.*version 3.*or\\s*\\(at your option\\).*any later version",
+        "either version 3 of the license,? or.*any later version",
+        "gpl-3\\.0-or-later",
+        "gpl-3\\.0\\+",
+        "spdx-license-identifier:\\s*gpl-3\\.0-or-later",
+        "version 3,? or any later version"
+      ],
+      "weight": 1.2,
+      "requires_any": [
+        "or\\s*\\(at your option\\)",
+        "any later version",
+        "or later"
+      ]
+    },
+    {
+      "spdx_id": "GPL-2.0-only",
+      "patterns": [
+        "gnu general public license.*version 2(?!.*(?:or\\s*\\(at your option\\)|any later version|or later))",
+        "version 2 of the gnu general public license(?!.*(?:or later|any later))",
+        "gpl-2\\.0-only",
+        "spdx-license-identifier:\\s*gpl-2\\.0-only"
+      ],
+      "weight": 1.2,
+      "negative_patterns": [
+        "or\\s*\\(at your option\\)\\s*any later version",
+        "version 2,? or any later version",
+        "either version 2.*or.*later"
+      ]
+    },
+    {
+      "spdx_id": "GPL-2.0-or-later",
+      "patterns": [
+        "gnu general public license.*version 2.*or\\s*\\(at your option\\).*any later version",
+        "either version 2 of the license,? or.*any later version",
+        "gpl-2\\.0-or-later",
+        "gpl-2\\.0\\+",
+        "spdx-license-identifier:\\s*gpl-2\\.0-or-later",
+        "version 2,? or any later version"
+      ],
+      "weight": 1.2,
+      "requires_any": [
+        "or\\s*\\(at your option\\)",
+        "any later version",
+        "or later"
+      ]
+    },
+    {
+      "spdx_id": "LGPL-3.0-only",
+      "patterns": [
+        "gnu lesser general public license.*version 3(?!.*(?:or\\s*\\(at your option\\)|any later version|or later))",
+        "version 3 of the gnu lesser general public license(?!.*(?:or later|any later))",
+        "lgpl-3\\.0-only",
+        "spdx-license-identifier:\\s*lgpl-3\\.0-only"
+      ],
+      "weight": 1.2,
+      "negative_patterns": [
+        "or\\s*\\(at your option\\)\\s*any later version",
+        "version 3,? or any later version",
+        "either version 3.*or.*later"
+      ]
+    },
+    {
+      "spdx_id": "LGPL-3.0-or-later",
+      "patterns": [
+        "gnu lesser general public license.*version 3.*or\\s*\\(at your option\\).*any later version",
+        "either version 3 of the (lesser )?license,? or.*any later version",
+        "lgpl-3\\.0-or-later",
+        "lgpl-3\\.0\\+",
+        "spdx-license-identifier:\\s*lgpl-3\\.0-or-later",
+        "lesser.*version 3,? or any later version"
+      ],
+      "weight": 1.2,
+      "requires_any": [
+        "or\\s*\\(at your option\\)",
+        "any later version",
+        "or later"
+      ]
+    },
+    {
+      "spdx_id": "LGPL-2.1-only",
+      "patterns": [
+        "gnu lesser general public license.*version 2\\.1(?!.*(?:or\\s*\\(at your option\\)|any later version|or later))",
+        "version 2\\.1 of the gnu lesser general public license(?!.*(?:or later|any later))",
+        "lgpl-2\\.1-only",
+        "spdx-license-identifier:\\s*lgpl-2\\.1-only"
+      ],
+      "weight": 1.2,
+      "negative_patterns": [
+        "or\\s*\\(at your option\\)\\s*any later version",
+        "version 2\\.1,? or any later version",
+        "either version 2\\.1.*or.*later"
+      ]
+    },
+    {
+      "spdx_id": "LGPL-2.1-or-later",
+      "patterns": [
+        "gnu lesser general public license.*version 2\\.1.*or\\s*\\(at your option\\).*any later version",
+        "either version 2\\.1 of the (lesser )?license,? or.*any later version",
+        "lgpl-2\\.1-or-later",
+        "lgpl-2\\.1\\+",
+        "spdx-license-identifier:\\s*lgpl-2\\.1-or-later",
+        "lesser.*version 2\\.1,? or any later version"
+      ],
+      "weight": 1.2,
+      "requires_any": [
+        "or\\s*\\(at your option\\)",
+        "any later version",
+        "or later"
+      ]
+    },
+    {
+      "spdx_id": "AGPL-3.0-only",
+      "patterns": [
+        "gnu affero general public license.*version 3(?!.*(?:or\\s*\\(at your option\\)|any later version|or later))",
+        "version 3 of the gnu affero general public license(?!.*(?:or later|any later))",
+        "agpl-3\\.0-only",
+        "spdx-license-identifier:\\s*agpl-3\\.0-only"
+      ],
+      "weight": 1.2,
+      "negative_patterns": [
+        "or\\s*\\(at your option\\)\\s*any later version",
+        "version 3,? or any later version",
+        "either version 3.*or.*later"
+      ]
+    },
+    {
+      "spdx_id": "AGPL-3.0-or-later",
+      "patterns": [
+        "gnu affero general public license.*version 3.*or\\s*\\(at your option\\).*any later version",
+        "either version 3 of the affero license,? or.*any later version",
+        "agpl-3\\.0-or-later",
+        "agpl-3\\.0\\+",
+        "spdx-license-identifier:\\s*agpl-3\\.0-or-later",
+        "affero.*version 3,? or any later version"
+      ],
+      "weight": 1.2,
+      "requires_any": [
+        "or\\s*\\(at your option\\)",
+        "any later version",
+        "or later"
+      ]
+    },
+    {
+      "spdx_id": "BSD-3-Clause",
+      "patterns": [
+        "redistribution and use in source and binary forms",
+        "neither the name of.*nor the names of its contributors",
+        "this software is provided.*as is.*and any express or implied warranties"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "BSD-2-Clause",
+      "patterns": [
+        "redistribution and use in source and binary forms",
+        "this software is provided.*as is.*and any express or implied warranties",
+        "redistributions of source code must retain"
+      ],
+      "weight": 0.9
+    },
+    {
+      "spdx_id": "ISC",
+      "patterns": [
+        "permission to use, copy, modify, and(/or)? distribute this software",
+        "provided that the above copyright notice and this permission notice",
+        "this software is provided.*and the author disclaims"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "MPL-2.0",
+      "patterns": [
+        "mozilla public license,?\\s+version 2\\.0",
+        "this source code form is subject to the terms of the mozilla public license",
+        "you can obtain one at.*mozilla\\.org/mpl"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "EPL-2.0",
+      "patterns": [
+        "eclipse public license,?\\s+version 2\\.0",
+        "eclipse.org/legal/epl-2\\.0",
+        "spdx-license-identifier:\\s*epl-2\\.0"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "CC0-1.0",
+      "patterns": [
+        "creative commons.*cc0 1\\.0 universal",
+        "to the extent possible under law.*has waived all copyright",
+        "this work is published from"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "Unlicense",
+      "patterns": [
+        "this is free and unencumbered software released into the public domain",
+        "anyone is free to copy, modify, publish",
+        "in jurisdictions that recognize copyright laws"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "BSL-1.0",
+      "patterns": [
+        "boost software license,?\\s+version 1\\.0",
+        "permission is hereby granted.*boost software license",
+        "www\\.boost\\.org/license"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "Artistic-2.0",
+      "patterns": [
+        "the artistic license 2\\.0",
+        "copyright.*artistic license",
+        "you may distribute.*under the terms of either"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "Zlib",
+      "patterns": [
+        "this software is provided 'as-is'",
+        "altered source versions must be plainly marked",
+        "this notice may not be removed or altered"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "OpenSSL",
+      "patterns": [
+        "openssl license",
+        "redistribution and use in source and binary forms.*openssl",
+        "this product includes software developed by the openssl project"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "Python-2.0",
+      "patterns": [
+        "python software foundation license,?\\s+version 2",
+        "psf license agreement for python",
+        "beopen python open source license"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "EUPL-1.2",
+      "patterns": [
+        "european union public licence,?\\s+v\\.?\\s*1\\.2",
+        "eupl.*version 1\\.2",
+        "licensed under the eupl"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "CDDL-1.0",
+      "patterns": [
+        "common development and distribution license,?\\s+version 1\\.0",
+        "cddl.*1\\.0",
+        "sun microsystems.*cddl"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "ODbL-1.0",
+      "patterns": [
+        "open database license,?\\s+version 1\\.0",
+        "odbl.*1\\.0",
+        "opendatacommons\\.org/licenses/odbl"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "0BSD",
+      "patterns": [
+        "bsd zero clause license",
+        "permission to use, copy, modify, and/or distribute.*without fee",
+        "spdx-license-identifier:\\s*0bsd"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "AFL-3.0",
+      "patterns": [
+        "academic free license,?\\s+version 3\\.0",
+        "afl-3\\.0",
+        "opensource\\.org/licenses/afl"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "BSD-1-Clause",
+      "patterns": [
+        "redistribution and use.*permitted.*retain.*copyright notice",
+        "spdx-license-identifier:\\s*bsd-1-clause",
+        "bsd 1-clause license"
+      ],
+      "weight": 0.9
+    },
+    {
+      "spdx_id": "BUSL-1.1",
+      "patterns": [
+        "business source license,?\\s+1\\.1",
+        "busl-1\\.1",
+        "mariadb\\.com/bsl",
+        "change date.*change license"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "BlueOak-1.0.0",
+      "patterns": [
+        "blue oak model license,?\\s+1\\.0\\.0",
+        "blueoakcouncil\\.org",
+        "spdx-license-identifier:\\s*blueoak"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "CC-BY-3.0",
+      "patterns": [
+        "creative commons attribution 3\\.0",
+        "creativecommons\\.org/licenses/by/3\\.0",
+        "cc by 3\\.0"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "CC-BY-4.0",
+      "patterns": [
+        "creative commons attribution 4\\.0",
+        "creativecommons\\.org/licenses/by/4\\.0",
+        "cc by 4\\.0"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "CC-BY-SA-4.0",
+      "patterns": [
+        "creative commons attribution.*sharealike 4\\.0",
+        "creativecommons\\.org/licenses/by-sa/4\\.0",
+        "cc by-sa 4\\.0"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "CDDL-1.1",
+      "patterns": [
+        "common development and distribution license,?\\s+version 1\\.1",
+        "cddl.*1\\.1",
+        "spdx-license-identifier:\\s*cddl-1\\.1"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "CPL-1.0",
+      "patterns": [
+        "common public license,?\\s+version 1\\.0",
+        "cpl-1\\.0",
+        "ibm.*common public license"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "MIT-0",
+      "patterns": [
+        "mit no attribution",
+        "mit-0",
+        "permission is hereby granted.*without restriction.*without attribution"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "MPL-1.1",
+      "patterns": [
+        "mozilla public license,?\\s+version 1\\.1",
+        "mozilla\\.org/mpl/mpl-1\\.1",
+        "mpl 1\\.1"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "MS-PL",
+      "patterns": [
+        "microsoft public license",
+        "ms-pl",
+        "opensource\\.org/licenses/ms-pl"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "MulanPSL-2.0",
+      "patterns": [
+        "mulan permissive software license,?\\s+version 2",
+        "mulanpsl-2\\.0",
+        "license\\.coscl\\.org\\.cn/mulanpsl2"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "OFL-1.1",
+      "patterns": [
+        "sil open font license,?\\s+version 1\\.1",
+        "scripts\\.sil\\.org/ofl",
+        "font software.*permission.*sil open font"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "OSL-3.0",
+      "patterns": [
+        "open software license,?\\s+version 3\\.0",
+        "osl-3\\.0",
+        "opensource\\.org/licenses/osl-3\\.0"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "PHP-3.0",
+      "patterns": [
+        "php license,?\\s+version 3\\.0",
+        "php\\.net/license/3_0",
+        "the php group.*php license"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "PostgreSQL",
+      "patterns": [
+        "postgresql license",
+        "permission to use, copy, modify, and distribute.*postgresql",
+        "postgresql global development group"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "SSPL-1.0",
+      "patterns": [
+        "server side public license,?\\s+version 1",
+        "sspl-1\\.0",
+        "mongodb\\.com/licensing/server-side-public-license"
+      ],
+      "weight": 1.0
+    },
+    {
+      "spdx_id": "WTFPL",
+      "patterns": [
+        "do what the fuck you want to public license",
+        "wtfpl",
+        "sam hocevar"
+      ],
+      "weight": 1.0
+    }
+  ]
+}

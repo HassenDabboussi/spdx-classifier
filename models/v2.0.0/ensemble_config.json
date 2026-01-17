@@ -1,0 +1,6 @@
+{
+  "rule_threshold": 0.98,
+  "ml_threshold": 0.8499999999999999,
+  "unknown_threshold": 0.42499999999999993,
+  "is_ready": true
+}

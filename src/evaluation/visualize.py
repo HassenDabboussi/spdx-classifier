@@ -378,7 +378,7 @@ def generate_all_visualizations(
     logger.info("Generating confusion matrix...")
     cm = generate_confusion_matrix(y_true_known, y_pred_known, all_labels)
     cm_path = output_dir / "confusion_matrix.png"
-    plot_confusion_matrix(cm, all_labels, "Confusion Matrix (27 Classes)", cm_path)
+    plot_confusion_matrix(cm, all_labels, f"Confusion Matrix ({len(all_labels)} Classes)", cm_path)
     paths['confusion_matrix'] = cm_path
     
     # 2. Normalized confusion matrix

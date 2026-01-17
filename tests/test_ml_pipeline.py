@@ -31,7 +31,7 @@ class TestFactoryFunctions:
         
         assert vectorizer is not None
         assert vectorizer.ngram_range == (1, 2)
-        assert vectorizer.max_features == 10000
+        assert vectorizer.max_features == 5000  # v2.0.0: reduced from 10K for efficiency
         assert vectorizer.strip_accents == 'unicode'
     
     def test_create_vectorizer_custom(self):

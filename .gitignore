@@ -2,8 +2,7 @@ __pycache__/
 *.pyc
 .env
 venv/
-models/
 docs/
 data/raw/
-data/processed/
+report/
 .ipynb_checkpoints/

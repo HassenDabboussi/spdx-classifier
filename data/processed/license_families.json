@@ -1,0 +1,494 @@
+{
+  "_comment": "License family and category metadata for SPDX license classification",
+  "_version": "1.0.0",
+  "_last_updated": "2026-01-04",
+  "_categories": {
+    "permissive": "Licenses that allow unlimited modification and redistribution with minimal restrictions",
+    "weak_copyleft": "Licenses that require source distribution only for the licensed component, not the entire work",
+    "strong_copyleft": "Licenses that require source distribution for the entire derivative work"
+  },
+  
+  "MIT": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "Permissive license with minimal restrictions"
+  },
+  
+  "Apache-2.0": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Permissive license with explicit patent grant and trademark clauses"
+  },
+  
+  "BSD-2-Clause": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "Simplified BSD license (FreeBSD)"
+  },
+  
+  "BSD-3-Clause": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "New BSD license with non-endorsement clause"
+  },
+  
+  "BSD-3-Clause-Clear": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": false,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "BSD 3-Clause with explicit patent non-grant"
+  },
+  
+  "0BSD": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": false,
+    "patent_grant": false,
+    "description": "Zero-clause BSD (public domain equivalent)"
+  },
+  
+  "ISC": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "Functionally equivalent to MIT/BSD-2-Clause"
+  },
+  
+  "Unlicense": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": false,
+    "patent_grant": false,
+    "description": "Public domain dedication"
+  },
+  
+  "CC0-1.0": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": false,
+    "fsf_libre": true,
+    "attribution_required": false,
+    "patent_grant": false,
+    "description": "Creative Commons public domain dedication"
+  },
+  
+  "Python-2.0": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "Python Software Foundation License"
+  },
+  
+  "Zlib": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "zlib/libpng license"
+  },
+  
+  "BSL-1.0": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": false,
+    "patent_grant": false,
+    "description": "Boost Software License"
+  },
+  
+  "LGPL-2.1-only": {
+    "family": "LGPL",
+    "category": "weak_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "GNU Lesser General Public License v2.1 only"
+  },
+  
+  "LGPL-2.1-or-later": {
+    "family": "LGPL",
+    "category": "weak_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "GNU Lesser General Public License v2.1 or later"
+  },
+  
+  "LGPL-3.0-only": {
+    "family": "LGPL",
+    "category": "weak_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "GNU Lesser General Public License v3.0 only"
+  },
+  
+  "LGPL-3.0-or-later": {
+    "family": "LGPL",
+    "category": "weak_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "GNU Lesser General Public License v3.0 or later"
+  },
+  
+  "MPL-2.0": {
+    "family": "Mozilla",
+    "category": "weak_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Mozilla Public License 2.0 (file-level copyleft)"
+  },
+  
+  "EPL-2.0": {
+    "family": "Eclipse",
+    "category": "weak_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Eclipse Public License 2.0"
+  },
+  
+  "GPL-2.0-only": {
+    "family": "GPL",
+    "category": "strong_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "GNU General Public License v2.0 only"
+  },
+  
+  "GPL-2.0-or-later": {
+    "family": "GPL",
+    "category": "strong_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "GNU General Public License v2.0 or later"
+  },
+  
+  "GPL-3.0-only": {
+    "family": "GPL",
+    "category": "strong_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "GNU General Public License v3.0 only"
+  },
+  
+  "GPL-3.0-or-later": {
+    "family": "GPL",
+    "category": "strong_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "GNU General Public License v3.0 or later"
+  },
+  
+  "AGPL-3.0-only": {
+    "family": "AGPL",
+    "category": "strong_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "GNU Affero General Public License v3.0 only (network copyleft)"
+  },
+  
+  "AGPL-3.0-or-later": {
+    "family": "AGPL",
+    "category": "strong_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "GNU Affero General Public License v3.0 or later (network copyleft)"
+  },
+  
+  "CC-BY-SA-4.0": {
+    "family": "Creative Commons",
+    "category": "strong_copyleft",
+    "copyleft": true,
+    "osi_approved": false,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "Creative Commons Attribution ShareAlike 4.0"
+  },
+  
+  "EUPL-1.2": {
+    "family": "EUPL",
+    "category": "strong_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "European Union Public License 1.2"
+  },
+  
+  "OSL-3.0": {
+    "family": "OSL",
+    "category": "strong_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Open Software License 3.0"
+  },
+  
+  "OFL-1.1": {
+    "family": "SIL",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "SIL Open Font License 1.1 - permissive license for fonts"
+  },
+  
+  "PostgreSQL": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "PostgreSQL License - permissive license similar to BSD/MIT"
+  },
+  
+  "MS-PL": {
+    "family": "Microsoft",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Microsoft Public License - permissive with patent grant"
+  },
+  
+  "MIT-0": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": false,
+    "patent_grant": false,
+    "description": "MIT No Attribution - public domain equivalent"
+  },
+  
+  "BSD-1-Clause": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "BSD 1-Clause License - minimal BSD variant"
+  },
+  
+  "CC-BY-4.0": {
+    "family": "Creative Commons",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": false,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "Creative Commons Attribution 4.0 International"
+  },
+  
+  "CC-BY-3.0": {
+    "family": "Creative Commons",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": false,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "Creative Commons Attribution 3.0 Unported"
+  },
+  
+  "AFL-3.0": {
+    "family": "AFL",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Academic Free License 3.0 - permissive with patent grant"
+  },
+  
+  "CPL-1.0": {
+    "family": "IBM",
+    "category": "weak_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Common Public License 1.0 - IBM's weak copyleft license"
+  },
+  
+  "WTFPL": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": false,
+    "fsf_libre": true,
+    "attribution_required": false,
+    "patent_grant": false,
+    "description": "Do What The F*ck You Want To Public License - public domain equivalent"
+  },
+  
+  "MPL-1.1": {
+    "family": "Mozilla",
+    "category": "weak_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Mozilla Public License 1.1 - file-level copyleft"
+  },
+  
+  "PHP-3.0": {
+    "family": "PHP",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": false,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "PHP License 3.0 - permissive with PHP name restrictions"
+  },
+  
+  "BUSL-1.1": {
+    "family": "source_available",
+    "category": "source_available",
+    "copyleft": false,
+    "osi_approved": false,
+    "fsf_libre": false,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "Business Source License 1.1 - source-available, converts to open source after change date"
+  },
+  
+  "SSPL-1.0": {
+    "family": "source_available",
+    "category": "source_available",
+    "copyleft": true,
+    "osi_approved": false,
+    "fsf_libre": false,
+    "attribution_required": true,
+    "patent_grant": false,
+    "description": "Server Side Public License 1.0 - MongoDB's strong network copyleft"
+  },
+  
+  "BlueOak-1.0.0": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Blue Oak Model License 1.0.0 - modern permissive with explicit patent grant"
+  },
+  
+  "MulanPSL-2.0": {
+    "family": "permissive",
+    "category": "permissive",
+    "copyleft": false,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Mulan Permissive Software License 2.0 - China OSI-approved permissive"
+  },
+  
+  "CDDL-1.1": {
+    "family": "CDDL",
+    "category": "weak_copyleft",
+    "copyleft": true,
+    "osi_approved": true,
+    "fsf_libre": true,
+    "attribution_required": true,
+    "patent_grant": true,
+    "description": "Common Development and Distribution License 1.1 - file-level copyleft"
+  }
+}

@@ -98,6 +98,12 @@ def classify_text(
         "method": str(result.method)  # Convert enum to string
     }
     
+    # Include ambiguity information when present
+    if result.is_ambiguous:
+        output["is_ambiguous"] = True
+        output["all_matches"] = result.all_matches
+        output["ambiguity_note"] = result.ambiguity_note
+    
     if top_k > 1:
         output["top_predictions"] = top_predictions
     
@@ -223,6 +229,12 @@ def format_output_text(results: List[Dict[str, Any]]) -> str:
             lines.append(f"License: {spdx_id}")
             lines.append(f"Confidence: {confidence:.2%}")
             lines.append(f"Method: {method}")
+            
+            # Show ambiguity warning if present
+            if result.get("is_ambiguous"):
+                lines.append(f"\n⚠️  AMBIGUOUS: This text matches multiple licenses")
+                lines.append(f"   Possible matches: {', '.join(result['all_matches'])}")
+                lines.append(f"   Note: {result['ambiguity_note']}")
             
             if "top_predictions" in result:
                 lines.append(f"\nTop {len(result['top_predictions'])} Predictions:")
